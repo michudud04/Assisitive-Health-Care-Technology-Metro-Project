@@ -39,7 +39,7 @@ python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic
 ```
 
 ```bash
-python -m metro_router route --from "Espanya" --to "Hospital Clinic" --profile crutches_or_cast --json
+python -m metro_router route --from "Placa de Sants" --to "Hospital Clinic" --profile crutches_or_cast --json
 ```
 
 ```bash
@@ -129,7 +129,7 @@ Every assumed number is tagged `PLACEHOLDER` (a value picked only so the code ru
 | the same 5 transfers in the opposite direction | `derived_reverse` | reversed: metres kept, walker up/down flipped, escalator directions kept (an up escalator is unusable the other way) |
 | the other 16 directed transfers | `imputed_default` / `imputed_tmb` | stairs of unknown size and direction; with `tmb_trust`, also a lift where TMB flags both lines accessible; metres = straight line × the largest measured detour ratio |
 | walker up/down at each staircase | team decision | the platform rule (platforms are the lower side of attached steps), recorded lift levels, or cues in the notes; every route warns when it relies on one |
-| train–platform step | `measured` at Espanya and Plaça de Sants (~40 cm, assumed on both lines' platforms) | elsewhere `imputed_tmb`: TMB "Accessible" = fine, "No accessible" = a step of unknown height |
+| train–platform step | `measured` at Espanya (~40 cm, L1 platform only) and Plaça de Sants (~40 cm, both lines' platforms) | elsewhere `imputed_tmb`: TMB "Accessible" = fine, "No accessible" = a step of unknown height |
 | ride times | PLACEHOLDER | straight-line distance ÷ 7.5 m/s unless the GTFS feed is present |
 | street access (street mode) | `imputed_tmb` | TMB flags; 50 m PLACEHOLDER |
 | lifts | — | always flagged "status not checked"; there is no live lift feed |

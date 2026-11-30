@@ -73,10 +73,13 @@ espanya:
       walking distance were not recorded. false = not used as a route option, because using
       it would mean inventing its distance. Needed to reproduce the 240 m step-free value.
   gap_platform:
-    value: both
+    value: L1
     tag: ASSUMPTION
     open_question: espanya_L1_L3#q4
-    note: "Which platform has the ~40 cm train-platform step: both (conservative) | L1 | L3."
+    note: >-
+      Which platform has the ~40 cm train-platform step: L1 | L3 | both. Team decision
+      (2026-11-30): L1 only, consistent with TMB flagging Espanya L1 "No accessible" and L3
+      "Accessible". The L3 platform gap is then imputed from the TMB flag (treated as fine).
 
 sants_estacio:
   seg2_replaces:

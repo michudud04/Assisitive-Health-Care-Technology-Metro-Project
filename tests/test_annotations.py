@@ -72,10 +72,10 @@ def test_toggle_defaults_match_the_data(cfg):
     assert "down" in tr["placa_de_sants_L5_L1"]["open_questions"][0]
     assert cfg.get("interp.placa_de_sants.seg8_walker_vertical") == \
         load_annotations()[("placa_de_sants_L5_L1", 8)]["walker_vertical"] == "down"
-    for tid, key in (("placa_de_sants_L5_L1", "interp.placa_de_sants.gap_platform"),
-                     ("espanya_L1_L3", "interp.espanya.gap_platform")):
+    for tid in ("placa_de_sants_L5_L1", "espanya_L1_L3"):
         assert tr[tid]["platform"]["line"] is None          # not recorded which platform
-        assert cfg.get(key) == "both"
+    assert cfg.get("interp.placa_de_sants.gap_platform") == "both"
+    assert cfg.get("interp.espanya.gap_platform") == "L1"   # team decision, matches the TMB flags
     elevator = [o for o in seg("espanya_L1_L3", 2)["options"] if o["mode"] == "elevator"][0]
     assert "isn't needed" in elevator["notes"] and "distance_m" not in elevator
     assert cfg.get("interp.espanya.seg2_elevator_on_route") is False

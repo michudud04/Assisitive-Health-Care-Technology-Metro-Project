@@ -201,13 +201,13 @@ def coverage(cfg: Config, profiles: ProfileSet) -> dict:
                 k = len(feasible_pairs(net, p, mode))
                 rows.append({"profile": name, "policy": policy, "mode": mode, "feasible": k,
                              "pairs": n, "share": k / n})
-    # Sanity check explanation: the same profile with the Espanya 40 cm step only on L1.
+    # Sanity check comparison: the same profile with the Espanya 40 cm step on both platforms.
     explain = []
     for policy in ("conservative", "tmb_trust"):
-        net = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "L1"}), policy=policy)
+        net = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "both"}), policy=policy)
         k = len(feasible_pairs(net, SANITY, "street"))
         explain.append({"policy": policy, "feasible": k, "share": k / n})
-    return {"rows": rows, "sanity_espanya_gap_L1": explain, "pairs": n}
+    return {"rows": rows, "sanity_espanya_gap_both": explain, "pairs": n}
 
 
 # ------------------------------------------------------------------ 2. oracle
@@ -719,14 +719,13 @@ def write_evaluation(res: dict, net: Network, profiles: ProfileSet, cfg: Config)
     for (prof, pol), m in table.items():
         out.append(f"| {prof} | {pol} | {m['platform']} | {m['street']} |")
     s = {r["policy"]: r for r in cov["rows"] if r["profile"] == SANITY.name and r["mode"] == "street"}
-    e = {r["policy"]: r for r in cov["sanity_espanya_gap_L1"]}
+    e = {r["policy"]: r for r in cov["sanity_espanya_gap_both"]}
     out += ["", "**Sanity check** (street mode, TMB flags, no stairs / no escalators / no high steps): "
             f"{_pct(s['conservative']['share'])} under `conservative` (expected ≈47 %) and "
-            f"{_pct(s['tmb_trust']['share'])} under `tmb_trust` (expected ≈90 %). The gap is entirely the "
-            "Espanya train-platform step: the default `espanya.gap_platform: both` puts the 40 cm step on the "
-            "L3 platform too, although TMB flags Espanya L3 accessible. With the step on L1 only the same "
-            f"profile reaches {_pct(e['conservative']['share'])} and {_pct(e['tmb_trust']['share'])}, i.e. the "
-            "expected values. Platform and street mode coincide for this profile because a TMB \"No accessible\" "
+            f"{_pct(s['tmb_trust']['share'])} under `tmb_trust` (expected ≈90 %), with the Espanya 40 cm step on "
+            "the L1 platform only (`espanya.gap_platform: L1`, team decision). Putting it on both Espanya "
+            f"platforms lowers this to {_pct(e['conservative']['share'])} and {_pct(e['tmb_trust']['share'])}. "
+            "Platform and street mode coincide for this profile because a TMB \"No accessible\" "
             "station-line is excluded in both (unknown gap / stairs entrance).", ""]
 
     o = res["oracle"]

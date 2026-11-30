@@ -181,7 +181,6 @@ Counts: {'imputed_default': 16, 'derived_reverse': 5, 'measured': 5} (policy con
 ## Platforms with a boarding-gap problem
 
 - Espanya L1 (122): 40 cm [measured]
-- Espanya L3 (321): 40 cm [measured]
 - Maragall L5 (528): unknown height [imputed_tmb]
 - Plaça de Sants L1 (120): 40 cm [measured]
 - Plaça de Sants L5 (517): 40 cm [measured]

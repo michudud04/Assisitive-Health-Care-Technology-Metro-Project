@@ -280,8 +280,8 @@ def test_known_route_direct_ride():
 def test_no_route_diagnostics():
     net = net_for("conservative")
     crutches, free = PROFILES["crutches_or_cast"], PROFILES["no_limitation"]
-    o, d = _group(net, "Espanya"), _group(net, "Hospital Clínic")
-    assert Planner(net, crutches).route(o, d) is None        # 40 cm step at Espanya
+    o, d = _group(net, "Plaça de Sants"), _group(net, "Hospital Clínic")
+    assert Planner(net, crutches).route(o, d) is None        # 40 cm step on both Plaça de Sants lines
     alts = k_cheapest_routes(net, free, o, d, k=3)
     assert len(alts) == 3
     assert len({a.macro_signature() for a in alts}) == 3

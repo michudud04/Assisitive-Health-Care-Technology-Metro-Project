@@ -60,7 +60,7 @@ TOGGLE_CHOICES = {
     "interp.placa_de_sants.gap_platform": ["both", "L5", "L1"],
     "interp.espanya.seg6_replaces": [[5, 7], [7]],
     "interp.espanya.seg2_elevator_on_route": [False, True],
-    "interp.espanya.gap_platform": ["both", "L1", "L3"],
+    "interp.espanya.gap_platform": ["L1", "both", "L3"],
     "interp.sants_estacio.seg2_replaces": [[3]],
     "interp.sants_estacio.seg5_lift_on_route": [False, True],
 }

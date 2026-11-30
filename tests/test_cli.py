@@ -30,7 +30,7 @@ def test_route_text(capsys):
 
 
 def test_route_json_and_no_route(capsys):
-    assert main(["route", "--from", "Espanya", "--to", "Hospital Clinic", "--profile",
+    assert main(["route", "--from", "Placa de Sants", "--to", "Hospital Clinic", "--profile",
                  "crutches_or_cast", "--json"]) == 1
     d = json.loads(capsys.readouterr().out)
     assert d["feasible"] is False and len(d["cheapest_no_limitation_routes"]) == 3

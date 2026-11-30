@@ -120,16 +120,17 @@ def test_edge_rules(measured):
 
 def test_boarding_gaps(network, cfg):
     p = network.platforms
-    for code in (122, 321, 517, 120):
+    for code in (122, 517, 120):
         assert p[(code, "+")].boarding_gap_cm == 40 and p[(code, "+")].gap_provenance == "measured"
+    assert p[(321, "+")].boarding_gap_cm == 0 and p[(321, "+")].gap_provenance == "imputed_tmb"
     for code in (127, 522, 528, 529):        # TMB "No accessible", not measured
         assert p[(code, "+")].boarding_gap_cm is None
         assert p[(code, "+")].gap_provenance == "imputed_tmb"
     assert p[(315, "+")].boarding_gap_cm == 0 and p[(315, "+")].gap_provenance == "imputed_tmb"
-    net = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "L1"}))
+    net = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "both"}))
     assert net.platforms[(122, "+")].boarding_gap_cm == 40
-    assert net.platforms[(321, "+")].boarding_gap_cm == 0        # TMB flags Espanya L3 accessible
-    assert net.platforms[(321, "+")].gap_provenance == "imputed_tmb"
+    assert net.platforms[(321, "+")].boarding_gap_cm == 40
+    assert net.platforms[(321, "+")].gap_provenance == "measured"
 
 
 def test_imputation_policies(cfg):

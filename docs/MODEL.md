@@ -29,7 +29,8 @@ The graph is directed.
   towards Vall d'Hebron on L5 is `+`). Termini have no ride edge beyond the end.
   Each platform stores a **boarding gap** (train–platform step). It is measured (~40 cm) at
   Espanya and Plaça de Sants; which of the two lines' platforms has it is a toggle (default:
-  both). At every other station it is imputed from the TMB flag: "Accessible" = fine,
+  L1 only at Espanya, matching the TMB flags; both at Plaça de Sants). At every other
+  station it is imputed from the TMB flag: "Accessible" = fine,
   "No accessible" = a step of unknown height (provenance `imputed_tmb`).
 * **RIDE** PLATFORM(s, d) → PLATFORM(next(s, d), d). Time = haversine ÷ 7.5 m/s (PLACEHOLDER), or
   GTFS `stop_times` when `data/raw/gtfs.zip` exists.
@@ -196,9 +197,9 @@ warning. Runs are seeded.
 ## 6. Evaluation (`evaluate.py`, `reports/evaluation.md`)
 
 * **Coverage** of the 8,930 ordered station-group pairs for every profile × policy × mode,
-  with the sanity check from the task. With the Espanya step on L1 only, the no-stairs profile
-  reaches 46.9 % / 89.7 %, as expected. With the default (step on both Espanya platforms) it
-  reaches 45.6 % / 87.7 %.
+  with the sanity check from the task. With the Espanya step on L1 only (the default), the
+  no-stairs profile reaches 46.9 % / 89.7 %, as expected; with the step on both Espanya
+  platforms it would reach 45.6 % / 87.7 %.
 * **Oracle:** brute-force enumeration of every simple path with at most `max_transfers`
   transfers. It must agree with the planner on every pair touching a walked station plus 500
   seeded other pairs, for all profiles, modes and policies.
