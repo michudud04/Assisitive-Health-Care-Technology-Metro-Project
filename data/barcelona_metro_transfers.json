@@ -1,0 +1,674 @@
+{
+  "metadata": {
+    "title": "Barcelona Metro – Accessibility of Line Transfers",
+    "description": "Distances, number of steps and step-free options between platforms at five transfer stations, as observed on site.",
+    "source_document": "Barcelona_Metro_Transfers_Accessibility.docx",
+    "source_conventions": [
+      "Distances are approximate walking distances, measured on foot.",
+      "“Steps” = number of stair steps. “Paces” = extra flat strides (e.g. landings) between steps.",
+      "Ramps always replace steps: a ramp is the step-free alternative to the stairs listed in the same row.",
+      "Segments are listed in walking order, from the arrival platform to the departure platform.",
+      "The lines for Espanya (L1 → L3) and Sants Estació (L3 → L5) were not written in the notes and were deduced from the route order; please check them."
+    ],
+    "field_notes": {
+      "transfer.from_line / to_line": "Direction of the transfer. Data is one-directional: segments are in walking order from the from_line platform to the to_line platform. The reverse transfer is not covered (escalator directions in particular would differ).",
+      "transfer.lines_verified": "false where the source says the lines were deduced rather than written in the notes.",
+      "transfer.leaves_station": "true if the route exits the metro and walks outside before re-entering.",
+      "transfer.platform.train_gap": "Step between train and platform, if recorded. null = not recorded. The source does not say which line's platform it applies to.",
+      "transfer.open_questions": "Ambiguities in the source and the interpretation chosen here. These need checking on site or against the original notes.",
+      "segment.type": "walk = flat walking only; level_change = stairs and/or alternatives (escalator, elevator, ramp), possibly with a walk; exit = leaving the metro; incline = slope; arrival = reaching the departure platform.",
+      "segment.distance_m": "Walking distance shared by every option of the segment: {min, max, approx}. min == max for single values; approx = true where the source says '≈'. null = no distance recorded.",
+      "segment.options": "Alternative ways to complete the level change. A user can pass the segment if they can use at least one option. Empty for plain walks.",
+      "option.mode": "stairs | escalator | elevator | ramp.",
+      "option.steps / extra_steps": "Stair steps. extra_steps holds the '+N' values (see caveats).",
+      "option.direction": "Escalators only: up | down | both. null = not recorded.",
+      "option.distance_m": "Extra walking needed to use this option (detour to reach it, or the ramp length), same format as segment.distance_m.",
+      "segment.alternative_to": "If set, this segment is an alternative branch that replaces the listed segments (by order). The route is then: either the listed segments or this one. Most of these links are inferred: see open_questions.",
+      "segment.barriers": "Obstacles that are not stairs, e.g. doors that must be pushed.",
+      "segment.source": "Verbatim table cells from the Word document (Distance, Steps, Step-free option); '–' = empty in the source. The Segment cell is kept verbatim in segment.description."
+    },
+    "caveats": [
+      "'+N extra step(s)' / '+N step(s)': the legend defines 'Paces' as extra flat strides between steps, but the tables never use the word 'paces'. These may be extra stair steps or paces. For a conservative estimate, treat them as steps.",
+      "Distances are approximate. For a conservative estimate, use distance_m.max."
+    ]
+  },
+  "transfers": [
+    {
+      "id": "zona_universitaria_L3_L9",
+      "station": "Zona Universitària",
+      "from_line": "L3",
+      "to_line": "L9",
+      "direction_towards": null,
+      "lines_verified": true,
+      "leaves_station": false,
+      "platform": {
+        "description": "On the L3 platform: 2 escalators (front and back), 2 ramps replacing the steps (front and back), 1 elevator in the middle.",
+        "line": "L3",
+        "train_gap": null,
+        "facilities": [
+          { "type": "escalator", "count": 2, "location": "front and back" },
+          { "type": "ramp", "count": 2, "location": "front and back", "notes": "replacing the steps" },
+          { "type": "elevator", "count": 1, "location": "middle" }
+        ]
+      },
+      "accessible_boarding_point": {
+        "available": true,
+        "notes": "On L9, reached from the front (segment 7)."
+      },
+      "segments": [
+        {
+          "order": 1,
+          "type": "level_change",
+          "description": "Staircase",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 37, "extra_steps": 1 },
+            { "mode": "escalator", "direction": null, "count": 2, "location": "front and back of the platform" },
+            { "mode": "elevator", "count": 1, "location": "middle of the platform" },
+            { "mode": "ramp", "count": 2, "location": "front and back of the platform" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "37 (+1 extra step)", "step_free_option": "Escalators (front/back), elevator (middle) or ramps instead of the steps" }
+        },
+        {
+          "order": 2,
+          "type": "walk",
+          "description": "Walk",
+          "distance_m": { "min": 20, "max": 20, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "20 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 3,
+          "type": "level_change",
+          "description": "Stairs, or ramp instead of the steps",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 8 },
+            { "mode": "ramp", "distance_m": { "min": 20, "max": 20, "approx": false } }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "20 m (ramp)", "steps": "8", "step_free_option": "Ramp (20 m) instead of the 8 steps" }
+        },
+        {
+          "order": 4,
+          "type": "level_change",
+          "description": "Level change: stairs, or escalator going up (45–50 m away)",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 13 },
+            { "mode": "escalator", "direction": "up", "distance_m": { "min": 45, "max": 50, "approx": false }, "notes": "Escalator is 45–50 m away." },
+            { "mode": "ramp", "distance_m": { "min": 45, "max": 45, "approx": false } }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "45–50 m to the escalator", "steps": "13", "step_free_option": "Escalator up, or ramp (45 m) instead of the 13 steps" }
+        },
+        {
+          "order": 5,
+          "type": "walk",
+          "description": "Walk from the escalator / stairs / ramp to the L9 elevator",
+          "distance_m": { "min": 30, "max": 30, "approx": true },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "≈ 30 m", "steps": "–", "step_free_option": "" }
+        },
+        {
+          "order": 6,
+          "type": "level_change",
+          "description": "Elevator (3 -> -1)",
+          "distance_m": null,
+          "options": [
+            { "mode": "elevator", "from_level": 3, "to_level": -1 }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "Only the elevator is recorded for this level change.",
+          "source": { "distance": "", "steps": "", "step_free_option": "" }
+        },
+        {
+          "order": 7,
+          "type": "walk",
+          "description": "Walk to the accessible boarding point (from the front)",
+          "distance_m": { "min": 10, "max": 10, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "10 m", "steps": "–", "step_free_option": "–" }
+        }
+      ],
+      "note": "No ramps needed on L9 (no steps to replace).",
+      "open_questions": []
+    },
+    {
+      "id": "collblanc_L9_L5",
+      "station": "Collblanc",
+      "from_line": "L9",
+      "to_line": "L5",
+      "direction_towards": "Vall d'Hebron",
+      "lines_verified": true,
+      "leaves_station": false,
+      "platform": {
+        "description": "One elevator only; 6 escalators in a row, about 2 m apart.",
+        "line": null,
+        "train_gap": null,
+        "facilities": [
+          { "type": "elevator", "count": 1 },
+          { "type": "escalator", "count": 6, "notes": "in a row, about 2 m apart" }
+        ]
+      },
+      "accessible_boarding_point": {
+        "available": null,
+        "notes": "Gap / step at the accessible boarding point not recorded; possibly no accessible boarding point."
+      },
+      "segments": [
+        {
+          "order": 1,
+          "type": "walk",
+          "description": "Walk to the escalator and the elevator",
+          "distance_m": { "min": 35, "max": 40, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "35–40 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 2,
+          "type": "level_change",
+          "description": "Escalator chain (6 escalators)",
+          "distance_m": null,
+          "options": [
+            { "mode": "escalator", "direction": null, "count": 6, "distance_m": { "min": 10, "max": 10, "approx": true }, "notes": "6 escalators in a row with ≈ 2 m walking between each (5 gaps ≈ 10 m)." },
+            { "mode": "elevator", "count": 1, "notes": "Only one elevator." }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "No stairs recorded for this level change.",
+          "source": { "distance": "≈ 2 m between each", "steps": "–", "step_free_option": "Elevator (only one)" }
+        },
+        {
+          "order": 3,
+          "type": "walk",
+          "description": "From the elevator to the Cornellà-direction platform",
+          "distance_m": { "min": 18, "max": 18, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "18 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 4,
+          "type": "walk",
+          "description": "Continue to the Vall d'Hebron-direction platform",
+          "distance_m": { "min": 22, "max": 22, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "40 m in total from the elevator (segments 3 + 4).",
+          "source": { "distance": "+22 m (40 m total)", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 5,
+          "type": "walk",
+          "description": "Alternative route",
+          "distance_m": { "min": 32, "max": 37, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": [3, 4],
+          "notes": "32 m, or 37 m when coming from the escalator chain (+5 m).",
+          "source": { "distance": "32 m (+5 m if coming from the escalator)", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 6,
+          "type": "level_change",
+          "description": "Escalator up or stairs",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 43, "extra_steps": 2 },
+            { "mode": "escalator", "direction": "up" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "43 (+2 extra steps)", "step_free_option": "Escalator up" }
+        }
+      ],
+      "note": "Gap / step at the accessible boarding point: not recorded – possibly no accessible boarding point",
+      "open_questions": [
+        "Segment 5 ('Alternative route', 32 m) is assumed to replace segments 3–4 (elevator to the Vall d'Hebron-direction platform, 40 m in total). The notes don't say which segments it replaces.",
+        "Segment 6 (escalator up or 43 + 2 steps) is listed after reaching the Vall d'Hebron-direction platform. It is unclear where it falls in the route and whether the elevator in segment 2 avoids it. As recorded, its only alternative to the stairs is an up escalator, so no fully step-free route exists for this transfer.",
+        "It is not recorded whether there is an accessible boarding point, or how big the train–platform gap is."
+      ]
+    },
+    {
+      "id": "placa_de_sants_L5_L1",
+      "station": "Plaça de Sants",
+      "from_line": "L5",
+      "to_line": "L1",
+      "direction_towards": null,
+      "lines_verified": true,
+      "leaves_station": true,
+      "platform": {
+        "description": "Very large step between train and platform (around 40 cm).",
+        "line": null,
+        "train_gap": { "height_cm": 40, "approx": true, "ramp_available": null },
+        "facilities": []
+      },
+      "accessible_boarding_point": {
+        "available": null,
+        "notes": "Not recorded."
+      },
+      "segments": [
+        {
+          "order": 1,
+          "type": "walk",
+          "description": "Walk to the escalator (from the front of the train)",
+          "distance_m": { "min": 20, "max": 20, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "2 escalators: one at the front and one at the back of the train (used in segment 2).",
+          "source": { "distance": "20 m", "steps": "–", "step_free_option": "Escalator (2 – one at the front and one at the back)" }
+        },
+        {
+          "order": 2,
+          "type": "level_change",
+          "description": "Escalator up or stairs",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 42, "extra_steps": 1 },
+            { "mode": "escalator", "direction": "up", "count": 2, "location": "front and back of the train", "notes": "Count and location from segment 1." }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "42 (+1 step)", "step_free_option": "Escalator up" }
+        },
+        {
+          "order": 3,
+          "type": "level_change",
+          "description": "Walk to the up/down escalators or stairs",
+          "distance_m": { "min": 3, "max": 3, "approx": false },
+          "options": [
+            { "mode": "stairs", "steps": 24 },
+            { "mode": "escalator", "direction": "both" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "3 m", "steps": "24", "step_free_option": "Escalator up and down" }
+        },
+        {
+          "order": 4,
+          "type": "exit",
+          "description": "Exit the metro to reach L1",
+          "distance_m": null,
+          "options": [],
+          "outdoor": false,
+          "barriers": [
+            { "type": "push_door", "notes": "Exit door is not accessible: it must be pushed (hard on crutches)." }
+          ],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "–", "step_free_option": "Exit door is not accessible: it must be pushed (hard on crutches)" }
+        },
+        {
+          "order": 5,
+          "type": "walk",
+          "description": "To the ticket machine",
+          "distance_m": { "min": 1.2, "max": 1.2, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "1 m 20", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 6,
+          "type": "level_change",
+          "description": "Walk to the stairs (stairs only)",
+          "distance_m": { "min": 28, "max": 28, "approx": false },
+          "options": [
+            { "mode": "stairs", "steps": 23 }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "Stairs only: no step-free option.",
+          "source": { "distance": "28 m", "steps": "23", "step_free_option": "None" }
+        },
+        {
+          "order": 7,
+          "type": "walk",
+          "description": "Walk to L1 (outside)",
+          "distance_m": { "min": 200, "max": 200, "approx": false },
+          "options": [],
+          "outdoor": true,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "200 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 8,
+          "type": "level_change",
+          "description": "Escalator up or 2 possible stairs",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 23, "extra_steps": 3, "count": 2, "notes": "2 possible staircases." },
+            { "mode": "escalator", "direction": "up", "count": 1 }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "23 (+3 steps)", "step_free_option": "1 escalator up" }
+        },
+        {
+          "order": 9,
+          "type": "level_change",
+          "description": "Walk to the stairs",
+          "distance_m": { "min": 15, "max": 15, "approx": false },
+          "options": [
+            { "mode": "stairs", "steps": 15 }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "15 m", "steps": "15", "step_free_option": "–" }
+        },
+        {
+          "order": 10,
+          "type": "walk",
+          "description": "Walk",
+          "distance_m": { "min": 17, "max": 17, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "17 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 11,
+          "type": "level_change",
+          "description": "Staircase",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 34 }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "34", "step_free_option": "–" }
+        }
+      ],
+      "note": "No ramps (not really needed).",
+      "open_questions": [
+        "Segment 8 lists only an up escalator. After the outdoor walk the route presumably goes down to the L1 platform; if so, the escalator can't be used and the stairs (23 + 3) are the only option.",
+        "Segments 9 and 11: the step-free column is empty ('–'), unlike segment 6 ('None'). It is unclear whether there is no alternative to these stairs or it just wasn't recorded.",
+        "It is not recorded which platform (L5, L1 or both) has the 40 cm train–platform step."
+      ]
+    },
+    {
+      "id": "espanya_L1_L3",
+      "station": "Espanya",
+      "from_line": "L1",
+      "to_line": "L3",
+      "direction_towards": null,
+      "lines_verified": false,
+      "leaves_station": false,
+      "platform": {
+        "description": "No ramp to replace the step of about 40 cm between train and platform.",
+        "line": null,
+        "train_gap": { "height_cm": 40, "approx": true, "ramp_available": false },
+        "facilities": []
+      },
+      "accessible_boarding_point": {
+        "available": null,
+        "notes": "Not recorded."
+      },
+      "segments": [
+        {
+          "order": 1,
+          "type": "walk",
+          "description": "Walk the full length of the platform for L3",
+          "distance_m": { "min": 85, "max": 85, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "85 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 2,
+          "type": "level_change",
+          "description": "Stairs, or ramp instead of the 4 steps",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 4 },
+            { "mode": "ramp", "distance_m": { "min": 15, "max": 15, "approx": false }, "notes": "Ramp is 30 m from the steps." },
+            { "mode": "elevator", "notes": "An elevator also exists, but it isn't needed (the ramp is enough)." }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "15 m (30 m from the steps)", "steps": "4", "step_free_option": "Ramp instead of the steps (an elevator also exists, but not needed)" }
+        },
+        {
+          "order": 3,
+          "type": "incline",
+          "description": "Incline / slope",
+          "distance_m": null,
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "Length and gradient not recorded.",
+          "source": { "distance": "–", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 4,
+          "type": "walk",
+          "description": "Walk to the elevator (towards the exit)",
+          "distance_m": { "min": 100, "max": 100, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "100 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 5,
+          "type": "walk",
+          "description": "Walk to the escalator / stairs",
+          "distance_m": { "min": 30, "max": 30, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "+30 m after segment 4.",
+          "source": { "distance": "+30 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 6,
+          "type": "level_change",
+          "description": "Walk to the elevator",
+          "distance_m": { "min": 30, "max": 30, "approx": false },
+          "options": [
+            { "mode": "elevator" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": [5, 7],
+          "notes": "+30 m after segment 4.",
+          "source": { "distance": "+30 m", "steps": "–", "step_free_option": "Elevator" }
+        },
+        {
+          "order": 7,
+          "type": "level_change",
+          "description": "Escalator up or stairs",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 41 },
+            { "mode": "escalator", "direction": "up" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "41", "step_free_option": "Escalator up" }
+        },
+        {
+          "order": 8,
+          "type": "walk",
+          "description": "Walk to the train",
+          "distance_m": { "min": 10, "max": 10, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "10 m", "steps": "–", "step_free_option": "–" }
+        }
+      ],
+      "note": "No ramp to replace the steps.",
+      "open_questions": [
+        "Lines L1 → L3 were deduced from the route order, not written in the notes.",
+        "Segments 5 and 6 are both '+30 m' after segment 4. They are assumed to be two branches: walk to the escalator/stairs and take segment 7, or walk to the elevator instead (segment 6 replaces 5 and 7).",
+        "The note says 'No ramp to replace the steps', but segment 2 lists a ramp instead of the 4 steps. The note probably refers to the 40 cm train–platform step (as in the Platform line).",
+        "It is not recorded which platform (L1, L3 or both) has the 40 cm train–platform step."
+      ]
+    },
+    {
+      "id": "sants_estacio_L3_L5",
+      "station": "Sants Estació",
+      "from_line": "L3",
+      "to_line": "L5",
+      "direction_towards": null,
+      "lines_verified": false,
+      "leaves_station": false,
+      "platform": {
+        "description": "1 ramp at the front of the platform, replacing the steps.",
+        "line": null,
+        "train_gap": null,
+        "facilities": [
+          { "type": "ramp", "count": 1, "location": "front", "notes": "replacing the steps" }
+        ]
+      },
+      "accessible_boarding_point": {
+        "available": null,
+        "notes": "Not recorded."
+      },
+      "segments": [
+        {
+          "order": 1,
+          "type": "walk",
+          "description": "Walk towards L5",
+          "distance_m": { "min": 90, "max": 90, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "90 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 2,
+          "type": "level_change",
+          "description": "Walk to the elevator",
+          "distance_m": { "min": 15, "max": 15, "approx": false },
+          "options": [
+            { "mode": "elevator" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": [3],
+          "notes": null,
+          "source": { "distance": "15 m", "steps": "–", "step_free_option": "Elevator" }
+        },
+        {
+          "order": 3,
+          "type": "level_change",
+          "description": "Escalator up or stairs",
+          "distance_m": null,
+          "options": [
+            { "mode": "stairs", "steps": 34 },
+            { "mode": "escalator", "direction": "up" }
+          ],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "–", "steps": "34", "step_free_option": "Escalator up" }
+        },
+        {
+          "order": 4,
+          "type": "walk",
+          "description": "Walk",
+          "distance_m": { "min": 160, "max": 160, "approx": false },
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": null,
+          "source": { "distance": "160 m", "steps": "–", "step_free_option": "–" }
+        },
+        {
+          "order": 5,
+          "type": "arrival",
+          "description": "Arrival on the L5 platform",
+          "distance_m": null,
+          "options": [],
+          "outdoor": false,
+          "barriers": [],
+          "alternative_to": null,
+          "notes": "Elevator at the end of the platform.",
+          "source": { "distance": "–", "steps": "–", "step_free_option": "Elevator at the end of the platform" }
+        }
+      ],
+      "note": "No ramp to replace the steps.",
+      "open_questions": [
+        "Lines L3 → L5 were deduced from the route order, not written in the notes.",
+        "Segment 2 (walk 15 m to the elevator) is assumed to be the step-free alternative to segment 3 (escalator up or 34 stairs).",
+        "The Platform line says '1 ramp ... replacing the steps', but the note says 'No ramp to replace the steps'. It is unclear which steps each refers to.",
+        "Segment 5: unclear whether the elevator at the end of the L5 platform is part of the route or just a facility on the platform."
+      ]
+    }
+  ]
+}
