@@ -1,0 +1,55 @@
+{
+  "note": "Derived at runtime from the measured transfers (n = 5; step-free n = 3). Interpretation defaults from config/interpretations.yaml.",
+  "measured_transfers": {
+    "zona_universitaria_L3_L9": {
+      "straight_line_m": 55.6,
+      "shortest_m": 60.0,
+      "step_free_m": 125.0,
+      "ratio_shortest": 1.0799,
+      "ratio_step_free": 2.2497,
+      "tmb_both_accessible": true
+    },
+    "collblanc_L9_L5": {
+      "straight_line_m": 75.1,
+      "shortest_m": 77.0,
+      "step_free_m": null,
+      "ratio_shortest": 1.0247,
+      "ratio_step_free": null,
+      "tmb_both_accessible": true
+    },
+    "placa_de_sants_L5_L1": {
+      "straight_line_m": 253.3,
+      "shortest_m": 284.2,
+      "step_free_m": null,
+      "ratio_shortest": 1.1218,
+      "ratio_step_free": null,
+      "tmb_both_accessible": false
+    },
+    "espanya_L1_L3": {
+      "straight_line_m": 189.3,
+      "shortest_m": 225.0,
+      "step_free_m": 240.0,
+      "ratio_shortest": 1.1885,
+      "ratio_step_free": 1.2677,
+      "tmb_both_accessible": false
+    },
+    "sants_estacio_L3_L5": {
+      "straight_line_m": 189.3,
+      "shortest_m": 250.0,
+      "step_free_m": 265.0,
+      "ratio_shortest": 1.3209,
+      "ratio_step_free": 1.4001,
+      "tmb_both_accessible": true
+    }
+  },
+  "detour": {
+    "detour_shortest": 1.3209,
+    "detour_stepfree": 2.2497,
+    "ratio_shortest_min": 1.0247,
+    "ratio_shortest_max": 1.3209,
+    "ratio_stepfree_min": 1.2677,
+    "ratio_stepfree_max": 2.2497,
+    "n_shortest": 5,
+    "n_stepfree": 3
+  }
+}

@@ -1,0 +1,13 @@
+# Imputation of the 16 directed transfers that were neither walked nor derived by reversal.
+
+policy:
+  value: conservative
+  tag: ASSUMPTION
+  note: >-
+    conservative = one option: stairs of unknown size and direction, metres = straight-line
+    x detour_shortest. tmb_trust = the same plus a lift option when TMB flags both
+    station-lines "Accessible", metres = straight-line x detour_stepfree.
+
+# detour_shortest and detour_stepfree are NOT set here: they are computed at runtime from
+# the measured transfers (max ratio of walk / straight-line distance) and written to
+# reports/prior_params.json. Both are tagged ASSUMPTION in route output.
