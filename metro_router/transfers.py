@@ -510,6 +510,20 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
     )
 
 
+def level_change_positions(t: dict) -> dict:
+    """order -> (is_first, is_last) among the level changes on the main path of a JSON
+    transfer; an alternative branch takes the position of the segments it replaces."""
+    segs = sorted(t["segments"], key=lambda s: s["order"])
+    main = [s["order"] for s in segs if s["type"] == "level_change" and not s.get("alternative_to")]
+    pos = {o: (o == main[0], o == main[-1]) for o in main}
+    for s in segs:
+        alt = s.get("alternative_to")
+        if s["type"] == "level_change" and alt:
+            replaced = [o for o in alt if o in pos]
+            pos[s["order"]] = (any(pos[o][0] for o in replaced), any(pos[o][1] for o in replaced))
+    return pos
+
+
 # ------------------------------------------------------------------ path helpers
 
 def step_free_edge(e: TEdge) -> bool:

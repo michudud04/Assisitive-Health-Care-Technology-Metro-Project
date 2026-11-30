@@ -1,0 +1,25 @@
+# Simulation settings (python -m metro_router simulate). Simulated transfers are used only
+# for robustness checks, test generation and choosing what to measure next. They are never
+# reported as data about real stations. Every run is seeded.
+
+seed: {value: 20261130, tag: ASSUMPTION, note: "fixed seed: every run is reproducible"}
+n_worlds: {value: 40, tag: PLACEHOLDER, note: "simulated worlds for the robustness check"}
+n_voi_samples: {value: 20, tag: PLACEHOLDER, note: "samples per imputed transfer for value of information"}
+n_origins: {value: 24, tag: PLACEHOLDER, note: "seeded sample of origin stations (each paired with every destination)"}
+n_perturb_samples: {value: 10, tag: PLACEHOLDER, note: "random +-1 step / +-10 % metre perturbations, besides the 4 systematic ones"}
+n_outage_worlds: {value: 40, tag: PLACEHOLDER, note: "worlds for random lift outages"}
+
+p_lift_out:
+  value: 0.21
+  tag: ASSUMPTION
+  note: >-
+    Probability that a lift is out of service. Taken from evidence E4 (Sants district data,
+    2024: 79 % uptime of STREET lifts); no figure for metro lifts was found, so this is a
+    pessimistic stand-in. There is no live lift-status feed.
+
+single_flight_up_share:
+  value: 0.5
+  tag: ASSUMPTION
+  note: >-
+    A simulated transfer with a single staircase: probability the walker goes up. The platform
+    rule fixes first (up) and last (down) flights; one flight touches both platforms, so 50/50.

@@ -305,3 +305,28 @@ def format_text(d: dict) -> str:
     if profile_bits:
         out.append(f"  PLACEHOLDER profile {d['profile']}: " + ", ".join(profile_bits))
     return "\n".join(out)
+
+
+def route_summary(net: Network, route: Route) -> str:
+    """One line: rides and transfers with the internal path taken."""
+    parts, ride = [], []
+
+    def flush():
+        if ride:
+            a, b = ride[0], ride[-1]
+            parts.append(f"{a.line} {net.stations[a.from_key[0]].name}→{net.stations[b.to_key[0]].name}")
+            ride.clear()
+    for s in route.steps:
+        if s[0] == "ride":
+            if ride and (ride[-1].line != s[1].line or ride[-1].to_key != s[1].from_key):
+                flush()
+            ride.append(s[1])
+            continue
+        flush()
+        if s[0] == "transfer":
+            refs = ",".join(r.split("#")[1] for r in s[4].refs)
+            parts.append(f"change at {s[3].station} ({refs})")
+        elif s[0] in ("entry", "exit"):
+            parts.append(f"{s[0]} by {s[2].mode}")
+    flush()
+    return " | ".join(parts)

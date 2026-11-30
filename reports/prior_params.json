@@ -51,5 +51,58 @@
     "ratio_stepfree_max": 2.2497,
     "n_shortest": 5,
     "n_stepfree": 3
+  },
+  "simulation_prior": {
+    "n_flights": [
+      3,
+      1,
+      6,
+      2,
+      1
+    ],
+    "steps_per_flight": [
+      4,
+      8,
+      13,
+      15,
+      23,
+      24,
+      26,
+      34,
+      34,
+      38,
+      41,
+      43,
+      45
+    ],
+    "p_escalator": 0.6153846153846154,
+    "escalator_flight_counts": [
+      8,
+      13
+    ],
+    "escalator_running": {
+      "both": 1,
+      "up": 6
+    },
+    "p_lift_given_tmb_accessible": 0.6666666666666666,
+    "lift_counts": [
+      2,
+      3
+    ],
+    "ratio_shortest": [
+      1.0247,
+      1.3209
+    ],
+    "ratio_stepfree": [
+      1.2677,
+      2.2497
+    ],
+    "middle_up_share": 0.6666666666666666,
+    "middle_counts": [
+      4,
+      6
+    ],
+    "single_flight_up_share": 0.5,
+    "note": "Derived from n = 5 measured transfers (13 flights). p_lift_given_tmb_accessible rests on 3 transfers only: tiny n, treat as a rough guess."
   }
 }

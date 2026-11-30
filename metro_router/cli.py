@@ -5,6 +5,8 @@
                       [--mode platform|street] [--policy conservative|tmb_trust] [--json]
   transfer      best path through one transfer (R2 check): transfer --station Collblanc
                       --from-line L9S --to-line L5 [--towards "Vall d'Hebron"] --profile ...
+  simulate      robustness, value of information, perturbation, lift outages; writes
+                reports/simulation.md, reports/measure_next.md, reports/prior_params.json
   transfers     summary of every transfer; writes reports/transfer_summary.md
   annotations   generate data/level_change_annotations.yaml (use --force to overwrite)
 """
@@ -247,6 +249,13 @@ def main(argv=None) -> int:
     p_tr.add_argument("--towards", help="terminus of the departing train (default: all)")
     p_tr.add_argument("--profile", required=True)
     p_tr.add_argument("--policy", choices=["conservative", "tmb_trust"], default=None)
+    p_sim = sub.add_parser("simulate", help="simulation analyses (seeded)")
+    p_sim.add_argument("--which", nargs="*", default=["robustness", "voi", "perturb", "outages"],
+                       choices=["robustness", "voi", "perturb", "outages"])
+    p_sim.add_argument("--worlds", type=int)
+    p_sim.add_argument("--voi-samples", type=int)
+    p_sim.add_argument("--origins", type=int)
+    p_sim.add_argument("--mode", choices=["platform", "street"], default="platform")
     sub.add_parser("transfers", help="summarise all transfers (Phase 1 checkpoint)")
     p_ann = sub.add_parser("annotations", help="generate data/level_change_annotations.yaml")
     p_ann.add_argument("--force", action="store_true")
@@ -256,6 +265,12 @@ def main(argv=None) -> int:
         return cmd_route(args)
     if args.cmd == "transfer":
         return cmd_transfer(args)
+    if args.cmd == "simulate":
+        from .simulate import run_all
+        run_all(which=tuple(args.which), n_worlds=args.worlds, n_voi=args.voi_samples,
+                n_origins=args.origins, mode=args.mode)
+        print("wrote reports/simulation.md, reports/measure_next.md, reports/prior_params.json")
+        return 0
     if args.cmd == "transfers":
         text = transfer_summary()
         REPORTS.mkdir(exist_ok=True)
