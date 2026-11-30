@@ -96,18 +96,18 @@ def load_profiles(path: Path = CONFIG / "profiles.yaml") -> ProfileSet:
 
 def _limit_violations(steps: Optional[int], vertical: str, p: Profile, what: str) -> list:
     """Stair-flight limits. Unknown size or unknown direction never passes a limit."""
-    out = []
     dirs = ("up", "down") if vertical == "unknown" else (vertical,)
+    broken = []
     for d in dirs:
         lim = p.max_steps_up_per_flight if d == "up" else p.max_steps_down_per_flight
-        if lim is None:
-            continue
-        where = f"going {d}" if vertical != "unknown" else "in an unknown direction"
-        if steps is None:
-            out.append(f"{what} of unknown size {where}; limit is {lim} steps {d}")
-        elif steps > lim:
-            out.append(f"{what}: {steps} steps {where}; limit is {lim} steps {d}")
-    return out
+        if lim is not None and (steps is None or steps > lim):
+            broken.append((d, lim))
+    if not broken:
+        return []
+    size = "of unknown size" if steps is None else f"({steps} step{'s' if steps != 1 else ''})"
+    where = "in an unknown direction" if vertical == "unknown" else f"going {vertical}"
+    limits = " and ".join(f"{lim} steps {d}" for d, lim in broken)
+    return [f"{what} {size} {where}; limit {limits}"]
 
 
 def high_step_violations(height_cm: Optional[float], p: Profile, what: str) -> list:

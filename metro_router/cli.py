@@ -1,16 +1,21 @@
 """Command line: python -m metro_router <command>.
 
-Phase 1 commands:
-  transfers     summary of every transfer (measured, derived, imputed); writes
-                reports/transfer_summary.md and reports/prior_params.json
+  route         best route for a profile:
+                route --from "Zona Universitària" --to "Collblanc" --profile crutches_or_cast
+                      [--mode platform|street] [--policy conservative|tmb_trust] [--json]
+  transfer      best path through one transfer (R2 check): transfer --station Collblanc
+                      --from-line L9S --to-line L5 [--towards "Vall d'Hebron"] --profile ...
+  transfers     summary of every transfer; writes reports/transfer_summary.md
   annotations   generate data/level_change_annotations.yaml (use --force to overwrite)
 """
 from __future__ import annotations
 
 import argparse
+import difflib
+import json
 import sys
 
-from .load import REPORTS, Config, load_transfers_json
+from .load import REPORTS, Config, load_transfers_json, normalise_name
 from .network import build_network
 from .transfers import (ANNOTATIONS_PATH, all_paths, load_annotations, load_measured,
                         open_question_text, shortest_path, step_free_edge, write_annotations)
@@ -125,14 +130,132 @@ def transfer_summary() -> str:
     return "\n".join(out)
 
 
+class StationNameError(Exception):
+    pass
+
+
+def match_station(net, query: str) -> int:
+    """Station group for a name, ignoring case and accents. Raises StationNameError listing
+    candidates when the name is ambiguous or unknown."""
+    q = normalise_name(query)
+    names = {g: n for g, n in net.group_names.items()}
+    exact = [g for g, n in names.items() if normalise_name(n) == q]
+    if len(exact) == 1:
+        return exact[0]
+    partial = [g for g, n in names.items() if q and q in normalise_name(n)]
+    if len(partial) == 1:
+        return partial[0]
+    if len(partial) > 1:
+        cands = sorted(names[g] for g in partial)
+        raise StationNameError(f"'{query}' is ambiguous. Candidates: " + "; ".join(cands))
+    close = difflib.get_close_matches(q, [normalise_name(n) for n in names.values()], n=5, cutoff=0.6)
+    back = {normalise_name(n): n for n in names.values()}
+    hint = (" Did you mean: " + "; ".join(back[c] for c in close)) if close else ""
+    raise StationNameError(f"No station matches '{query}'.{hint}")
+
+
+def cmd_route(args) -> int:
+    from .explain import describe_no_route, describe_route, format_text
+    from .profiles import load_profiles
+    from .search import Planner
+    cfg = Config.load()
+    net = build_network(cfg, policy=args.policy)
+    profiles = load_profiles()
+    if args.profile not in profiles.profiles:
+        print(f"Unknown profile '{args.profile}'. Available: {', '.join(profiles.profiles)}", file=sys.stderr)
+        return 2
+    try:
+        o, d = match_station(net, args.origin), match_station(net, args.dest)
+    except StationNameError as e:
+        print(e, file=sys.stderr)
+        return 2
+    if o == d:
+        print("Start and end are the same station.", file=sys.stderr)
+        return 2
+    planner = Planner(net, profiles[args.profile], args.mode, frozenset(args.disable or ()))
+    r = planner.route(o, d)
+    desc = (describe_route(net, r, profiles, net.policy) if r is not None else
+            describe_no_route(net, o, d, profiles, args.profile, args.mode, net.policy))
+    print(json.dumps(desc, indent=2, ensure_ascii=False, default=str) if args.json else format_text(desc))
+    return 0 if r is not None else 1
+
+
+def cmd_transfer(args) -> int:
+    from .network import direction_towards, line_sequences, load_stations
+    from .profiles import load_profiles
+    from .search import Planner
+    cfg = Config.load()
+    net = build_network(cfg, policy=args.policy)
+    profiles = load_profiles()
+    try:
+        g_code = match_station(net, args.station)
+    except StationNameError as e:
+        print(e, file=sys.stderr)
+        return 2
+    codes = {net.stations[k[0]].line: k[0] for k in net.group_platforms(g_code)}
+    if args.from_line not in codes or args.to_line not in codes:
+        print(f"{net.group_names[g_code]} serves {', '.join(sorted(codes))}", file=sys.stderr)
+        return 2
+    dt = net.transfers[(codes[args.from_line], codes[args.to_line])]
+    seqs = line_sequences(load_stations())
+    want_db = direction_towards(args.to_line, args.towards, seqs) if args.towards else None
+    planner = Planner(net, profiles[args.profile])
+    print(f"{dt.station}: {args.from_line} -> {args.to_line}  [{dt.provenance}]  profile {args.profile}")
+    shown = set()
+    for (da, db), g in sorted(dt.variants.items()):
+        if want_db and db != want_db:
+            continue
+        l1 = planner.l1(g)
+        key = (g.variant, tuple(x.refs for x in l1))
+        towards = [s.name for s in seqs[args.to_line]][-1 if db == "+" else 0]
+        if key in shown:
+            continue
+        shown.add(key)
+        print(f"  towards {towards} (variant {g.variant}):")
+        if not l1:
+            print("    no allowed path")
+            continue
+        best = l1[0]
+        print(f"    best: {', '.join(r.split('#')[1] for r in best.refs)}  "
+              f"walk {best.metres:g} m, cost {best.cost:.1f}, unverified {best.unverified}")
+        up = sum(e.attrs.steps or 0 for e in best.edges if e.attrs.mode == "stairs" and e.attrs.walker_vertical == "up")
+        down = sum(e.attrs.steps or 0 for e in best.edges if e.attrs.mode == "stairs" and e.attrs.walker_vertical == "down")
+        print(f"    steps up {up}, steps down {down}")
+        for x in l1[1:]:
+            print(f"    also Pareto-optimal: {', '.join(r.split('#')[1] for r in x.refs)}  "
+                  f"walk {x.metres:g} m, cost {x.cost:.1f}")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m metro_router")
     sub = ap.add_subparsers(dest="cmd", required=True)
+    p_route = sub.add_parser("route", help="best route for a profile")
+    p_route.add_argument("--from", dest="origin", required=True)
+    p_route.add_argument("--to", dest="dest", required=True)
+    p_route.add_argument("--profile", required=True)
+    p_route.add_argument("--mode", choices=["platform", "street"], default="platform")
+    p_route.add_argument("--policy", choices=["conservative", "tmb_trust"], default=None,
+                         help="imputation policy (default: config/imputation.yaml)")
+    p_route.add_argument("--json", action="store_true")
+    p_route.add_argument("--disable", nargs="*", metavar="SOURCE_REF",
+                         help="treat these elements as out of service, e.g. sants_estacio_L3_L5#2.1")
+    p_tr = sub.add_parser("transfer", help="best path through one transfer for a profile")
+    p_tr.add_argument("--station", required=True)
+    p_tr.add_argument("--from-line", required=True)
+    p_tr.add_argument("--to-line", required=True)
+    p_tr.add_argument("--towards", help="terminus of the departing train (default: all)")
+    p_tr.add_argument("--profile", required=True)
+    p_tr.add_argument("--policy", choices=["conservative", "tmb_trust"], default=None)
     sub.add_parser("transfers", help="summarise all transfers (Phase 1 checkpoint)")
     p_ann = sub.add_parser("annotations", help="generate data/level_change_annotations.yaml")
     p_ann.add_argument("--force", action="store_true")
     args = ap.parse_args(argv)
 
+    if args.cmd == "route":
+        return cmd_route(args)
+    if args.cmd == "transfer":
+        return cmd_transfer(args)
     if args.cmd == "transfers":
         text = transfer_summary()
         REPORTS.mkdir(exist_ok=True)
