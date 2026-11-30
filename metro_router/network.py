@@ -13,8 +13,8 @@ from typing import Optional
 from .impute import (detour_ratios, imputed_graph, register_ratios, summarise_ratios,
                      write_prior_params)
 from .load import RAW, Config, load_stations, normalise_name
-from .model import (DirectedTransfer, PlatformNode, RideEdge, StationLine, StreetNode,
-                    haversine_m)
+from .model import (WARN_LIFT, DirectedTransfer, EdgeAttrs, PlatformNode, RideEdge,
+                    StationLine, StreetNode, haversine_m)
 from .transfers import (expand_transfer, load_annotations, load_measured,
                         platform_question_ids)
 
@@ -38,11 +38,54 @@ class Network:
     transfers: dict                     # (from_code, to_code) -> DirectedTransfer
     transfer_out: dict                  # (code, dir) -> [((code, dir), TransferGraph)]
     streets: dict = field(default_factory=dict)   # group_code -> StreetNode
+    access: dict = field(default_factory=dict)    # station_code -> (EdgeAttrs, ...) street<->platform
     ride_source: str = "haversine"
     ratio_rows: dict = field(default_factory=dict)
+    unknown_flight_steps: float = 45.0
+    access_source: str = "tmb_flags"
+
+    def __post_init__(self):
+        self._group_platforms = defaultdict(list)
+        for k, p in self.platforms.items():
+            self._group_platforms[p.group_code].append(k)
+        self.group_names = {}
+        for s in self.stations.values():
+            self.group_names.setdefault(s.group_code, s.name)
 
     def group_platforms(self, group_code: int) -> list:
-        return [k for k, p in self.platforms.items() if p.group_code == group_code]
+        return self._group_platforms.get(group_code, [])
+
+    @property
+    def groups(self) -> list:
+        return sorted(self.group_names)
+
+    def departing(self, key) -> bool:
+        return bool(self.ride_out.get(key))
+
+    def arriving(self, key) -> bool:
+        return key in self._arriving
+
+    def with_transfers(self, replace_graphs: dict) -> "Network":
+        """Copy with some transfer subgraphs replaced: {(from_code, to_code): {(da, db): graph}}."""
+        transfers = {}
+        for k, dt in self.transfers.items():
+            if k in replace_graphs:
+                dt = DirectedTransfer(dt.from_code, dt.to_code, dt.group_code, dt.station,
+                                      dt.provenance, dict(dt.variants))
+                dt.variants.update(replace_graphs[k])
+            transfers[k] = dt
+        transfer_out = defaultdict(list)
+        for (a, b), dt in transfers.items():
+            for (da, db), g in dt.variants.items():
+                transfer_out[(a, da)].append(((b, db), g))
+        net = Network(cfg=self.cfg, policy=self.policy, stations=self.stations,
+                      platforms=self.platforms, rides=self.rides, ride_out=self.ride_out,
+                      transfers=transfers, transfer_out=dict(transfer_out), streets=self.streets,
+                      access=self.access, ride_source=self.ride_source, ratio_rows=self.ratio_rows,
+                      unknown_flight_steps=self.unknown_flight_steps,
+                      access_source=self.access_source)
+        net._arriving = self._arriving
+        return net
 
 
 # ------------------------------------------------------------------ directions
@@ -289,6 +332,76 @@ def build_network(cfg: Optional[Config] = None, policy: Optional[str] = None,
                 transfers[key] = dt
 
     streets = {g: StreetNode(g, members[0].name) for g, members in groups.items()}
-    return Network(cfg=cfg, policy=policy, stations=by_code, platforms=platforms, rides=rides,
-                   ride_out=dict(ride_out), transfers=transfers, transfer_out=dict(transfer_out),
-                   streets=streets, ride_source=ride_source, ratio_rows=rows)
+    access, access_source = build_access(stations, cfg)
+    unknown_steps = cfg.get("network.unknown_flight_steps_cost", "measured_max")
+    if unknown_steps == "measured_max":
+        flights = [e.attrs.steps for _t, _c, g in measured.values() for e in g.edges
+                   if e.attrs.mode == "stairs" and e.attrs.steps is not None]
+        unknown_steps = max(flights)
+        cfg.set_runtime("network.unknown_flight_steps_cost", unknown_steps, "ASSUMPTION",
+                        f"cost-only step count for flights of unknown size: the largest of "
+                        f"{len(flights)} measured flights")
+    net = Network(cfg=cfg, policy=policy, stations=by_code, platforms=platforms, rides=rides,
+                  ride_out=dict(ride_out), transfers=transfers, transfer_out=dict(transfer_out),
+                  streets=streets, access=access, ride_source=ride_source, ratio_rows=rows,
+                  unknown_flight_steps=float(unknown_steps), access_source=access_source)
+    net._arriving = {r.to_key for r in rides}
+    return net
+
+
+# ------------------------------------------------------------------ street access
+
+def _accessos(group_code: int) -> Optional[list]:
+    """Per-entrance records from data/raw/accessos_{group}.json, or None if absent."""
+    path = RAW / f"accessos_{group_code}.json"
+    if not path.exists():
+        return None
+    from .load import load_raw_json
+    out = []
+    for f in load_raw_json(path).get("features", []):
+        p = f.get("properties", {})
+        lifts = p.get("NUM_ASCENSORS") or 0
+        try:
+            lifts = int(lifts)
+        except (TypeError, ValueError):
+            lifts = 0
+        out.append({"accessible": p.get("NOM_TIPUS_ACCESSIBILITAT") == "Accessible", "lifts": lifts,
+                    "name": p.get("NOM_ACCES", "")})
+    return out
+
+
+def build_access(stations: list, cfg: Config) -> tuple:
+    """station_code -> street<->platform options (used for entry and exit in street mode).
+
+    TMB flags: "Accessible" -> a lift path; "No accessible" -> stairs of unknown size and
+    direction. With data/raw/accessos_{group}.json: a lift path needs an entrance flagged
+    accessible with NUM_ASCENSORS >= 1 (and the station-line flagged accessible); stairs are
+    added when some entrance is not accessible. Provenance imputed_tmb; metres =
+    entry_exit_assumed_m (PLACEHOLDER).
+    """
+    metres = float(cfg.get("network.entry_exit_assumed_m"))
+    ass = ("network.entry_exit_assumed_m",)
+    out, used_files = {}, False
+    for s in stations:
+        lift = EdgeAttrs(
+            metres=metres, steps=0, walker_vertical="unknown", mode="elevator",
+            provenance="imputed_tmb", source_ref=f"access_{s.line}_{s.station_code}#lift",
+            warnings=("street access not walked; TMB flags this station-line accessible", WARN_LIFT),
+            assumptions=ass)
+        stairs = EdgeAttrs(
+            metres=metres, steps=None, walker_vertical="unknown", mode="stairs",
+            provenance="imputed_tmb", source_ref=f"access_{s.line}_{s.station_code}#stairs",
+            warnings=("street access not walked; stairs of unknown size and direction assumed",),
+            assumptions=ass + ("network.unknown_flight_steps_cost",))
+        entrances = _accessos(s.group_code)
+        if entrances is None:
+            out[s.station_code] = (lift,) if s.tmb_accessible else (stairs,)
+            continue
+        used_files = True
+        opts = []
+        if s.tmb_accessible and any(e["accessible"] and e["lifts"] >= 1 for e in entrances):
+            opts.append(lift)
+        if not entrances or any(not e["accessible"] for e in entrances) or not opts:
+            opts.append(stairs)
+        out[s.station_code] = tuple(opts)
+    return out, ("accessos" if used_files else "tmb_flags")

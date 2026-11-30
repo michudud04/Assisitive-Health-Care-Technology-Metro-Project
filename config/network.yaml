@@ -24,3 +24,18 @@ gap_unknown_tmb_accessible_ok:
     Train-platform gap at stations without a walk-through. If TMB flags the station-line
     "Accessible" the gap is treated as fine (0 cm); if "No accessible" it is treated as a
     gap of unknown height. Provenance imputed_tmb either way.
+
+unknown_flight_steps_cost:
+  value: measured_max
+  tag: ASSUMPTION
+  note: >-
+    Steps assumed for COST ONLY when a flight's size is unknown (imputed stairs, street access
+    at TMB "No accessible" stations): measured_max = the largest measured flight. Feasibility
+    never uses it: stairs of unknown size fail every step limit.
+
+entry_exit_assumed_m:
+  value: 50
+  tag: PLACEHOLDER
+  note: >-
+    Street mode only: walking metres between the street and a platform (lift path or stairs).
+    Not measured anywhere in our data.
