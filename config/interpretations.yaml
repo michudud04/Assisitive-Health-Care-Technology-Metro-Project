@@ -1,0 +1,96 @@
+# Interpretations of ambiguities in data/barcelona_metro_transfers.json.
+# The JSON and the docx are never edited; every reading of them lives here.
+# Defaults are the interpretations already written in the JSON (open_questions / caveats).
+# Allowed values for each toggle are in metro_router/transfers.py (TOGGLE_CHOICES);
+# evaluation runs every combination.
+# For *_replaces: a list = this segment is a parallel branch replacing those segments;
+# null = the segment is walked in series like any other.
+
+parsing:
+  distance_choice:
+    value: max
+    tag: ASSUMPTION
+    note: "Which end of a distance range to use (min | max). JSON caveat: use max for a conservative estimate."
+  extra_steps_as_steps:
+    value: true
+    tag: ASSUMPTION
+    note: "'+N extra steps' counted as stair steps (JSON caveat: may be paces; treat as steps to be conservative)."
+  unrecorded_distance_m:
+    value: 0
+    tag: ASSUMPTION
+    note: >-
+      Walking distance used where a walk exists but its length was not recorded: the ramps,
+      escalators and lift on the Zona Universitaria L3 platform (segment 1), the Espanya
+      incline (segment 3), and the Espanya segment 2 lift when that toggle is on. 0 m reproduces
+      the team's hand-calculated values; such edges carry a warning.
+
+collblanc:
+  seg5_replaces:
+    value: [3, 4]
+    tag: ASSUMPTION
+    open_question: collblanc_L9_L5#q1
+    note: "Segment 5 ('Alternative route', 32-37 m) replaces segments 3-4."
+  seg6_on_route:
+    value: true
+    tag: ASSUMPTION
+    open_question: collblanc_L9_L5#q2
+    note: "Segment 6 (escalator up or 43+2 stairs) is on the route after the L5 platform level, for both L5 directions."
+
+placa_de_sants:
+  seg8_walker_vertical:
+    value: down
+    tag: ASSUMPTION
+    open_question: placa_de_sants_L5_L1#q1
+    note: >-
+      After the outdoor walk the walker goes down into the L1 station, so the up escalator
+      cannot be used (down | up). Overrides the direction in data/level_change_annotations.yaml
+      for this segment.
+  seg9_seg11_alternatives:
+    value: none
+    tag: ASSUMPTION
+    open_question: placa_de_sants_L5_L1#q2
+    note: >-
+      none = stairs only at segments 9 and 11. unrecorded = additionally a hypothetical
+      step-free option (provenance imputed_default) for sensitivity analysis only.
+  gap_platform:
+    value: both
+    tag: ASSUMPTION
+    open_question: placa_de_sants_L5_L1#q3
+    note: "Which platform has the ~40 cm train-platform step: both (conservative) | L5 | L1."
+
+espanya:
+  seg6_replaces:
+    value: [5, 7]
+    tag: ASSUMPTION
+    open_question: espanya_L1_L3#q2
+    note: "Segment 6 (walk to the lift + lift) replaces segments 5 and 7."
+  seg2_elevator_on_route:
+    value: false
+    tag: ASSUMPTION
+    open_question: espanya_L1_L3#x1
+    note: >-
+      Segment 2 mentions a lift that "isn't needed (the ramp is enough)"; its location and
+      walking distance were not recorded. false = not used as a route option, because using
+      it would mean inventing its distance. Needed to reproduce the 240 m step-free value.
+  gap_platform:
+    value: L1
+    tag: ASSUMPTION
+    open_question: espanya_L1_L3#q4
+    note: >-
+      Which platform has the ~40 cm train-platform step: L1 | L3 | both. Team decision
+      (2026-11-30): L1 only, consistent with TMB flagging Espanya L1 "No accessible" and L3
+      "Accessible". The L3 platform gap is then imputed from the TMB flag (treated as fine).
+
+sants_estacio:
+  seg2_replaces:
+    value: [3]
+    tag: ASSUMPTION
+    open_question: sants_estacio_L3_L5#q2
+    note: >-
+      Segment 2 (15 m walk + lift) is the step-free alternative to segment 3. The only reading
+      the data allows: the source lists the lift as the step-free option to the stairs.
+  seg5_lift_on_route:
+    value: false
+    tag: ASSUMPTION
+    open_question: sants_estacio_L3_L5#q4
+    note: "The lift at the end of the L5 platform is a facility, not a mandatory part of the route."

@@ -1,0 +1,41 @@
+# Network-level settings. Every entry: value, tag (PLACEHOLDER | ASSUMPTION), note.
+# PLACEHOLDER = a number we picked only so the code runs; replace with a real value.
+# ASSUMPTION  = a reasoned modelling choice; listed in every route output that relies on it.
+
+ride_speed_mps:
+  value: 7.5
+  tag: PLACEHOLDER
+  note: >-
+    Average metro speed including dwell time, used as ride_seconds = haversine / speed.
+    Ignored when data/raw/gtfs.zip exists (GTFS stop_times are used instead).
+
+trust_unconfirmed_directions:
+  value: false
+  tag: ASSUMPTION
+  note: >-
+    While false, a walker_vertical in data/level_change_annotations.yaml with
+    confirmed: false counts as "unknown": it breaks both "avoid steps up" and
+    "avoid steps down", and makes up-only/down-only escalators unusable.
+
+gap_unknown_tmb_accessible_ok:
+  value: true
+  tag: ASSUMPTION
+  note: >-
+    Train-platform gap at stations without a walk-through. If TMB flags the station-line
+    "Accessible" the gap is treated as fine (0 cm); if "No accessible" it is treated as a
+    gap of unknown height. Provenance imputed_tmb either way.
+
+unknown_flight_steps_cost:
+  value: measured_max
+  tag: ASSUMPTION
+  note: >-
+    Steps assumed for COST ONLY when a flight's size is unknown (imputed stairs, street access
+    at TMB "No accessible" stations): measured_max = the largest measured flight. Feasibility
+    never uses it: stairs of unknown size fail every step limit.
+
+entry_exit_assumed_m:
+  value: 50
+  tag: PLACEHOLDER
+  note: >-
+    Street mode only: walking metres between the street and a platform (lift path or stairs).
+    Not measured anywhere in our data.

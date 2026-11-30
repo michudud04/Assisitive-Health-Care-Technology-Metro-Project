@@ -1,0 +1,9 @@
+# Route planner (metro_router) and tests
+pyyaml>=6.0
+pytest>=7.0
+hypothesis>=6.0
+# networkx is optional and not required by any code path.
+
+# Only for data/fetch_tmb_metro.py (network fetches; never used by tests or evaluation)
+requests
+python-dotenv

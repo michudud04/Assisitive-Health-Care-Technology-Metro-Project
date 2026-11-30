@@ -1,0 +1,108 @@
+{
+  "note": "Derived at runtime from the measured transfers (n = 5; step-free n = 3). Interpretation defaults from config/interpretations.yaml.",
+  "measured_transfers": {
+    "zona_universitaria_L3_L9": {
+      "straight_line_m": 55.6,
+      "shortest_m": 60.0,
+      "step_free_m": 125.0,
+      "ratio_shortest": 1.0799,
+      "ratio_step_free": 2.2497,
+      "tmb_both_accessible": true
+    },
+    "collblanc_L9_L5": {
+      "straight_line_m": 75.1,
+      "shortest_m": 77.0,
+      "step_free_m": null,
+      "ratio_shortest": 1.0247,
+      "ratio_step_free": null,
+      "tmb_both_accessible": true
+    },
+    "placa_de_sants_L5_L1": {
+      "straight_line_m": 253.3,
+      "shortest_m": 284.2,
+      "step_free_m": null,
+      "ratio_shortest": 1.1218,
+      "ratio_step_free": null,
+      "tmb_both_accessible": false
+    },
+    "espanya_L1_L3": {
+      "straight_line_m": 189.3,
+      "shortest_m": 225.0,
+      "step_free_m": 240.0,
+      "ratio_shortest": 1.1885,
+      "ratio_step_free": 1.2677,
+      "tmb_both_accessible": false
+    },
+    "sants_estacio_L3_L5": {
+      "straight_line_m": 189.3,
+      "shortest_m": 250.0,
+      "step_free_m": 265.0,
+      "ratio_shortest": 1.3209,
+      "ratio_step_free": 1.4001,
+      "tmb_both_accessible": true
+    }
+  },
+  "detour": {
+    "detour_shortest": 1.3209,
+    "detour_stepfree": 2.2497,
+    "ratio_shortest_min": 1.0247,
+    "ratio_shortest_max": 1.3209,
+    "ratio_stepfree_min": 1.2677,
+    "ratio_stepfree_max": 2.2497,
+    "n_shortest": 5,
+    "n_stepfree": 3
+  },
+  "simulation_prior": {
+    "n_flights": [
+      3,
+      1,
+      6,
+      2,
+      1
+    ],
+    "steps_per_flight": [
+      4,
+      8,
+      13,
+      15,
+      23,
+      24,
+      26,
+      34,
+      34,
+      38,
+      41,
+      43,
+      45
+    ],
+    "p_escalator": 0.6153846153846154,
+    "escalator_flight_counts": [
+      8,
+      13
+    ],
+    "escalator_running": {
+      "both": 1,
+      "up": 6
+    },
+    "p_lift_given_tmb_accessible": 0.6666666666666666,
+    "lift_counts": [
+      2,
+      3
+    ],
+    "ratio_shortest": [
+      1.0247,
+      1.3209
+    ],
+    "ratio_stepfree": [
+      1.2677,
+      2.2497
+    ],
+    "middle_up_share": 0.6666666666666666,
+    "middle_counts": [
+      4,
+      6
+    ],
+    "single_flight_up_share": 0.5,
+    "note": "Derived from n = 5 measured transfers (13 flights). p_lift_given_tmb_accessible rests on 3 transfers only: tiny n, treat as a rough guess."
+  }
+}

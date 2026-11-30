@@ -1,0 +1,60 @@
+{
+  "transfer": {
+    "station": "La Sagrera",
+    "from_line": "L1",
+    "from_code": 133,
+    "to_line": "L5",
+    "to_code": 526
+  },
+  "created_utc": "2026-11-30T16:16:51Z",
+  "git_hash": "b9a1b24181e884302fb02852787bc37c34542ad3",
+  "git_dirty": false,
+  "seed": "20261130",
+  "monte_carlo_samples": 2000,
+  "inputs": {
+    "straight_line_m": 123.7,
+    "tmb_both_accessible": true,
+    "measured_shortest_ratios": [
+      1.0247,
+      1.0799,
+      1.1218,
+      1.1885,
+      1.3209
+    ],
+    "measured_step_free_ratios": [
+      1.2677,
+      1.4001,
+      2.2497
+    ]
+  },
+  "prediction": {
+    "shortest_walk_m": {
+      "point": 141.9,
+      "low": 126.7,
+      "high": 163.4,
+      "rule": "straight-line x mean / min / max ratio of the measured transfers"
+    },
+    "step_free_route_probability": 0.667,
+    "step_free_walk_m": {
+      "low": 156.8,
+      "high": 278.2
+    },
+    "stair_flights_on_stairs_path": {
+      "mean": 2.6,
+      "p10": 1,
+      "p90": 6
+    },
+    "total_steps_on_stairs_path": {
+      "median": 49,
+      "p10": 15,
+      "p90": 163
+    },
+    "imputed_metres": {
+      "conservative": 163.4
+    }
+  },
+  "caveats": [
+    "prior from 5 walked transfers; P(step-free | TMB accessible) rests on n = 3",
+    "walker directions follow the platform rule (first flight up, last down)"
+  ]
+}
