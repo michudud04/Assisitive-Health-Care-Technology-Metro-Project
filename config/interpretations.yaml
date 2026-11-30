@@ -15,6 +15,14 @@ parsing:
     value: true
     tag: ASSUMPTION
     note: "'+N extra steps' counted as stair steps (JSON caveat: may be paces; treat as steps to be conservative)."
+  unrecorded_distance_m:
+    value: 0
+    tag: ASSUMPTION
+    note: >-
+      Walking distance used where a walk exists but its length was not recorded: the ramps,
+      escalators and lift on the Zona Universitaria L3 platform (segment 1), the Espanya
+      incline (segment 3), and the Espanya segment 2 lift when that toggle is on. 0 m reproduces
+      the team's hand-calculated values; such edges carry a warning.
 
 collblanc:
   seg5_replaces:
@@ -34,9 +42,9 @@ placa_de_sants:
     tag: ASSUMPTION
     open_question: placa_de_sants_L5_L1#q1
     note: >-
-      After the outdoor walk the walker goes down to L1, so the up escalator cannot be used.
-      This sets the annotated direction only; while trust_unconfirmed_directions is false
-      and the annotation is unconfirmed, it is still treated as unknown.
+      After the outdoor walk the walker goes down into the L1 station, so the up escalator
+      cannot be used (down | up). Overrides the direction in data/level_change_annotations.yaml
+      for this segment.
   seg9_seg11_alternatives:
     value: none
     tag: ASSUMPTION
@@ -75,7 +83,9 @@ sants_estacio:
     value: [3]
     tag: ASSUMPTION
     open_question: sants_estacio_L3_L5#q2
-    note: "Segment 2 (15 m walk + lift) is the step-free alternative to segment 3."
+    note: >-
+      Segment 2 (15 m walk + lift) is the step-free alternative to segment 3. The only reading
+      the data allows: the source lists the lift as the step-free option to the stairs.
   seg5_lift_on_route:
     value: false
     tag: ASSUMPTION

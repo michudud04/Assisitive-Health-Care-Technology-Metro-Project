@@ -54,13 +54,15 @@ def test_escalator_usability_trusted(cfg):
     assert not s8.attrs.escalator_usable
 
 
-def test_unconfirmed_is_unknown_by_default(measured):
-    for _t, _c, g in measured.values():
+def test_unconfirmed_is_unknown(cfg):
+    from metro_router.transfers import load_annotations
+    ann = {k: {**v, "confirmed": False} for k, v in load_annotations().items()}
+    m = load_measured(cfg, annotations=ann)
+    for _t, _c, g in m.values():
         for e in g.edges:
-            if not e.attrs.vertical_confirmed:
-                assert e.attrs.walker_vertical == "unknown"
-                if e.attrs.mode == "escalator" and e.attrs.escalator_running != "both":
-                    assert not e.attrs.escalator_usable
+            assert e.attrs.walker_vertical == "unknown"
+            if e.attrs.mode == "escalator" and e.attrs.escalator_running != "both":
+                assert not e.attrs.escalator_usable
 
 
 attrs_strategy = st.builds(

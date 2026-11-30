@@ -23,18 +23,18 @@ Stair flights on the shortest path: [38, 8, 13] (total 59 steps)
 Number of SRC→SNK paths: 24
 
 ```
-zona_universitaria_L3_L9#1.1     stairs        0.0 m  steps=38  walker=up (unconfirmed) -> planner sees unknown  [measured]
-zona_universitaria_L3_L9#1.2     escalator     0.0 m  walker=up (unconfirmed) -> planner sees unknown  running=None usable=False  [measured]
-zona_universitaria_L3_L9#1.3     elevator      0.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
-zona_universitaria_L3_L9#1.4     ramp          0.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
+zona_universitaria_L3_L9#1.1     stairs        0.0 m  steps=38  walker=up -> planner sees up  [measured]
+zona_universitaria_L3_L9#1.2     escalator     0.0 m  walker=up -> planner sees up  running=None usable=False  [measured]
+zona_universitaria_L3_L9#1.3     elevator      0.0 m  walker=up -> planner sees up  [measured]
+zona_universitaria_L3_L9#1.4     ramp          0.0 m  walker=up -> planner sees up  [measured]
 zona_universitaria_L3_L9#2       walk         20.0 m  [measured]
-zona_universitaria_L3_L9#3.1     stairs        0.0 m  steps=8  walker=up (unconfirmed) -> planner sees unknown  [measured]
-zona_universitaria_L3_L9#3.2     ramp         20.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
-zona_universitaria_L3_L9#4.1     stairs        0.0 m  steps=13  walker=up (unconfirmed) -> planner sees unknown  [measured]
-zona_universitaria_L3_L9#4.2     escalator    50.0 m  walker=up (unconfirmed) -> planner sees unknown  running=up usable=False  [measured]
-zona_universitaria_L3_L9#4.3     ramp         45.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
+zona_universitaria_L3_L9#3.1     stairs        0.0 m  steps=8  walker=up -> planner sees up  [measured]
+zona_universitaria_L3_L9#3.2     ramp         20.0 m  walker=up -> planner sees up  [measured]
+zona_universitaria_L3_L9#4.1     stairs        0.0 m  steps=13  walker=up -> planner sees up  [measured]
+zona_universitaria_L3_L9#4.2     escalator    50.0 m  walker=up -> planner sees up  running=up usable=True  [measured]
+zona_universitaria_L3_L9#4.3     ramp         45.0 m  walker=up -> planner sees up  [measured]
 zona_universitaria_L3_L9#5       walk         30.0 m  [measured]
-zona_universitaria_L3_L9#6.1     elevator      0.0 m  walker=down (unconfirmed) -> planner sees unknown  [measured]
+zona_universitaria_L3_L9#6.1     elevator      0.0 m  walker=down -> planner sees down  [measured]
 zona_universitaria_L3_L9#7       walk         10.0 m  [measured]
 ```
 
@@ -48,13 +48,13 @@ Number of SRC→SNK paths: 8
 
 ```
 collblanc_L9_L5#1                walk         40.0 m  [measured]
-collblanc_L9_L5#2.1              escalator    10.0 m  walker=up (unconfirmed) -> planner sees unknown  running=None usable=False  [measured]
-collblanc_L9_L5#2.2              elevator      0.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
+collblanc_L9_L5#2.1              escalator    10.0 m  walker=up -> planner sees up  running=None usable=False  [measured]
+collblanc_L9_L5#2.2              elevator      0.0 m  walker=up -> planner sees up  [measured]
 collblanc_L9_L5#3                walk         18.0 m  [measured]
 collblanc_L9_L5#4                walk         22.0 m  [measured]
 collblanc_L9_L5#5                walk         37.0 m  [measured]
-collblanc_L9_L5#6.1              stairs        0.0 m  steps=45  walker=up (unconfirmed) -> planner sees unknown  [measured]
-collblanc_L9_L5#6.2              escalator     0.0 m  walker=up (unconfirmed) -> planner sees unknown  running=up usable=False  [measured]
+collblanc_L9_L5#6.1              stairs        0.0 m  steps=45  walker=down -> planner sees down  [measured]
+collblanc_L9_L5#6.2              escalator     0.0 m  walker=down -> planner sees down  running=up usable=False  [measured]
 ```
 
 Other-direction variant (segments kept: ['1', '2', '3', '6']): shortest 58 m
@@ -74,19 +74,19 @@ Number of SRC→SNK paths: 8
 
 ```
 placa_de_sants_L5_L1#1           walk         20.0 m  [measured]
-placa_de_sants_L5_L1#2.1         stairs        0.0 m  steps=43  walker=up (unconfirmed) -> planner sees unknown  [measured]
-placa_de_sants_L5_L1#2.2         escalator     0.0 m  walker=up (unconfirmed) -> planner sees unknown  running=up usable=False  [measured]
-placa_de_sants_L5_L1#3.1         stairs        3.0 m  steps=24  walker=up (unconfirmed) -> planner sees unknown  [measured]
-placa_de_sants_L5_L1#3.2         escalator     3.0 m  walker=up (unconfirmed) -> planner sees unknown  running=both usable=True  [measured]
+placa_de_sants_L5_L1#2.1         stairs        0.0 m  steps=43  walker=up -> planner sees up  [measured]
+placa_de_sants_L5_L1#2.2         escalator     0.0 m  walker=up -> planner sees up  running=up usable=True  [measured]
+placa_de_sants_L5_L1#3.1         stairs        3.0 m  steps=24  walker=up -> planner sees up  [measured]
+placa_de_sants_L5_L1#3.2         escalator     3.0 m  walker=up -> planner sees up  running=both usable=True  [measured]
 placa_de_sants_L5_L1#4           exit          0.0 m  barriers=['push_door']  [measured]
 placa_de_sants_L5_L1#5           walk          1.2 m  [measured]
-placa_de_sants_L5_L1#6.1         stairs       28.0 m  steps=23  walker=up (unconfirmed) -> planner sees unknown  [measured]
+placa_de_sants_L5_L1#6.1         stairs       28.0 m  steps=23  walker=up -> planner sees up  [measured]
 placa_de_sants_L5_L1#7           walk        200.0 m  outdoor  [measured]
-placa_de_sants_L5_L1#8.1         stairs        0.0 m  steps=26  walker=down (unconfirmed) -> planner sees unknown  [measured]
-placa_de_sants_L5_L1#8.2         escalator     0.0 m  walker=down (unconfirmed) -> planner sees unknown  running=up usable=False  [measured]
-placa_de_sants_L5_L1#9.1         stairs       15.0 m  steps=15  walker=down (unconfirmed) -> planner sees unknown  [measured]
+placa_de_sants_L5_L1#8.1         stairs        0.0 m  steps=26  walker=down -> planner sees down  [measured]
+placa_de_sants_L5_L1#8.2         escalator     0.0 m  walker=down -> planner sees down  running=up usable=False  [measured]
+placa_de_sants_L5_L1#9.1         stairs       15.0 m  steps=15  walker=down -> planner sees down  [measured]
 placa_de_sants_L5_L1#10          walk         17.0 m  [measured]
-placa_de_sants_L5_L1#11.1        stairs        0.0 m  steps=34  walker=down (unconfirmed) -> planner sees unknown  [measured]
+placa_de_sants_L5_L1#11.1        stairs        0.0 m  steps=34  walker=down -> planner sees down  [measured]
 ```
 
 Open questions:
@@ -104,14 +104,14 @@ Number of SRC→SNK paths: 6
 
 ```
 espanya_L1_L3#1                  walk         85.0 m  [measured]
-espanya_L1_L3#2.1                stairs        0.0 m  steps=4  walker=unknown (unconfirmed) -> planner sees unknown  [measured]
-espanya_L1_L3#2.2                ramp         15.0 m  walker=unknown (unconfirmed) -> planner sees unknown  [measured]
+espanya_L1_L3#2.1                stairs        0.0 m  steps=4  walker=up -> planner sees up  [measured]
+espanya_L1_L3#2.2                ramp         15.0 m  walker=up -> planner sees up  [measured]
 espanya_L1_L3#3                  incline       0.0 m  walker=unknown (unconfirmed) -> planner sees unknown  [measured]
 espanya_L1_L3#4                  walk        100.0 m  [measured]
 espanya_L1_L3#5                  walk         30.0 m  [measured]
-espanya_L1_L3#6.1                elevator     30.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
-espanya_L1_L3#7.1                stairs        0.0 m  steps=41  walker=up (unconfirmed) -> planner sees unknown  [measured]
-espanya_L1_L3#7.2                escalator     0.0 m  walker=up (unconfirmed) -> planner sees unknown  running=up usable=False  [measured]
+espanya_L1_L3#6.1                elevator     30.0 m  walker=down -> planner sees down  [measured]
+espanya_L1_L3#7.1                stairs        0.0 m  steps=41  walker=down -> planner sees down  [measured]
+espanya_L1_L3#7.2                escalator     0.0 m  walker=down -> planner sees down  running=up usable=False  [measured]
 espanya_L1_L3#8                  walk         10.0 m  [measured]
 ```
 
@@ -132,9 +132,9 @@ Number of SRC→SNK paths: 3
 
 ```
 sants_estacio_L3_L5#1            walk         90.0 m  [measured]
-sants_estacio_L3_L5#2.1          elevator     15.0 m  walker=up (unconfirmed) -> planner sees unknown  [measured]
-sants_estacio_L3_L5#3.1          stairs        0.0 m  steps=34  walker=up (unconfirmed) -> planner sees unknown  [measured]
-sants_estacio_L3_L5#3.2          escalator     0.0 m  walker=up (unconfirmed) -> planner sees unknown  running=up usable=False  [measured]
+sants_estacio_L3_L5#2.1          elevator     15.0 m  walker=up -> planner sees up  [measured]
+sants_estacio_L3_L5#3.1          stairs        0.0 m  steps=34  walker=up -> planner sees up  [measured]
+sants_estacio_L3_L5#3.2          escalator     0.0 m  walker=up -> planner sees up  running=up usable=True  [measured]
 sants_estacio_L3_L5#4            walk        160.0 m  [measured]
 sants_estacio_L3_L5#5            walk          0.0 m  [measured]
 ```

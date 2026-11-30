@@ -60,6 +60,7 @@ class EdgeAttrs:
     assumptions: tuple = ()         # ids of PLACEHOLDER / ASSUMPTION values this edge relies on
     annotated_vertical: str = "unknown"   # direction as annotated, before trust rule
     vertical_confirmed: bool = False
+    vertical_basis: str = "unknown"       # recorded | platform_rule | data_cue | ... (annotations)
 
     def __post_init__(self):
         assert self.mode in MODES, self.mode

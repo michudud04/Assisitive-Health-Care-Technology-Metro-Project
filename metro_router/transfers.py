@@ -42,17 +42,26 @@ NAMESPACE = {
     "sants_estacio": "sants_estacio_L3_L5",
 }
 
-# Allowed values per toggle. Evaluation runs every combination.
+# Allowed values per toggle; the first value is the default (it must match config). Evaluation
+# runs every combination. Only readings that no recorded statement contradicts are listed:
+#   collblanc.seg5_replaces   [4] and null dropped: "+5 m if coming from the escalator" puts the
+#                             start of segment 5 at the escalator/lift, i.e. before segment 3,
+#                             and "Alternative route" rules out walking it in series.
+#   espanya.seg6_replaces     [7] reads "+30 m" as relative to the previous row (as Collblanc's
+#                             "+22 m (40 m total)"). [5] and null dropped: the source lists the lift
+#                             as the step-free option, i.e. the alternative to segment 7's stairs.
+#   sants_estacio.seg2_replaces  only [3]: the lift is listed as the step-free option to the stairs.
+#   placa_de_sants.seg8_walker_vertical  "unknown" dropped: directions are fixed by team decision.
 TOGGLE_CHOICES = {
-    "interp.collblanc.seg5_replaces": [[3, 4], [3], [4], None],
+    "interp.collblanc.seg5_replaces": [[3, 4], [3]],
     "interp.collblanc.seg6_on_route": [True, False],
-    "interp.placa_de_sants.seg8_walker_vertical": ["down", "up", "unknown"],
+    "interp.placa_de_sants.seg8_walker_vertical": ["down", "up"],
     "interp.placa_de_sants.seg9_seg11_alternatives": ["none", "unrecorded"],
     "interp.placa_de_sants.gap_platform": ["both", "L5", "L1"],
-    "interp.espanya.seg6_replaces": [[5, 7], [5], [7], None],
+    "interp.espanya.seg6_replaces": [[5, 7], [7]],
     "interp.espanya.seg2_elevator_on_route": [False, True],
     "interp.espanya.gap_platform": ["both", "L1", "L3"],
-    "interp.sants_estacio.seg2_replaces": [[3], None],
+    "interp.sants_estacio.seg2_replaces": [[3]],
     "interp.sants_estacio.seg5_lift_on_route": [False, True],
 }
 PARSING_CHOICES = {
@@ -99,32 +108,59 @@ EXTRA_OPEN_QUESTIONS = {
                         "distance were not recorded, so it is not used as a route option by default.",
 }
 
-# Best inference of the walker's vertical direction per level-change segment.
-INFERRED_VERTICAL = {
-    ("zona_universitaria_L3_L9", 1): ("up", "37 steps leaving the L3 platform; the route climbs to "
-                                      "the top of the level-3 lift (segment 6: elevator 3 -> -1)"),
-    ("zona_universitaria_L3_L9", 3): ("up", "between segment 1 and segment 4 ('escalator going up'), "
-                                      "before the level-3 lift top"),
-    ("zona_universitaria_L3_L9", 4): ("up", "'escalator going up' offered as the step-free option "
-                                      "suggests the walker goes up"),
-    ("zona_universitaria_L3_L9", 6): ("down", "elevator 3 -> -1"),
-    ("collblanc_L9_L5", 2): ("up", "WEAK: chain of 6 escalators from the L9S platform, followed by "
-                             "'escalator up' in segment 6; assumes L9S is below L5 here"),
-    ("collblanc_L9_L5", 6): ("up", "'Escalator up or stairs' suggests the walker goes up"),
-    ("placa_de_sants_L5_L1", 2): ("up", "'Escalator up or stairs' suggests the walker goes up"),
-    ("placa_de_sants_L5_L1", 3): ("up", "after segment 2 (up), before the exit (segment 4); the "
-                                  "route leaves the station"),
-    ("placa_de_sants_L5_L1", 6): ("up", "last staircase before the outdoor walk; the route leaves "
-                                  "the station towards street level"),
-    ("placa_de_sants_L5_L1", 8): ("down", "after the outdoor walk the route re-enters and goes down to "
-                                  "L1 (JSON open question 1); the escalator is listed as 'up'"),
-    ("placa_de_sants_L5_L1", 9): ("down", "after re-entering, on the way down to the L1 platform"),
-    ("placa_de_sants_L5_L1", 11): ("down", "last staircase before the L1 platform, after re-entering"),
-    ("espanya_L1_L3", 2): ("unknown", "no cue: 4 steps or a ramp, direction not recorded"),
-    ("espanya_L1_L3", 6): ("up", "lift branch replacing segment 7 ('Escalator up or stairs')"),
-    ("espanya_L1_L3", 7): ("up", "'Escalator up or stairs' suggests the walker goes up"),
-    ("sants_estacio_L3_L5", 2): ("up", "lift branch replacing segment 3 ('Escalator up or stairs')"),
-    ("sants_estacio_L3_L5", 3): ("up", "'Escalator up or stairs' suggests the walker goes up"),
+# Walker direction per level-change segment (team decision, 2026-11-30).
+# No online source gave per-staircase directions (searched TMB news, Wikipedia, Transit), so:
+#   recorded       the direction is in the walk-through itself (e.g. "Elevator (3 -> -1)")
+#   platform_rule  team rule: steps connected to a platform have their lower side at the
+#                  platform, so the walker goes UP when leaving a platform and DOWN when
+#                  reaching one
+#   data_cue       a level change between two passages; chosen from cues in the notes
+DIRECTION_BASES = ("recorded", "platform_rule", "data_cue", "online_source", "arbitrary")
+DIRECTION_DECISIONS = {
+    ("zona_universitaria_L3_L9", 1): ("up", "platform_rule",
+                                      "first level change after the L3 platform"),
+    ("zona_universitaria_L3_L9", 3): ("up", "data_cue",
+                                      "between segment 1 (up) and segment 4 ('escalator going up'); "
+                                      "the route rises to the top of the level-3 lift"),
+    ("zona_universitaria_L3_L9", 4): ("up", "data_cue",
+                                      "'escalator going up' is offered as the step-free option"),
+    ("zona_universitaria_L3_L9", 6): ("down", "recorded",
+                                      "'Elevator (3 -> -1)'; also the last level change before the "
+                                      "L9S platform (platform rule agrees)"),
+    ("collblanc_L9_L5", 2): ("up", "platform_rule",
+                             "first level change after the L9S platform (segment 1 walks along it)"),
+    ("collblanc_L9_L5", 6): ("down", "platform_rule",
+                             "last level change before the L5 platform as recorded; the up "
+                             "escalator then serves the opposite direction (L5 -> L9S)"),
+    ("placa_de_sants_L5_L1", 2): ("up", "platform_rule",
+                                  "first level change after the L5 platform"),
+    ("placa_de_sants_L5_L1", 3): ("up", "data_cue",
+                                  "after segment 2 (up) and before the exit door (segment 4); the "
+                                  "route is heading out to the street"),
+    ("placa_de_sants_L5_L1", 6): ("up", "data_cue",
+                                  "stairs between the ticket machine (segment 5) and the outdoor "
+                                  "walk (segment 7): the street is above the station"),
+    ("placa_de_sants_L5_L1", 8): ("down", "data_cue",
+                                  "first level change after the outdoor walk, entering the L1 "
+                                  "station (JSON open question 1); overridable in interpretations.yaml"),
+    ("placa_de_sants_L5_L1", 9): ("down", "data_cue",
+                                  "between the street entrance (segment 8) and the L1 platform"),
+    ("placa_de_sants_L5_L1", 11): ("down", "platform_rule",
+                                   "last level change before the L1 platform"),
+    ("espanya_L1_L3", 2): ("up", "platform_rule",
+                           "first level change after the L1 platform (segment 1 walks its full length)"),
+    ("espanya_L1_L3", 6): ("down", "platform_rule",
+                           "last level change before the L3 platform (segment 8: walk to the train). "
+                           "Consistent with a TMB news item (seen only as a search summary) that "
+                           "describes lifts linking each L3 track to an intermediate vestibule level "
+                           "with the L1-L3 corridor"),
+    ("espanya_L1_L3", 7): ("down", "platform_rule",
+                           "last level change before the L3 platform (segment 8: walk to the train)"),
+    ("sants_estacio_L3_L5", 2): ("up", "platform_rule",
+                                 "lift branch replacing segment 3 (same level change)"),
+    ("sants_estacio_L3_L5", 3): ("up", "platform_rule",
+                                 "first level change after the L3 platform (segment 1 walks along it "
+                                 "towards L5)"),
 }
 
 
@@ -157,14 +193,16 @@ def default_annotations(transfers_json: dict) -> list:
         for s in t["segments"]:
             if s["type"] != "level_change":
                 continue
-            vert, cue = INFERRED_VERTICAL.get((t["id"], s["order"]), ("unknown", "no cue"))
+            decided = DIRECTION_DECISIONS.get((t["id"], s["order"]))
+            vert, basis, cue = decided if decided else ("unknown", "arbitrary", "no decision")
             entries.append({
                 "transfer_id": t["id"],
                 "order": s["order"],
                 "description": s["description"],
                 "walker_vertical": vert,
+                "basis": basis,
                 "inferred_from": cue,
-                "confirmed": False,
+                "confirmed": decided is not None,
             })
     return entries
 
@@ -174,9 +212,21 @@ ANNOTATION_HEADER = """\
 # in the measured direction of each transfer (from_line -> to_line).
 # Generated by `python -m metro_router annotations`. Edit by hand:
 #   walker_vertical: up | down | unknown
-#   confirmed: true once a team member has checked it (on site or in the original notes).
+#   basis: recorded | platform_rule | data_cue | online_source | arbitrary
+#     platform_rule = team rule (2026-11-30): steps connected to a platform have their lower
+#     side at the platform (walker goes up when leaving a platform, down when reaching one).
+#   confirmed: true = accepted by the team for routing. Every route that uses a direction whose
+#     basis is not "recorded" carries a warning saying so.
 # While network.trust_unconfirmed_directions is false, unconfirmed entries count as "unknown".
 """
+
+BASIS_LABEL = {
+    "recorded": "recorded in the walk-through",
+    "platform_rule": "platform rule (platform is the lower side), not recorded on site",
+    "data_cue": "inferred from the notes, not recorded on site",
+    "online_source": "online source, not recorded on site",
+    "arbitrary": "chosen arbitrarily, not recorded on site",
+}
 
 
 def write_annotations(path: Path = ANNOTATIONS_PATH, force: bool = False) -> bool:
@@ -269,7 +319,9 @@ def _apply_toggles(t: dict, cfg: Config, variant: str) -> list:
         if not cfg.get("interp.espanya.seg2_elevator_on_route"):
             by[2]["options"] = [o for o in by[2]["options"] if o["mode"] != "elevator"]
         else:
-            by[2]["extra_warnings"].append("lift location and walking distance not recorded")
+            for o in by[2]["options"]:
+                if o["mode"] == "elevator":
+                    o["_unrecorded_distance"] = True
     elif tid == "sants_estacio_L3_L5":
         by[2]["alt"] = cfg.get("interp.sants_estacio.seg2_replaces")
         if cfg.get("interp.sants_estacio.seg5_lift_on_route"):
@@ -286,23 +338,50 @@ def _apply_toggles(t: dict, cfg: Config, variant: str) -> list:
 
 
 def _vertical(tid: str, order: int, annotations: dict, cfg: Config) -> tuple:
-    """(effective, annotated, confirmed, assumption_ids)."""
+    """(effective, annotated, confirmed, basis, assumption_ids, warnings) for one segment."""
     entry = annotations.get((tid, order))
     if entry is None:
-        return "unknown", "unknown", False, ()
+        return "unknown", "unknown", False, "unknown", (), ()
     annotated = entry["walker_vertical"]
-    assumptions = []
+    basis = entry.get("basis", "arbitrary")
+    assumptions, warnings = [], []
     if tid == "placa_de_sants_L5_L1" and order == 8:
-        annotated = cfg.get("interp.placa_de_sants.seg8_walker_vertical")
-        assumptions.append("interp.placa_de_sants.seg8_walker_vertical")
+        key = "interp.placa_de_sants.seg8_walker_vertical"
+        if cfg.get(key) != annotated:
+            basis = "interpretation"
+        annotated = cfg.get(key)
+        assumptions.append(key)
     confirmed = bool(entry.get("confirmed"))
     trust = bool(cfg.get("network.trust_unconfirmed_directions"))
     if confirmed or annotated == "unknown":
         effective = annotated
+        if annotated != "unknown" and basis != "recorded":
+            label = BASIS_LABEL.get(basis, "set in config/interpretations.yaml, not recorded on site")
+            warnings.append(f"walker goes {annotated} here: {label}")
     else:
         assumptions.append("network.trust_unconfirmed_directions")
         effective = annotated if trust else "unknown"
-    return effective, annotated, confirmed, tuple(assumptions)
+        warnings.append("walker direction inferred, not confirmed"
+                        + ("" if trust else " (treated as unknown)"))
+    return effective, annotated, confirmed, basis, tuple(assumptions), tuple(warnings)
+
+
+def _unrecorded_distance(seg: dict, option: Optional[dict], first_order: int) -> bool:
+    """True where a walk exists but its length was not recorded (counted as
+    interp.parsing.unrecorded_distance_m): ramps and inclines without a distance, facilities
+    whose position is given but not their distance at the first segment, and options flagged
+    while applying toggles."""
+    if seg.get("distance_m") is not None:
+        return False
+    if option is None:
+        return seg["type"] == "incline"
+    if option.get("distance_m") is not None:
+        return False
+    if option.get("_unrecorded_distance"):
+        return True
+    if option["mode"] == "ramp":
+        return True
+    return bool(option.get("location")) and seg["order"] == first_order
 
 
 # ------------------------------------------------------------------ expansion
@@ -328,6 +407,8 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
     base_warn = []
     if not t.get("lines_verified", True):
         base_warn.append("lines deduced from route order, not written in the notes")
+    unrecorded_m = float(cfg.get("interp.parsing.unrecorded_distance_m", 0.0))
+    first_order = min(s["order"] for s in t["segments"])
 
     edges = []
     for s in segs:
@@ -344,42 +425,52 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
             v = node_after[main_orders[max(idx)]]
 
         shared, shared_warn, shared_range = _dist(s.get("distance_m"), choice)
-        eff, annotated, confirmed, v_assump = _vertical(tid, order, annotations, cfg)
+        eff, annotated, confirmed, basis, v_assump, v_warn = _vertical(tid, order, annotations, cfg)
         qids = _segment_question_ids(tid, order)
         toggles = _toggle_keys_for(tid, order)
         barriers = tuple(b["type"] for b in s.get("barriers", []))
         seg_warn = list(base_warn) + list(s["extra_warnings"]) + list(shared_warn)
-        if s["type"] == "level_change" and not confirmed and annotated != "unknown":
-            seg_warn.append("walker direction inferred, not confirmed"
-                            + ("" if eff != "unknown" else " (treated as unknown)"))
         for b in s.get("barriers", []):
             seg_warn.append(f"barrier: {b['type']}" + (f" ({b['notes']})" if b.get("notes") else ""))
         if s.get("outdoor"):
             seg_warn.append("outdoor walk")
         common = dict(barriers=barriers, outdoor=bool(s.get("outdoor")), provenance="measured",
                       open_question_ids=qids, annotated_vertical=annotated,
-                      vertical_confirmed=confirmed)
+                      vertical_confirmed=confirmed, vertical_basis=basis)
         base_assump = list(toggles) + (["interp.parsing.distance_choice"] if shared_range else [])
+        unrec_warn = f"walking distance not recorded (counted as {unrecorded_m:g} m)"
 
         options = s.get("options") or []
         if not options:
             mode = {"walk": "walk", "exit": "exit", "incline": "incline",
                     "arrival": "walk"}.get(s["type"], "walk")
             w = list(seg_warn)
+            metres = shared
+            assump = list(base_assump)
             if mode == "incline":
                 w.append("incline: gradient and length not recorded")
+                w.extend(v_warn)
+                assump.extend(v_assump)
+            if _unrecorded_distance(s, None, first_order):
+                metres = unrecorded_m
+                w.append(unrec_warn)
+                assump.append("interp.parsing.unrecorded_distance_m")
             edges.append(TEdge(u, v, EdgeAttrs(
-                metres=shared, steps=0, walker_vertical=eff if mode == "incline" else "unknown",
+                metres=metres, steps=0, walker_vertical=eff if mode == "incline" else "unknown",
                 mode=mode, source_ref=f"{tid}#{order}", warnings=tuple(w),
-                assumptions=tuple(base_assump) + (v_assump if mode == "incline" else ()), **common)))
+                assumptions=tuple(assump), **common)))
             continue
 
         for i, o in enumerate(options, 1):
             extra, extra_warn, extra_range = _dist(o.get("distance_m"), choice)
-            w = list(seg_warn) + list(extra_warn)
+            w = list(seg_warn) + list(extra_warn) + list(v_warn)
             assump = list(base_assump) + list(v_assump)
             if extra_range and "interp.parsing.distance_choice" not in assump:
                 assump.append("interp.parsing.distance_choice")
+            if _unrecorded_distance(s, o, first_order):
+                extra = unrecorded_m
+                w.append(unrec_warn)
+                assump.append("interp.parsing.unrecorded_distance_m")
             mode = o["mode"]
             steps, running = 0, None
             prov = "measured"
