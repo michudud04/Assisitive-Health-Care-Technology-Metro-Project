@@ -1,0 +1,600 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4888",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.07311333,
+          41.30382333
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 3,
+        "CODI_ESTACIO_LINIA": 9103,
+        "ID_GRUP_ESTACIO": 903,
+        "CODI_GRUP_ESTACIO": 6660903,
+        "ID_ESTACIO": 315,
+        "CODI_ESTACIO": 903,
+        "NOM_ESTACIO": "Aeroport T2",
+        "ORDRE_ESTACIO": 2,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4887",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11125373,
+          41.3334846
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 10,
+        "CODI_ESTACIO_LINIA": 9110,
+        "ID_GRUP_ESTACIO": 910,
+        "CODI_GRUP_ESTACIO": 6660910,
+        "ID_ESTACIO": 322,
+        "CODI_ESTACIO": 910,
+        "NOM_ESTACIO": "Mercabarna",
+        "ORDRE_ESTACIO": 8,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4886",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1116208,
+          41.38374174
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 18,
+        "CODI_ESTACIO_LINIA": 9118,
+        "ID_GRUP_ESTACIO": 314,
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 330,
+        "CODI_ESTACIO": 918,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ORDRE_ESTACIO": 15,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L3L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4885",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.07115199,
+          41.28829484
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 1,
+        "CODI_ESTACIO_LINIA": 9101,
+        "ID_GRUP_ESTACIO": 901,
+        "CODI_GRUP_ESTACIO": 6660901,
+        "ID_ESTACIO": 313,
+        "CODI_ESTACIO": 901,
+        "NOM_ESTACIO": "Aeroport T1",
+        "ORDRE_ESTACIO": 1,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4884",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.07347106,
+          41.31122536
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 4,
+        "CODI_ESTACIO_LINIA": 9104,
+        "ID_GRUP_ESTACIO": 904,
+        "CODI_GRUP_ESTACIO": 6660904,
+        "ID_ESTACIO": 316,
+        "CODI_ESTACIO": 904,
+        "NOM_ESTACIO": "Mas Blau",
+        "ORDRE_ESTACIO": 3,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4883",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.08792943,
+          41.31662845
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 5,
+        "CODI_ESTACIO_LINIA": 9105,
+        "ID_GRUP_ESTACIO": 905,
+        "CODI_GRUP_ESTACIO": 6660905,
+        "ID_ESTACIO": 317,
+        "CODI_ESTACIO": 905,
+        "NOM_ESTACIO": "Parc Nou",
+        "ORDRE_ESTACIO": 4,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4882",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0899271,
+          41.33199264
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 7,
+        "CODI_ESTACIO_LINIA": 9107,
+        "ID_GRUP_ESTACIO": 907,
+        "CODI_GRUP_ESTACIO": 6660907,
+        "ID_ESTACIO": 319,
+        "CODI_ESTACIO": 907,
+        "NOM_ESTACIO": "El Prat Estació",
+        "ORDRE_ESTACIO": 6,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4881",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10307309,
+          41.32911864
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 9,
+        "CODI_ESTACIO_LINIA": 9109,
+        "ID_GRUP_ESTACIO": 909,
+        "CODI_GRUP_ESTACIO": 6660909,
+        "ID_ESTACIO": 321,
+        "CODI_ESTACIO": 909,
+        "NOM_ESTACIO": "Les Moreres",
+        "ORDRE_ESTACIO": 7,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4880",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12740125,
+          41.34166355
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 11,
+        "CODI_ESTACIO_LINIA": 9111,
+        "ID_GRUP_ESTACIO": 911,
+        "CODI_GRUP_ESTACIO": 6660911,
+        "ID_ESTACIO": 323,
+        "CODI_ESTACIO": 911,
+        "NOM_ESTACIO": "Parc Logístic",
+        "ORDRE_ESTACIO": 9,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-487f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1304515,
+          41.35198805
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 12,
+        "CODI_ESTACIO_LINIA": 9112,
+        "ID_GRUP_ESTACIO": 912,
+        "CODI_GRUP_ESTACIO": 6660912,
+        "ID_ESTACIO": 324,
+        "CODI_ESTACIO": 912,
+        "NOM_ESTACIO": "Fira",
+        "ORDRE_ESTACIO": 10,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-487e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12592378,
+          41.35756043
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 13,
+        "CODI_ESTACIO_LINIA": 9113,
+        "ID_GRUP_ESTACIO": 913,
+        "CODI_GRUP_ESTACIO": 6660913,
+        "ID_ESTACIO": 325,
+        "CODI_ESTACIO": 913,
+        "NOM_ESTACIO": "Europa | Fira",
+        "ORDRE_ESTACIO": 11,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-487d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11799258,
+          41.36089363
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 14,
+        "CODI_ESTACIO_LINIA": 9114,
+        "ID_GRUP_ESTACIO": 914,
+        "CODI_GRUP_ESTACIO": 6660914,
+        "ID_ESTACIO": 326,
+        "CODI_ESTACIO": 914,
+        "NOM_ESTACIO": "Can Tries | Gornal",
+        "ORDRE_ESTACIO": 12,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9SL10S",
+        "PICTO_GRUP": "L9SL10S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-487c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11575611,
+          41.36822262
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 16,
+        "CODI_ESTACIO_LINIA": 9115,
+        "ID_GRUP_ESTACIO": 117,
+        "CODI_GRUP_ESTACIO": 6660117,
+        "ID_ESTACIO": 328,
+        "CODI_ESTACIO": 915,
+        "NOM_ESTACIO": "Torrassa",
+        "ORDRE_ESTACIO": 13,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9SL10S",
+        "PICTO_GRUP": "L1L9SL10S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-487b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11839717,
+          41.37605648
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 17,
+        "CODI_ESTACIO_LINIA": 9116,
+        "ID_GRUP_ESTACIO": 515,
+        "CODI_GRUP_ESTACIO": 6660515,
+        "ID_ESTACIO": 329,
+        "CODI_ESTACIO": 916,
+        "NOM_ESTACIO": "Collblanc",
+        "ORDRE_ESTACIO": 14,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9SL10S",
+        "PICTO_GRUP": "L5L9SL10S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-487a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09346324,
+          41.32225002
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 6,
+        "CODI_ESTACIO_LINIA": 9106,
+        "ID_GRUP_ESTACIO": 906,
+        "CODI_GRUP_ESTACIO": 6660906,
+        "ID_ESTACIO": 318,
+        "CODI_ESTACIO": 906,
+        "NOM_ESTACIO": "Cèntric",
+        "ORDRE_ESTACIO": 5,
+        "ID_LINIA": 12,
+        "CODI_LINIA": 91,
+        "NOM_LINIA": "L9S",
+        "ORDRE_LINIA": 11,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Aeroport T1 - Zona Universitaria",
+        "ORIGEN_SERVEI": "Aeroport T1",
+        "DESTI_SERVEI": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2016-02-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9S",
+        "PICTO_GRUP": "L9S"
+      }
+    }
+  ],
+  "totalFeatures": 15,
+  "numberMatched": 15,
+  "numberReturned": 15,
+  "timeStamp": "2026-11-30T14:48:19.438Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

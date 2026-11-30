@@ -1,0 +1,116 @@
+type,line,from_station,to_station,from_name,to_name
+ride,L1,111,112,Hospital de Bellvitge,Bellvitge
+ride,L1,112,113,Bellvitge,Av. Carrilet
+ride,L1,113,114,Av. Carrilet,Rambla Just Oliveras
+ride,L1,114,115,Rambla Just Oliveras,Can Serra
+ride,L1,115,116,Can Serra,Florida
+ride,L1,116,117,Florida,Torrassa
+ride,L1,117,118,Torrassa,Santa Eulàlia
+ride,L1,118,119,Santa Eulàlia,Mercat Nou
+ride,L1,119,120,Mercat Nou,Plaça de Sants
+ride,L1,120,121,Plaça de Sants,Hostafrancs
+ride,L1,121,122,Hostafrancs,Espanya
+ride,L1,122,123,Espanya,Rocafort
+ride,L1,123,124,Rocafort,Urgell
+ride,L1,124,125,Urgell,Universitat
+ride,L1,125,126,Universitat,Catalunya
+ride,L1,126,127,Catalunya,Urquinaona
+ride,L1,127,128,Urquinaona,Arc de Triomf
+ride,L1,128,129,Arc de Triomf,Marina
+ride,L1,129,130,Marina,Glòries
+ride,L1,130,131,Glòries,Clot
+ride,L1,131,132,Clot,Navas
+ride,L1,132,133,Navas,La Sagrera
+ride,L1,133,134,La Sagrera,Fabra i Puig
+ride,L1,134,135,Fabra i Puig,Sant Andreu
+ride,L1,135,136,Sant Andreu,Torras i Bages
+ride,L1,136,137,Torras i Bages,Trinitat Vella
+ride,L1,137,138,Trinitat Vella,Baró de Viver
+ride,L1,138,139,Baró de Viver,Santa Coloma
+ride,L1,139,140,Santa Coloma,Fondo
+ride,L3,314,315,Zona Universitària,Palau Reial
+ride,L3,315,316,Palau Reial,Maria Cristina
+ride,L3,316,317,Maria Cristina,Les Corts
+ride,L3,317,318,Les Corts,Plaça del Centre
+ride,L3,318,319,Plaça del Centre,Sants Estació
+ride,L3,319,320,Sants Estació,Tarragona
+ride,L3,320,321,Tarragona,Espanya
+ride,L3,321,322,Espanya,Poble Sec
+ride,L3,322,323,Poble Sec,Paral·lel
+ride,L3,323,324,Paral·lel,Drassanes
+ride,L3,324,325,Drassanes,Liceu
+ride,L3,325,326,Liceu,Catalunya
+ride,L3,326,327,Catalunya,Passeig de Gràcia
+ride,L3,327,328,Passeig de Gràcia,Diagonal
+ride,L3,328,329,Diagonal,Fontana
+ride,L3,329,330,Fontana,Lesseps
+ride,L3,330,331,Lesseps,Vallcarca
+ride,L3,331,332,Vallcarca,Penitents
+ride,L3,332,333,Penitents,Vall d'Hebron
+ride,L3,333,334,Vall d'Hebron,Montbau
+ride,L3,334,335,Montbau,Mundet
+ride,L3,335,336,Mundet,Valldaura
+ride,L3,336,337,Valldaura,Canyelles
+ride,L3,337,338,Canyelles,Roquetes
+ride,L3,338,339,Roquetes,Trinitat Nova
+ride,L5,509,510,Cornellà Centre,Gavarra
+ride,L5,510,511,Gavarra,Sant Ildefons
+ride,L5,511,512,Sant Ildefons,Can Boixeres
+ride,L5,512,513,Can Boixeres,Can Vidalet
+ride,L5,513,514,Can Vidalet,Pubilla Cases
+ride,L5,514,555,Pubilla Cases,Ernest Lluch
+ride,L5,555,515,Ernest Lluch,Collblanc
+ride,L5,515,516,Collblanc,Badal
+ride,L5,516,517,Badal,Plaça de Sants
+ride,L5,517,518,Plaça de Sants,Sants Estació
+ride,L5,518,519,Sants Estació,Entença
+ride,L5,519,520,Entença,Hospital Clínic
+ride,L5,520,521,Hospital Clínic,Diagonal
+ride,L5,521,522,Diagonal,Verdaguer
+ride,L5,522,523,Verdaguer,Sagrada Família
+ride,L5,523,524,Sagrada Família,Sant Pau | Dos de Maig
+ride,L5,524,525,Sant Pau | Dos de Maig,Camp de l'Arpa
+ride,L5,525,526,Camp de l'Arpa,La Sagrera
+ride,L5,526,527,La Sagrera,Congrés
+ride,L5,527,528,Congrés,Maragall
+ride,L5,528,529,Maragall,Virrei Amat
+ride,L5,529,530,Virrei Amat,Vilapicina
+ride,L5,530,531,Vilapicina,Horta
+ride,L5,531,532,Horta,El Carmel
+ride,L5,532,533,El Carmel,El Coll | La Teixonera
+ride,L5,533,534,El Coll | La Teixonera,Vall d'Hebron
+ride,L9N,930,932,La Sagrera,Onze de Setembre
+ride,L9N,932,933,Onze de Setembre,Bon Pastor
+ride,L9N,933,940,Bon Pastor,Can Peixauet
+ride,L9N,940,941,Can Peixauet,Santa Rosa
+ride,L9N,941,942,Santa Rosa,Fondo
+ride,L9N,942,943,Fondo,Església Major
+ride,L9N,943,944,Església Major,Singuerlín
+ride,L9N,944,945,Singuerlín,Can Zam
+ride,L9S,901,903,Aeroport T1,Aeroport T2
+ride,L9S,903,904,Aeroport T2,Mas Blau
+ride,L9S,904,905,Mas Blau,Parc Nou
+ride,L9S,905,906,Parc Nou,Cèntric
+ride,L9S,906,907,Cèntric,El Prat Estació
+ride,L9S,907,909,El Prat Estació,Les Moreres
+ride,L9S,909,910,Les Moreres,Mercabarna
+ride,L9S,910,911,Mercabarna,Parc Logístic
+ride,L9S,911,912,Parc Logístic,Fira
+ride,L9S,912,913,Fira,Europa | Fira
+ride,L9S,913,914,Europa | Fira,Can Tries | Gornal
+ride,L9S,914,915,Can Tries | Gornal,Torrassa
+ride,L9S,915,916,Torrassa,Collblanc
+ride,L9S,916,918,Collblanc,Zona Universitària
+transfer,L1<->L3,122,321,Espanya,Espanya
+transfer,L1<->L9S,117,915,Torrassa,Torrassa
+transfer,L1<->L5,133,526,La Sagrera,La Sagrera
+transfer,L1<->L9N,133,930,La Sagrera,La Sagrera
+transfer,L5<->L9N,526,930,La Sagrera,La Sagrera
+transfer,L1<->L5,120,517,Plaça de Sants,Plaça de Sants
+transfer,L1<->L9N,140,942,Fondo,Fondo
+transfer,L1<->L3,126,326,Catalunya,Catalunya
+transfer,L3<->L9S,314,918,Zona Universitària,Zona Universitària
+transfer,L3<->L5,319,518,Sants Estació,Sants Estació
+transfer,L3<->L5,333,534,Vall d'Hebron,Vall d'Hebron
+transfer,L3<->L5,328,521,Diagonal,Diagonal
+transfer,L5<->L9S,515,916,Collblanc,Collblanc

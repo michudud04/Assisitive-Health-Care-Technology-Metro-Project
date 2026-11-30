@@ -1,0 +1,366 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-489a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19356402,
+          41.42955883
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 32,
+        "CODI_ESTACIO_LINIA": 9432,
+        "ID_GRUP_ESTACIO": 932,
+        "CODI_GRUP_ESTACIO": 6660932,
+        "ID_ESTACIO": 103,
+        "CODI_ESTACIO": 932,
+        "NOM_ESTACIO": "Onze de Setembre",
+        "ORDRE_ESTACIO": 2,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2010-06-25Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9NL10N",
+        "PICTO_GRUP": "L9NL10N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4899",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21002733,
+          41.44398591
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 29,
+        "CODI_ESTACIO_LINIA": 9440,
+        "ID_GRUP_ESTACIO": 940,
+        "CODI_GRUP_ESTACIO": 6660940,
+        "ID_ESTACIO": 96,
+        "CODI_ESTACIO": 940,
+        "NOM_ESTACIO": "Can Peixauet",
+        "ORDRE_ESTACIO": 4,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2009-12-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9N",
+        "PICTO_GRUP": "L9N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4898",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19856942,
+          41.45666611
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 30,
+        "CODI_ESTACIO_LINIA": 9445,
+        "ID_GRUP_ESTACIO": 945,
+        "CODI_GRUP_ESTACIO": 6660945,
+        "ID_ESTACIO": 97,
+        "CODI_ESTACIO": 945,
+        "NOM_ESTACIO": "Can Zam",
+        "ORDRE_ESTACIO": 9,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2009-12-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9N",
+        "PICTO_GRUP": "L9N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4896",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.20542885,
+          41.45941352
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 31,
+        "CODI_ESTACIO_LINIA": 9444,
+        "ID_GRUP_ESTACIO": 944,
+        "CODI_GRUP_ESTACIO": 6660944,
+        "ID_ESTACIO": 98,
+        "CODI_ESTACIO": 944,
+        "NOM_ESTACIO": "Singuerlín",
+        "ORDRE_ESTACIO": 8,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2009-12-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9N",
+        "PICTO_GRUP": "L9N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4895",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.20529436,
+          41.43620277
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 33,
+        "CODI_ESTACIO_LINIA": 9433,
+        "ID_GRUP_ESTACIO": 933,
+        "CODI_GRUP_ESTACIO": 6660933,
+        "ID_ESTACIO": 104,
+        "CODI_ESTACIO": 933,
+        "NOM_ESTACIO": "Bon Pastor",
+        "ORDRE_ESTACIO": 3,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2010-04-17Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9NL10N",
+        "PICTO_GRUP": "L9NL10N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4894",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21580898,
+          41.44685031
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 34,
+        "CODI_ESTACIO_LINIA": 9441,
+        "ID_GRUP_ESTACIO": 941,
+        "CODI_GRUP_ESTACIO": 6660941,
+        "ID_ESTACIO": 116,
+        "CODI_ESTACIO": 941,
+        "NOM_ESTACIO": "Santa Rosa",
+        "ORDRE_ESTACIO": 5,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2011-09-18Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9N",
+        "PICTO_GRUP": "L9N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4893",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18672318,
+          41.42049391
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 35,
+        "CODI_ESTACIO_LINIA": 9430,
+        "ID_GRUP_ESTACIO": 133,
+        "CODI_GRUP_ESTACIO": 6660133,
+        "ID_ESTACIO": 117,
+        "CODI_ESTACIO": 930,
+        "NOM_ESTACIO": "La Sagrera",
+        "ORDRE_ESTACIO": 1,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2010-06-25Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9NL10N",
+        "PICTO_GRUP": "L1L5L9NL10N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4892",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21848528,
+          41.45187612
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 36,
+        "CODI_ESTACIO_LINIA": 9442,
+        "ID_GRUP_ESTACIO": 140,
+        "CODI_GRUP_ESTACIO": 6660140,
+        "ID_ESTACIO": 129,
+        "CODI_ESTACIO": 942,
+        "NOM_ESTACIO": "Fondo",
+        "ORDRE_ESTACIO": 6,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2009-12-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9N",
+        "PICTO_GRUP": "L1L9N"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid-4adcea27_1a22ceba589_-4891",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21217687,
+          41.45479704
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 37,
+        "CODI_ESTACIO_LINIA": 9443,
+        "ID_GRUP_ESTACIO": 943,
+        "CODI_GRUP_ESTACIO": 6660943,
+        "ID_ESTACIO": 140,
+        "CODI_ESTACIO": 943,
+        "NOM_ESTACIO": "Església Major",
+        "ORDRE_ESTACIO": 7,
+        "ID_LINIA": 10,
+        "CODI_LINIA": 94,
+        "NOM_LINIA": "L9N",
+        "ORDRE_LINIA": 10,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "La Sagrera - Can Zam",
+        "ORIGEN_SERVEI": "La Sagrera",
+        "DESTI_SERVEI": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2009-12-12Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "FB712B",
+        "PICTO": "L9N",
+        "PICTO_GRUP": "L9N"
+      }
+    }
+  ],
+  "totalFeatures": 9,
+  "numberMatched": 9,
+  "numberReturned": 9,
+  "timeStamp": "2026-11-30T14:48:19.033Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

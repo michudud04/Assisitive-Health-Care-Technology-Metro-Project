@@ -1,0 +1,1029 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6438",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14097179,
+          41.41827912
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 109,
+        "CODI_ESTACIO_LINIA": 332,
+        "ID_GRUP_ESTACIO": 332,
+        "CODI_GRUP_ESTACIO": 6660332,
+        "ID_ESTACIO": 23,
+        "CODI_ESTACIO": 332,
+        "NOM_ESTACIO": "Penitents",
+        "ORDRE_ESTACIO": 19,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1985-11-05Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6439",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14533577,
+          41.378493
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 153,
+        "CODI_ESTACIO_LINIA": 320,
+        "ID_GRUP_ESTACIO": 320,
+        "CODI_GRUP_ESTACIO": 6660320,
+        "ID_ESTACIO": 67,
+        "CODI_ESTACIO": 320,
+        "NOM_ESTACIO": "Tarragona",
+        "ORDRE_ESTACIO": 7,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_643a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12579123,
+          41.38781569
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 91,
+        "CODI_ESTACIO_LINIA": 316,
+        "ID_GRUP_ESTACIO": 316,
+        "CODI_GRUP_ESTACIO": 6660316,
+        "ID_ESTACIO": 5,
+        "CODI_ESTACIO": 316,
+        "NOM_ESTACIO": "Maria Cristina",
+        "ORDRE_ESTACIO": 3,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_643b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13087101,
+          41.38411968
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 93,
+        "CODI_ESTACIO_LINIA": 317,
+        "ID_GRUP_ESTACIO": 317,
+        "CODI_GRUP_ESTACIO": 6660317,
+        "ID_ESTACIO": 7,
+        "CODI_ESTACIO": 317,
+        "NOM_ESTACIO": "Les Corts",
+        "ORDRE_ESTACIO": 4,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_643c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11117853,
+          41.38411534
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 99,
+        "CODI_ESTACIO_LINIA": 314,
+        "ID_GRUP_ESTACIO": 314,
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 13,
+        "CODI_ESTACIO": 314,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ORDRE_ESTACIO": 1,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3L9S"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_643d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14099226,
+          41.38159825
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 100,
+        "CODI_ESTACIO_LINIA": 319,
+        "ID_GRUP_ESTACIO": 319,
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 14,
+        "CODI_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ORDRE_ESTACIO": 6,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3L5"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_643e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15155464,
+          41.37501825
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 101,
+        "CODI_ESTACIO_LINIA": 321,
+        "ID_GRUP_ESTACIO": 122,
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 15,
+        "CODI_ESTACIO": 321,
+        "NOM_ESTACIO": "Espanya",
+        "ORDRE_ESTACIO": 8,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-07-14Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L1L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_643f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1484718,
+          41.43564527
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 103,
+        "CODI_ESTACIO_LINIA": 335,
+        "ID_GRUP_ESTACIO": 335,
+        "CODI_GRUP_ESTACIO": 6660335,
+        "ID_ESTACIO": 17,
+        "CODI_ESTACIO": 335,
+        "NOM_ESTACIO": "Mundet",
+        "ORDRE_ESTACIO": 22,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2001-09-20Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6440",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16638755,
+          41.44175373
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 104,
+        "CODI_ESTACIO_LINIA": 337,
+        "ID_GRUP_ESTACIO": 337,
+        "CODI_GRUP_ESTACIO": 6660337,
+        "ID_ESTACIO": 18,
+        "CODI_ESTACIO": 337,
+        "NOM_ESTACIO": "Canyelles",
+        "ORDRE_ESTACIO": 24,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2001-09-20Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6441",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18409714,
+          41.44950032
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 105,
+        "CODI_ESTACIO_LINIA": 339,
+        "ID_GRUP_ESTACIO": 339,
+        "CODI_GRUP_ESTACIO": 6660339,
+        "ID_ESTACIO": 19,
+        "CODI_ESTACIO": 339,
+        "NOM_ESTACIO": "Trinitat Nova",
+        "ORDRE_ESTACIO": 26,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2008-10-03Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3L4L11"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6442",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16024482,
+          41.3749962
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 106,
+        "CODI_ESTACIO_LINIA": 322,
+        "ID_GRUP_ESTACIO": 322,
+        "CODI_GRUP_ESTACIO": 6660322,
+        "ID_ESTACIO": 20,
+        "CODI_ESTACIO": 322,
+        "NOM_ESTACIO": "Poble Sec",
+        "ORDRE_ESTACIO": 9,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-07-14Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6443",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17303028,
+          41.38144543
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 107,
+        "CODI_ESTACIO_LINIA": 325,
+        "ID_GRUP_ESTACIO": 325,
+        "CODI_GRUP_ESTACIO": 6660325,
+        "ID_ESTACIO": 21,
+        "CODI_ESTACIO": 325,
+        "NOM_ESTACIO": "Liceu",
+        "ORDRE_ESTACIO": 12,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1925-07-04Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6444",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16911813,
+          41.37489219
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 108,
+        "CODI_ESTACIO_LINIA": 323,
+        "ID_GRUP_ESTACIO": 210,
+        "CODI_GRUP_ESTACIO": 6660210,
+        "ID_ESTACIO": 22,
+        "CODI_ESTACIO": 323,
+        "NOM_ESTACIO": "Paral·lel",
+        "ORDRE_ESTACIO": 10,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1970-06-16Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L2L3FM"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6445",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17009183,
+          41.38632216
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 152,
+        "CODI_ESTACIO_LINIA": 326,
+        "ID_GRUP_ESTACIO": 126,
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 66,
+        "CODI_ESTACIO": 326,
+        "NOM_ESTACIO": "Catalunya",
+        "ORDRE_ESTACIO": 13,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1924-12-30Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L1L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6446",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17566417,
+          41.37653761
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 154,
+        "CODI_ESTACIO_LINIA": 324,
+        "ID_GRUP_ESTACIO": 324,
+        "CODI_GRUP_ESTACIO": 6660324,
+        "ID_ESTACIO": 68,
+        "CODI_ESTACIO": 324,
+        "NOM_ESTACIO": "Drassanes",
+        "ORDRE_ESTACIO": 11,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1968-12-13Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6447",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15302244,
+          41.40200888
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 155,
+        "CODI_ESTACIO_LINIA": 329,
+        "ID_GRUP_ESTACIO": 329,
+        "CODI_GRUP_ESTACIO": 6660329,
+        "ID_ESTACIO": 69,
+        "CODI_ESTACIO": 329,
+        "NOM_ESTACIO": "Fontana",
+        "ORDRE_ESTACIO": 16,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1925-05-30Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6448",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14433731,
+          41.41197495
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 158,
+        "CODI_ESTACIO_LINIA": 331,
+        "ID_GRUP_ESTACIO": 331,
+        "CODI_GRUP_ESTACIO": 6660331,
+        "ID_ESTACIO": 72,
+        "CODI_ESTACIO": 331,
+        "NOM_ESTACIO": "Vallcarca",
+        "ORDRE_ESTACIO": 18,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1985-11-05Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6449",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15040712,
+          41.40573803
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 196,
+        "CODI_ESTACIO_LINIA": 330,
+        "ID_GRUP_ESTACIO": 330,
+        "CODI_GRUP_ESTACIO": 6660330,
+        "ID_ESTACIO": 119,
+        "CODI_ESTACIO": 330,
+        "NOM_ESTACIO": "Lesseps",
+        "ORDRE_ESTACIO": 17,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1924-12-31Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_644a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14503928,
+          41.43062016
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 204,
+        "CODI_ESTACIO_LINIA": 334,
+        "ID_GRUP_ESTACIO": 334,
+        "CODI_GRUP_ESTACIO": 6660334,
+        "ID_ESTACIO": 127,
+        "CODI_ESTACIO": 334,
+        "NOM_ESTACIO": "Montbau",
+        "ORDRE_ESTACIO": 21,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1985-11-05Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_644b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11853818,
+          41.38598006
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 207,
+        "CODI_ESTACIO_LINIA": 315,
+        "ID_GRUP_ESTACIO": 315,
+        "CODI_GRUP_ESTACIO": 6660315,
+        "ID_ESTACIO": 132,
+        "CODI_ESTACIO": 315,
+        "NOM_ESTACIO": "Palau Reial",
+        "ORDRE_ESTACIO": 2,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_644c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15687783,
+          41.43799608
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 212,
+        "CODI_ESTACIO_LINIA": 336,
+        "ID_GRUP_ESTACIO": 336,
+        "CODI_GRUP_ESTACIO": 6660336,
+        "ID_ESTACIO": 137,
+        "CODI_ESTACIO": 336,
+        "NOM_ESTACIO": "Valldaura",
+        "ORDRE_ESTACIO": 23,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2001-09-20Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_644d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13588371,
+          41.38192171
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 94,
+        "CODI_ESTACIO_LINIA": 318,
+        "ID_GRUP_ESTACIO": 318,
+        "CODI_GRUP_ESTACIO": 6660318,
+        "ID_ESTACIO": 8,
+        "CODI_ESTACIO": 318,
+        "NOM_ESTACIO": "Plaça del Centre",
+        "ORDRE_ESTACIO": 5,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1975-01-19Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_644e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16534697,
+          41.39160316
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 102,
+        "CODI_ESTACIO_LINIA": 327,
+        "ID_GRUP_ESTACIO": 213,
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 16,
+        "CODI_ESTACIO": 327,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ORDRE_ESTACIO": 14,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1924-12-30Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L2L3L4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_644f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17609769,
+          41.44766968
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 156,
+        "CODI_ESTACIO_LINIA": 338,
+        "ID_GRUP_ESTACIO": 338,
+        "CODI_GRUP_ESTACIO": 6660338,
+        "ID_ESTACIO": 70,
+        "CODI_ESTACIO": 338,
+        "NOM_ESTACIO": "Roquetes",
+        "ORDRE_ESTACIO": 25,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "2008-10-03Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6450",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1425646,
+          41.42528266
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 157,
+        "CODI_ESTACIO_LINIA": 333,
+        "ID_GRUP_ESTACIO": 333,
+        "CODI_GRUP_ESTACIO": 6660333,
+        "ID_ESTACIO": 71,
+        "CODI_ESTACIO": 333,
+        "NOM_ESTACIO": "Vall d'Hebron",
+        "ORDRE_ESTACIO": 20,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1985-11-05Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3L5"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ESTACIONS_LINIA.fid--3568b862_1a22ccaa140_6451",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16004746,
+          41.39588795
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ESTACIO_LINIA": 199,
+        "CODI_ESTACIO_LINIA": 328,
+        "ID_GRUP_ESTACIO": 328,
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 122,
+        "CODI_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ORDRE_ESTACIO": 15,
+        "ID_LINIA": 2,
+        "CODI_LINIA": 3,
+        "NOM_LINIA": "L3",
+        "ORDRE_LINIA": 3,
+        "ID_TIPUS_SERVEI": 1,
+        "DESC_SERVEI": "Zona Universitària - Trinitat Nova",
+        "ORIGEN_SERVEI": "Zona Universitària",
+        "DESTI_SERVEI": "Trinitat Nova",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "ID_TIPUS_ESTAT": 1,
+        "NOM_TIPUS_ESTAT": "Operatiu",
+        "DATA_INAUGURACIO": "1924-12-30Z",
+        "DATA": "2026-11-29Z",
+        "COLOR_LINIA": "1EB53A",
+        "PICTO": "L3",
+        "PICTO_GRUP": "L3L5"
+      }
+    }
+  ],
+  "totalFeatures": 26,
+  "numberMatched": 26,
+  "numberReturned": 26,
+  "timeStamp": "2026-11-30T14:24:46.807Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}
