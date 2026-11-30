@@ -2,14 +2,25 @@
 
 ## Route planner
 
-Accessible route planner for the Barcelona metro (TMB L1, L3, L5, L9N, L9S). Given a start
-station, an end station and a mobility profile, it returns the best route that user can
-physically manage, with steps up/down, metres, lifts, escalators and warnings.
+An accessible route planner for the Barcelona metro (TMB lines L1, L3, L5, L9N and L9S). You give
+it a start station, an end station and a mobility profile. It returns the cheapest route that
+profile can physically manage, and before the trip it shows:
 
-**Status:** Phase 0 (housekeeping) and Phase 1 (data model, transfer parsing, imputation)
-are done. Profiles, search, route output, simulation and evaluation are not implemented yet.
+- steps up and steps down
+- metres walked
+- lifts and escalators
+- barriers
+- train–platform steps
+- a warning for everything that was not measured
+
+If no route fits, it says so and shows what the three cheapest unrestricted routes would break.
+
+`docs/MODEL.md` describes the graph, the search, the uncertainty policy, the simulation and the
+evaluation.
 
 ### Setup
+
+Python 3.10 or newer.
 
 ```bash
 pip install -r requirements.txt
@@ -19,37 +30,106 @@ pip install -r requirements.txt
 python -m pytest
 ```
 
-### Commands (Phase 1)
+No code path used by the tests or the evaluation makes network calls.
+
+### Plan a route
 
 ```bash
-python -m metro_router transfers
+python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile crutches_or_cast
 ```
-
-Prints a summary of all 26 directed transfers and writes `reports/transfer_summary.md` and
-`reports/prior_params.json`.
 
 ```bash
-python -m metro_router annotations
+python -m metro_router route --from "Espanya" --to "Hospital Clinic" --profile crutches_or_cast --json
 ```
 
-Generates `data/level_change_annotations.yaml` (walker up/down per level change; to be
-confirmed by hand). It won't overwrite an existing file unless you pass `--force`.
+```bash
+python -m metro_router route --from "Catalunya" --to "Diagonal" --profile short_walking_range --mode street --policy tmb_trust
+```
+
+```bash
+python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile crutches_or_cast --disable sants_estacio_L3_L5#2.1
+```
+
+Station names are matched ignoring case and accents. An ambiguous name, such as `Sants`, lists
+the candidates.
+
+The options are:
+
+- `--mode platform` (default): the route starts and ends on platforms, as in requirement R2.
+- `--mode street`: adds the walk between the street and the platform.
+- `--policy`: how unmeasured transfers are treated (`conservative` or `tmb_trust`; see below).
+- `--disable`: treats elements as out of service, for "what if this lift is broken" checks.
+
+To see the best path through one transfer (the R2 check):
+
+```bash
+python -m metro_router transfer --station Collblanc --from-line L9S --to-line L5 --profile no_limitation
+```
+
+### Reports
+
+```bash
+python -m metro_router evaluate
+```
+
+This takes about 10 minutes and writes `reports/`:
+
+| file | contents |
+|---|---|
+| `evaluation.md` | coverage, brute-force oracle, hand routes (R2), baseline, TMB agreement, interpretation sensitivity, leave-one-out, predictions |
+| `simulation.md` | robustness to the unmeasured transfers, R2 measurement tolerance, lift outages (R3) |
+| `measure_next.md` | which unmeasured transfer to walk next |
+| `prior_params.json` | everything derived from the walk-through at runtime |
+| `r2_planner_answers.md` | the planner's R2 answers (read only after filling the hand routes) |
+| `transfer_summary.md` | every transfer, edge by edge (`python -m metro_router transfers`) |
+
+`python -m metro_router evaluate --quick` takes about 2 minutes. `python -m metro_router simulate`
+runs the simulation part only.
+
+### For the team
+
+- **Hand routes (R2).** Copy `data/hand_routes_template.csv` to `data/hand_routes.csv`. Fill in
+  `expected_route` using the walk-through's `segment.option` numbers in walking order (for example
+  `1;2.2;5;6.1`, or `NO ROUTE`), plus `steps_up`, `steps_down`, `metres` and `chooser`. Do this
+  without looking at the planner. Then run `evaluate`.
+- **Profiles.** Every threshold and weight in `config/profiles.yaml` is a PLACEHOLDER. Set them,
+  then rerun `evaluate`.
+- **Walker directions.** Each level change has an entry in `data/level_change_annotations.yaml`
+  with its basis. Correct an entry after checking it on site.
+- **Before walking a new transfer,** run
+  `python -m metro_router predict --station "La Sagrera" --from-line L1 --to-line L5` and commit
+  the file it writes to `predictions/`. After the walk-through, run
+  `python -m metro_router score --prediction <file> --walkthrough <json>`.
+- **New TMB data (optional; needs `TMB_APP_ID` and `TMB_APP_KEY`).**
+  - `python data/fetch_tmb_metro.py --accessos` fetches per-entrance accessibility, which street
+    mode uses.
+  - `python data/fetch_tmb_metro.py --gtfs` fetches timetables, which replace the ride-time
+    estimate.
+  - Without these files everything still works.
 
 ### Config files
 
 | file | contents |
 |---|---|
-| `config/interpretations.yaml` | readings of the open questions in the transfer JSON (one toggle each), distance range choice, extra-steps rule |
-| `config/network.yaml` | ride speed (PLACEHOLDER), `trust_unconfirmed_directions`, gap rule for unmeasured stations |
-| `config/imputation.yaml` | imputation policy for unmeasured transfers (`conservative` / `tmb_trust`) |
+| `config/interpretations.yaml` | one toggle per open question in the walk-through (defaults = what the JSON says), distance-range rule, extra steps, unrecorded distances |
+| `config/profiles.yaml` | the 3 test profiles: thresholds and cost weights (all PLACEHOLDER) |
+| `config/network.yaml` | ride speed (PLACEHOLDER), gap rule for unmeasured stations, `trust_unconfirmed_directions`, street-access metres (PLACEHOLDER) |
+| `config/imputation.yaml` | policy for unmeasured transfers: `conservative` or `tmb_trust` |
+| `config/simulation.yaml` | seeds, sample sizes, lift outage probability (ASSUMPTION) |
+| `config/evaluation.yaml` | seed, oracle sample size, baseline transfer penalty (PLACEHOLDER) |
 
-Every assumed value is tagged `PLACEHOLDER` or `ASSUMPTION`.
+Every assumed number is tagged `PLACEHOLDER` (a value picked only so the code runs) or
+`ASSUMPTION` (a reasoned choice). Every route lists the ones it relied on.
 
-### Measured vs assumed
+### What is measured and what is assumed
 
-* **measured**: the 5 walked transfers in `data/barcelona_metro_transfers.json`.
-* **derived_reverse**: the opposite direction of those 5 transfers. Metres are kept, the walker's
-  up/down is flipped, and escalator running directions are kept.
-* **imputed_default / imputed_tmb**: the other 16 directed transfers, estimated from
-  straight-line distance × a detour ratio taken from the measured transfers.
-* Ride times: haversine ÷ 7.5 m/s (PLACEHOLDER) unless `data/raw/gtfs.zip` is present.
+| element | provenance | basis |
+|---|---|---|
+| the 5 walked transfers (Zona Universitària, Collblanc, Plaça de Sants, Espanya, Sants Estació) | `measured` | our walk-through: steps, metres, escalator running directions, lifts, ramps, door, outdoor walk |
+| the same 5 transfers in the opposite direction | `derived_reverse` | reversed: metres kept, walker up/down flipped, escalator directions kept (an up escalator is unusable the other way) |
+| the other 16 directed transfers | `imputed_default` / `imputed_tmb` | stairs of unknown size and direction; with `tmb_trust`, also a lift where TMB flags both lines accessible; metres = straight line × the largest measured detour ratio |
+| walker up/down at each staircase | team decision | the platform rule (platforms are the lower side of attached steps), recorded lift levels, or cues in the notes; every route warns when it relies on one |
+| train–platform step | `measured` at Espanya and Plaça de Sants (~40 cm, assumed on both lines' platforms) | elsewhere `imputed_tmb`: TMB "Accessible" = fine, "No accessible" = a step of unknown height |
+| ride times | PLACEHOLDER | straight-line distance ÷ 7.5 m/s unless the GTFS feed is present |
+| street access (street mode) | `imputed_tmb` | TMB flags; 50 m PLACEHOLDER |
+| lifts | — | always flagged "status not checked"; there is no live lift feed |

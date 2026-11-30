@@ -181,7 +181,8 @@ def resolve_codes(t: dict, stations: list) -> tuple:
         assert len(hits) == 1, f"{t['id']}: cannot resolve {t['station']} on {line}: {hits}"
         out.append((line, hits[0].station_code))
     res = tuple(out)
-    assert res == EXPECTED_CODES[t["id"]], f"{t['id']}: resolved {res}, expected {EXPECTED_CODES[t['id']]}"
+    if t["id"] in EXPECTED_CODES:
+        assert res == EXPECTED_CODES[t["id"]], f"{t['id']}: resolved {res}, expected {EXPECTED_CODES[t['id']]}"
     return res
 
 
@@ -501,8 +502,9 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
                 assumptions=tuple(dict.fromkeys(assump)),
                 **{**common, "provenance": prov})))
 
-    from_code = codes[0][1] if codes else EXPECTED_CODES[tid][0][1]
-    to_code = codes[1][1] if codes else EXPECTED_CODES[tid][1][1]
+    if codes is None:
+        codes = EXPECTED_CODES[tid]
+    from_code, to_code = codes[0][1], codes[1][1]
     return TransferGraph(
         transfer_id=tid, station=t["station"], from_code=from_code, to_code=to_code,
         source="SRC", sink="SNK", edges=tuple(edges), provenance="measured", variant=variant,

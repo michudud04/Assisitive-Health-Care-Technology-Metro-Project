@@ -512,6 +512,11 @@ def _detour(net: Network) -> dict:
     return summarise_ratios(net.ratio_rows)
 
 
+def _md(x) -> str:
+    """Escape a value for a Markdown table cell (station names can contain '|')."""
+    return str(x).replace("|", "\\|")
+
+
 def _pct(x) -> str:
     return "–" if x is None else f"{100 * x:.1f} %"
 
@@ -559,7 +564,7 @@ def write_reports(results: dict) -> None:
                     "| rank | transfer | share of (pair, profile) whose route or feasibility changes |",
                     "|---|---|---|"]
             for i, r in enumerate(res["voi"][:5], 1):
-                out.append(f"| {i} | {r['station']} {r['from']} → {r['to']} | {_pct(r['share_changed'])} |")
+                out.append(f"| {i} | {_md(r['station'])} {r['from']} → {r['to']} | {_pct(r['share_changed'])} |")
             out.append("")
         if "perturb" in res:
             pt = res["perturb"]
@@ -572,7 +577,7 @@ def write_reports(results: dict) -> None:
             if pt["flips"]:
                 out += ["", "| profile | from → to | nominal | perturbed | scenarios |", "|---|---|---|---|---|"]
                 for f in pt["flips"][:15]:
-                    out.append(f"| {f['profile']} | {f['from']} → {f['to']} | {f['nominal']} | {f['perturbed']} | "
+                    out.append(f"| {f['profile']} | {_md(f['from'])} → {_md(f['to'])} | {_md(f['nominal'])} | {_md(f['perturbed'])} | "
                                f"{len(f['scenarios'])} |")
             out.append("")
         if "targeted_outages" in res:
@@ -586,7 +591,7 @@ def write_reports(results: dict) -> None:
             out += ["", f"{len(to['cases'])} seeded outage cases for the R3 hand check:", "",
                     "| # | profile | lift out | from → to | planned | replanned |", "|---|---|---|---|---|---|"]
             for i, c in enumerate(to["cases"], 1):
-                out.append(f"| {i} | {c['profile']} | `{c['lift']}` | {c['from']} → {c['to']} | {c['planned']} | {c['replanned']} |")
+                out.append(f"| {i} | {c['profile']} | `{c['lift']}` | {_md(c['from'])} → {_md(c['to'])} | {_md(c['planned'])} | {_md(c['replanned'])} |")
             out.append("")
         if "random_outages" in res:
             out += [f"### Lift outages (b): each lift out with p = {s['p_lift_out']} (ASSUMPTION; no live feed)", "",
@@ -618,7 +623,7 @@ def write_reports(results: dict) -> None:
                   "| rank | station | transfer | share changed | feasibility changed | TMB both accessible | straight line |",
                   "|---|---|---|---|---|---|---|"]
         for i, r in enumerate(voi, 1):
-            lines.append(f"| {i} | {r['station']} | {r['from']} → {r['to']} | {_pct(r['share_changed'])} | "
+            lines.append(f"| {i} | {_md(r['station'])} | {r['from']} → {r['to']} | {_pct(r['share_changed'])} | "
                          f"{_pct(r['share_feasibility_changed'])} | {'yes' if r['tmb_both_accessible'] else 'no'} | "
                          f"{r['straight_line_m']:g} m |")
         lines.append("")

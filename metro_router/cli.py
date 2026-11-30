@@ -7,6 +7,9 @@
                       --from-line L9S --to-line L5 [--towards "Vall d'Hebron"] --profile ...
   simulate      robustness, value of information, perturbation, lift outages; writes
                 reports/simulation.md, reports/measure_next.md, reports/prior_params.json
+  evaluate      full evaluation; writes reports/ (evaluation.md, simulation.md, ...)
+  predict       prospective prediction for an unmeasured transfer -> predictions/
+  score         compare a stored prediction with a walk-through
   transfers     summary of every transfer; writes reports/transfer_summary.md
   annotations   generate data/level_change_annotations.yaml (use --force to overwrite)
 """
@@ -256,6 +259,18 @@ def main(argv=None) -> int:
     p_sim.add_argument("--voi-samples", type=int)
     p_sim.add_argument("--origins", type=int)
     p_sim.add_argument("--mode", choices=["platform", "street"], default="platform")
+    p_ev = sub.add_parser("evaluate", help="run the evaluation and write reports/")
+    p_ev.add_argument("--quick", action="store_true", help="reduced samples, no sensitivity sweep")
+    p_ev.add_argument("--skip-simulation", action="store_true")
+    p_pr = sub.add_parser("predict", help="prediction for an unmeasured transfer")
+    p_pr.add_argument("--station")
+    p_pr.add_argument("--from-line")
+    p_pr.add_argument("--to-line")
+    p_pr.add_argument("--all", action="store_true", help="every imputed transfer")
+    p_sc = sub.add_parser("score", help="score a prediction against a walk-through")
+    p_sc.add_argument("--prediction", required=True)
+    p_sc.add_argument("--walkthrough", required=True, help="JSON in the schema of data/barcelona_metro_transfers.json")
+    p_sc.add_argument("--id", help="transfer id inside the walk-through file")
     sub.add_parser("transfers", help="summarise all transfers (Phase 1 checkpoint)")
     p_ann = sub.add_parser("annotations", help="generate data/level_change_annotations.yaml")
     p_ann.add_argument("--force", action="store_true")
@@ -265,6 +280,46 @@ def main(argv=None) -> int:
         return cmd_route(args)
     if args.cmd == "transfer":
         return cmd_transfer(args)
+    if args.cmd == "evaluate":
+        from .evaluate import run_evaluation
+        run_evaluation(quick=args.quick, with_simulation=not args.skip_simulation)
+        print("wrote reports/evaluation.md" + ("" if args.skip_simulation else
+              ", reports/simulation.md, reports/measure_next.md") + ", reports/prior_params.json, "
+              "reports/r2_planner_answers.md")
+        return 0
+    if args.cmd == "predict":
+        from .evaluate import predict_transfer, write_prediction
+        cfg = Config.load()
+        net = build_network(cfg)
+        if args.all:
+            keys = sorted(k for k, dt in net.transfers.items() if dt.provenance.startswith("imputed"))
+        else:
+            if not (args.station and args.from_line and args.to_line):
+                print("give --station, --from-line and --to-line, or --all", file=sys.stderr)
+                return 2
+            try:
+                g = match_station(net, args.station)
+            except StationNameError as e:
+                print(e, file=sys.stderr)
+                return 2
+            codes = {net.stations[k[0]].line: k[0] for k in net.group_platforms(g)}
+            if args.from_line not in codes or args.to_line not in codes:
+                print(f"{net.group_names[g]} serves {', '.join(sorted(codes))}", file=sys.stderr)
+                return 2
+            keys = [(codes[args.from_line], codes[args.to_line])]
+            if not net.transfers[keys[0]].provenance.startswith("imputed"):
+                print("note: this transfer was walked (or derived from a walk); predicting it anyway",
+                      file=sys.stderr)
+        for a, b in keys:
+            path = write_prediction(predict_transfer(net, a, b, cfg.get("eval.seed")))
+            print(f"wrote {path.relative_to(path.parent.parent)}")
+        return 0
+    if args.cmd == "score":
+        from pathlib import Path
+        from .evaluate import score_prediction
+        print(json.dumps(score_prediction(Path(args.prediction), Path(args.walkthrough), args.id),
+                         indent=2, ensure_ascii=False))
+        return 0
     if args.cmd == "simulate":
         from .simulate import run_all
         run_all(which=tuple(args.which), n_worlds=args.worlds, n_voi=args.voi_samples,

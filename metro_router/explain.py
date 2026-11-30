@@ -329,4 +329,4 @@ def route_summary(net: Network, route: Route) -> str:
         elif s[0] in ("entry", "exit"):
             parts.append(f"{s[0]} by {s[2].mode}")
     flush()
-    return " | ".join(parts)
+    return " ; ".join(parts)
