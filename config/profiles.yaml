@@ -1,9 +1,12 @@
 # Mobility profiles (the 3 test profiles from the presentation).
 #
-# EVERY threshold and weight here is a PLACEHOLDER for the team to set. None of them is a
-# clinical value. They are either structural (from the presentation's profile questions:
-# 0 = "avoid", null = "no limit") or picked only so that the evaluation exercises each
-# constraint; the note on each value says which.
+# Values set on 2026-12-05. None of them is a clinical value. Each is tagged ASSUMPTION
+# and its note says where it comes from:
+#   * "structural": a direct answer to the profile questions from the presentation
+#     (0 = "avoid", null = "no limit", true/false = yes/no);
+#   * a published guideline (cited in the note);
+#   * a walk-through observation;
+#   * a design choice converted into metres of walking (see "Cost" below).
 #
 # Thresholds
 #   max_steps_up_per_flight / max_steps_down_per_flight  0 = avoid, null = no limit.
@@ -20,56 +23,59 @@
 #   cost = w_metre * metres walked + w_step_up * steps up + w_step_down * steps down
 #        + w_escalator per escalator + w_lift per lift + w_transfer per transfer
 #        + w_ride_second * seconds on trains + w_unverified per element that was not measured
+#
+#   Time-based weights are converted at a slow walking speed of 0.9 m/s, the ~15th-percentile
+#   walking speed of older pedestrians (TRL PPR700, Review of pedestrian walking speeds).
 
 weights: &weights
-  w_metre: {value: 1.0, tag: PLACEHOLDER, note: "cost unit: one metre walked"}
-  w_step_up: {value: 2.0, tag: PLACEHOLDER, note: "a step up costs as much as 2 m of walking"}
-  w_step_down: {value: 2.0, tag: PLACEHOLDER, note: "a step down costs as much as 2 m of walking"}
-  w_escalator: {value: 10.0, tag: PLACEHOLDER, note: "per escalator ridden"}
-  w_lift: {value: 30.0, tag: PLACEHOLDER, note: "per lift ridden (waiting time; may be out of service)"}
-  w_transfer: {value: 60.0, tag: PLACEHOLDER, note: "per change of line"}
-  w_ride_second: {value: 0.5, tag: PLACEHOLDER, note: "per second on a train"}
-  w_unverified: {value: 25.0, tag: PLACEHOLDER, note: "per element that was not measured (derived or imputed)"}
+  w_metre: {value: 1.0, tag: ASSUMPTION, note: "cost unit: one metre walked"}
+  w_step_up: {value: 2.0, tag: ASSUMPTION, note: "design choice from the presentation ('a slightly longer step-free path beats stairs'): avoiding one step is worth up to 2 m of extra walking"}
+  w_step_down: {value: 2.0, tag: ASSUMPTION, note: "same as steps up: going down is hard on crutches and painful knees (walk-through, E2); no source to weight it differently"}
+  w_escalator: {value: 10.0, tag: ASSUMPTION, note: "about 10 s of hesitation stepping on and off, x 0.9 m/s"}
+  w_lift: {value: 30.0, tag: ASSUMPTION, note: "about 30-35 s waiting for the lift, x 0.9 m/s; no published waiting time found for TMB lifts"}
+  w_transfer: {value: 60.0, tag: ASSUMPTION, note: "waiting for the next train, about 2 min (half of an assumed 4 min headway), x w_ride_second; the transfer walk itself is counted in metres"}
+  w_ride_second: {value: 0.5, tag: ASSUMPTION, note: "a second on the train is about half the effort of a second of walking (0.9 m/s / 2)"}
+  w_unverified: {value: 25.0, tag: ASSUMPTION, note: "prefer a measured element unless the unverified one saves more than 25 m"}
 
 profiles:
   no_limitation:
     <<: *weights
-    max_steps_up_per_flight: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    max_steps_down_per_flight: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    escalator_up_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    escalator_down_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    max_step_height_cm: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    push_doors_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    unknown_inclines_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    max_walk_per_transfer_m: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    max_walk_total_m: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    max_transfers: {value: 3, tag: PLACEHOLDER, note: "default from the task description"}
-    allow_unverified: {value: true, tag: PLACEHOLDER, note: "structural"}
+    max_steps_up_per_flight: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    max_steps_down_per_flight: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    escalator_up_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    escalator_down_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    max_step_height_cm: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    push_doors_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    unknown_inclines_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    max_walk_per_transfer_m: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    max_walk_total_m: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    max_transfers: {value: 3, tag: ASSUMPTION, note: "default from the task description"}
+    allow_unverified: {value: true, tag: ASSUMPTION, note: "structural"}
 
   crutches_or_cast:
     <<: *weights
-    max_steps_up_per_flight: {value: 0, tag: PLACEHOLDER, note: "structural: answers 'avoid steps up'"}
-    max_steps_down_per_flight: {value: 0, tag: PLACEHOLDER, note: "structural: answers 'avoid steps down'"}
-    escalator_up_ok: {value: false, tag: PLACEHOLDER, note: "structural: avoids escalators (R4)"}
-    escalator_down_ok: {value: false, tag: PLACEHOLDER, note: "structural: avoids escalators (R4)"}
-    max_step_height_cm: {value: 0, tag: PLACEHOLDER, note: "structural: no single high step"}
-    push_doors_ok: {value: false, tag: PLACEHOLDER, note: "walk-through note: the push door is 'hard on crutches'"}
-    unknown_inclines_ok: {value: false, tag: PLACEHOLDER, note: "structural: unknown gradient treated as unsafe"}
-    max_walk_per_transfer_m: {value: null, tag: PLACEHOLDER, note: "structural: no limit (distance is the short_walking_range profile)"}
-    max_walk_total_m: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    max_transfers: {value: 3, tag: PLACEHOLDER, note: "default from the task description"}
-    allow_unverified: {value: true, tag: PLACEHOLDER, note: "false would exclude every unmeasured train-platform gap, i.e. almost every station"}
+    max_steps_up_per_flight: {value: 0, tag: ASSUMPTION, note: "structural: answers 'avoid steps up'"}
+    max_steps_down_per_flight: {value: 0, tag: ASSUMPTION, note: "structural: answers 'avoid steps down'"}
+    escalator_up_ok: {value: false, tag: ASSUMPTION, note: "structural: riding an escalator on crutches is unsafe, so the profile avoids them (R4)"}
+    escalator_down_ok: {value: false, tag: ASSUMPTION, note: "structural: as escalator_up_ok (R4)"}
+    max_step_height_cm: {value: 0, tag: ASSUMPTION, note: "structural: no single high step; the only measured gaps are ~40 cm (Espanya, Plaça de Sants)"}
+    push_doors_ok: {value: false, tag: ASSUMPTION, note: "walk-through note: the push door is 'hard on crutches'"}
+    unknown_inclines_ok: {value: false, tag: ASSUMPTION, note: "structural: unknown gradient treated as unsafe"}
+    max_walk_per_transfer_m: {value: null, tag: ASSUMPTION, note: "structural: no limit (distance is the short_walking_range profile)"}
+    max_walk_total_m: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    max_transfers: {value: 3, tag: ASSUMPTION, note: "default from the task description"}
+    allow_unverified: {value: true, tag: ASSUMPTION, note: "false would exclude every unmeasured train-platform gap, i.e. almost every station; unknown stairs are still excluded by the step limits"}
 
   short_walking_range:
     <<: *weights
-    max_steps_up_per_flight: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    max_steps_down_per_flight: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    escalator_up_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    escalator_down_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    max_step_height_cm: {value: null, tag: PLACEHOLDER, note: "structural: no limit"}
-    push_doors_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    unknown_inclines_ok: {value: true, tag: PLACEHOLDER, note: "structural"}
-    max_walk_per_transfer_m: {value: 225, tag: PLACEHOLDER, note: "NOT clinical: the median of the 5 measured shortest transfer walks, so the limit splits the measured transfers"}
-    max_walk_total_m: {value: 450, tag: PLACEHOLDER, note: "NOT clinical: 2 x max_walk_per_transfer_m"}
-    max_transfers: {value: 3, tag: PLACEHOLDER, note: "default from the task description"}
-    allow_unverified: {value: true, tag: PLACEHOLDER, note: "structural"}
+    max_steps_up_per_flight: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    max_steps_down_per_flight: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    escalator_up_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    escalator_down_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    max_step_height_cm: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
+    push_doors_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    unknown_inclines_ok: {value: true, tag: ASSUMPTION, note: "structural"}
+    max_walk_per_transfer_m: {value: 100, tag: ASSUMPTION, note: "UK DfT Inclusive Mobility: recommended distance without a rest for mobility-impaired people without a walking aid is 100 m (50 m with a stick). An average, with large individual differences"}
+    max_walk_total_m: {value: null, tag: ASSUMPTION, note: "no limit: the user can rest on the train between transfers, and the guideline is a distance without a rest"}
+    max_transfers: {value: 3, tag: ASSUMPTION, note: "default from the task description"}
+    allow_unverified: {value: true, tag: ASSUMPTION, note: "structural"}

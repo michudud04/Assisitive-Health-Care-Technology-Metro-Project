@@ -377,7 +377,7 @@ def build_access(stations: list, cfg: Config) -> tuple:
     direction. With data/raw/accessos_{group}.json: a lift path needs an entrance flagged
     accessible with NUM_ASCENSORS >= 1 (and the station-line flagged accessible); stairs are
     added when some entrance is not accessible. Provenance imputed_tmb; metres =
-    entry_exit_assumed_m (PLACEHOLDER).
+    entry_exit_assumed_m (ASSUMPTION, config/network.yaml).
     """
     metres = float(cfg.get("network.entry_exit_assumed_m"))
     ass = ("network.entry_exit_assumed_m",)

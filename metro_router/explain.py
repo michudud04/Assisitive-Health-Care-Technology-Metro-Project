@@ -296,14 +296,17 @@ def format_text(d: dict) -> str:
         out += ["", "Warnings (elements not measured, interpretations, lifts):"]
         out += [f"  - {w}" for w in d["warnings"]]
     out += ["", "Assumptions and placeholders this route relies on:"]
-    profile_bits = []
+    profile_bits, profile_tags = [], set()
     for a in d["assumptions"]:
         if a["id"].startswith("profile."):
             profile_bits.append(f"{a['id'].split('.')[-1]}={a['value']}")
+            profile_tags.add(a["tag"])
             continue
         out.append(f"  {a['tag']:<11s} {a['id']} = {a['value']}" + (f"  ({a['note']})" if a["note"] else ""))
     if profile_bits:
-        out.append(f"  PLACEHOLDER profile {d['profile']}: " + ", ".join(profile_bits))
+        tag = "PLACEHOLDER" if "PLACEHOLDER" in profile_tags else "ASSUMPTION"
+        out.append(f"  {tag:<11s} profile {d['profile']}: " + ", ".join(profile_bits)
+                   + "  (reasons in config/profiles.yaml)")
     return "\n".join(out)
 
 

@@ -23,56 +23,56 @@ Seed 20261130 · mode platform · 24 seeded origins × every destination · worl
 |---|---|---|---|---|---|
 | no_limitation | 100.0 % | 94.8 % | 49.8 % | 100.0 % | – |
 | crutches_or_cast | 100.0 % | 87.0 % | 0.0 % | – | 82.4 % |
-| short_walking_range | 100.0 % | 93.7 % | 51.6 % | 100.0 % | – |
+| short_walking_range | 100.0 % | 94.7 % | 57.6 % | 100.0 % | – |
 
 ### Value of information (top 5; full ranking in `measure_next.md`)
 
 | rank | transfer | share of (pair, profile) whose route or feasibility changes |
 |---|---|---|
-| 1 | Catalunya L1 126 → L3 326 | 4.6 % |
-| 2 | Catalunya L3 326 → L1 126 | 4.4 % |
-| 3 | La Sagrera L1 133 → L5 526 | 4.1 % |
-| 4 | Torrassa L1 117 → L9S 915 | 3.9 % |
-| 5 | Torrassa L9S 915 → L1 117 | 3.6 % |
+| 1 | Catalunya L1 126 → L3 326 | 4.3 % |
+| 2 | Catalunya L3 326 → L1 126 | 3.9 % |
+| 3 | La Sagrera L1 133 → L5 526 | 3.9 % |
+| 4 | Torrassa L1 117 → L9S 915 | 3.8 % |
+| 5 | Torrassa L9S 915 → L1 117 | 3.5 % |
 
 ### Measurement tolerance (R2: ±1 step, ±10 % metres) on measured and derived transfers
 
 | scenario | changed routes / feasibility (per profile) |
 |---|---|
-| all flights +1 step | no_limitation: route 20, short_walking_range: route 8 (of 26790) |
-| all flights -1 step | no_limitation: route 12, short_walking_range: route 2 (of 26790) |
-| all metres +10 % | no_limitation: route 184, crutches_or_cast: route 1, short_walking_range: route 670 (of 26790) |
-| all metres -10 % | no_limitation: route 89, short_walking_range: route 682 (of 26790) |
-| random #1 (each flight ±1, each walk ±10 %) | no_limitation: route 50, short_walking_range: route 13 (of 26790) |
-| random #2 (each flight ±1, each walk ±10 %) | no_limitation: route 48, short_walking_range: route 13 (of 26790) |
-| random #3 (each flight ±1, each walk ±10 %) | no_limitation: route 49, short_walking_range: route 1 (of 26790) |
-| random #4 (each flight ±1, each walk ±10 %) | no_limitation: route 12, crutches_or_cast: route 1, short_walking_range: route 648 (of 26790) |
-| random #5 (each flight ±1, each walk ±10 %) | no_limitation: route 168, short_walking_range: route 655 (of 26790) |
-| random #6 (each flight ±1, each walk ±10 %) | no_limitation: route 22, short_walking_range: route 649 (of 26790) |
-| random #7 (each flight ±1, each walk ±10 %) | no_limitation: route 46, short_walking_range: route 667 (of 26790) |
-| random #8 (each flight ±1, each walk ±10 %) | no_limitation: route 34, crutches_or_cast: route 1, short_walking_range: route 13 (of 26790) |
-| random #9 (each flight ±1, each walk ±10 %) | no_limitation: route 24, crutches_or_cast: route 1, short_walking_range: route 7 (of 26790) |
-| random #10 (each flight ±1, each walk ±10 %) | no_limitation: route 11, crutches_or_cast: route 1, short_walking_range: route 654 (of 26790) |
+| all flights +1 step | no_limitation: route 25, short_walking_range: route 3 (of 26790) |
+| all flights -1 step | no_limitation: route 12 (of 26790) |
+| all metres +10 % | no_limitation: route 184, crutches_or_cast: route 1, short_walking_range: route 24 (of 26790) |
+| all metres -10 % | no_limitation: route 90, short_walking_range: route 3 (of 26790) |
+| random #1 (each flight ±1, each walk ±10 %) | no_limitation: route 42, short_walking_range: route 2 (of 26790) |
+| random #2 (each flight ±1, each walk ±10 %) | no_limitation: route 40, short_walking_range: route 1 (of 26790) |
+| random #3 (each flight ±1, each walk ±10 %) | no_limitation: route 50, crutches_or_cast: route 18 (of 26790) |
+| random #4 (each flight ±1, each walk ±10 %) | no_limitation: route 12, crutches_or_cast: route 1 (of 26790) |
+| random #5 (each flight ±1, each walk ±10 %) | no_limitation: route 168, short_walking_range: route 10 (of 26790) |
+| random #6 (each flight ±1, each walk ±10 %) | no_limitation: route 29 (of 26790) |
+| random #7 (each flight ±1, each walk ±10 %) | no_limitation: route 49, short_walking_range: route 22 (of 26790) |
+| random #8 (each flight ±1, each walk ±10 %) | no_limitation: route 27, crutches_or_cast: route 1, short_walking_range: route 2 (of 26790) |
+| random #9 (each flight ±1, each walk ±10 %) | no_limitation: route 20, crutches_or_cast: route 1 (of 26790) |
+| random #10 (each flight ±1, each walk ±10 %) | no_limitation: route 10, crutches_or_cast: route 1, short_walking_range: route 2 (of 26790) |
 
-1547 (profile, pair) combinations flip in at least one scenario.
+319 (profile, pair) combinations flip in at least one scenario.
 
 | profile | from → to | nominal | perturbed | scenarios |
 |---|---|---|---|---|
-| short_walking_range | Can Boixeres → Fontana | L5 Can Boixeres→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Can Boixeres→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
-| short_walking_range | Can Vidalet → Fontana | L5 Can Vidalet→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Can Vidalet→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
-| short_walking_range | Cornellà Centre → Fontana | L5 Cornellà Centre→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Cornellà Centre→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
-| short_walking_range | Ernest Lluch → Fontana | L5 Ernest Lluch→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Ernest Lluch→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
-| short_walking_range | Gavarra → Fontana | L5 Gavarra→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Gavarra→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
-| short_walking_range | Pubilla Cases → Fontana | L5 Pubilla Cases→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Pubilla Cases→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
-| short_walking_range | Sant Ildefons → Fontana | L5 Sant Ildefons→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Fontana | L5 Sant Ildefons→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Fontana | 9 |
+| no_limitation | Drassanes → Collblanc | L3 Drassanes→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Drassanes→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Liceu → Collblanc | L3 Liceu→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Liceu→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Paral·lel → Collblanc | L3 Paral·lel→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Paral·lel→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Poble Sec → Collblanc | L3 Poble Sec→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Poble Sec→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Santa Eulàlia → Entença | L1 Santa Eulàlia→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Entença | L1 Santa Eulàlia→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Entença | 8 |
+| no_limitation | Santa Eulàlia → Hospital Clínic | L1 Santa Eulàlia→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Hospital Clínic | L1 Santa Eulàlia→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Hospital Clínic | 8 |
+| no_limitation | Santa Eulàlia → Verdaguer | L1 Santa Eulàlia→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Verdaguer | L1 Santa Eulàlia→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Verdaguer | 8 |
+| no_limitation | Tarragona → Collblanc | L3 Tarragona→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Tarragona→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| short_walking_range | Collblanc → Penitents | L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Penitents | L5 Collblanc→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Penitents | 8 |
 | no_limitation | Arc de Triomf → Badal | L1 Arc de Triomf→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Badal | L1 Arc de Triomf→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Badal | 7 |
 | no_limitation | Badal → Catalunya | L5 Badal→Diagonal ; change at Diagonal (stairs) ; L3 Diagonal→Catalunya | L5 Badal→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Catalunya | 7 |
 | no_limitation | Camp de l'Arpa → Av. Carrilet | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Av. Carrilet | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Av. Carrilet | 7 |
 | no_limitation | Camp de l'Arpa → Bellvitge | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Bellvitge | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Bellvitge | 7 |
 | no_limitation | Camp de l'Arpa → Can Serra | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Can Serra | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Can Serra | 7 |
 | no_limitation | Camp de l'Arpa → Florida | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Florida | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Florida | 7 |
-| no_limitation | Camp de l'Arpa → Hospital de Bellvitge | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Hospital de Bellvitge | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Hospital de Bellvitge | 7 |
-| no_limitation | Camp de l'Arpa → Mercat Nou | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Mercat Nou | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Mercat Nou | 7 |
 
 ### Lift outages (a): remove each lift on a returned route and replan (R3)
 
@@ -84,24 +84,23 @@ Seed 20261130 · mode platform · 24 seeded origins × every destination · worl
 | no_limitation | `espanya_L1_L3#6.1` | 376 | 376 | 0 | -11.9 m |
 | no_limitation | `sants_estacio_L3_L5#2.1` | 199 | 199 | 0 | -21.0 m |
 | no_limitation | `zona_universitaria_L3_L9#6.1` | 521 | 521 | 0 | 249.9 m |
-| short_walking_range | `collblanc_L9_L5#2.2` | 1519 | 1519 | 0 | 44.2 m |
-| short_walking_range | `espanya_L1_L3#6.1` | 411 | 411 | 0 | -10.5 m |
-| short_walking_range | `zona_universitaria_L3_L9#6.1` | 793 | 793 | 0 | 207.5 m |
+| short_walking_range | `collblanc_L9_L5#2.2` | 2578 | 2284 | 294 | 16.8 m |
+| short_walking_range | `zona_universitaria_L3_L9#6.1` | 2110 | 1830 | 280 | 34.0 m |
 
 10 seeded outage cases for the R3 hand check:
 
 | # | profile | lift out | from → to | planned | replanned |
 |---|---|---|---|---|---|
-| 1 | no_limitation | `collblanc_L9_L5#2.2` | Rambla Just Oliveras → Sagrada Família | L1 Rambla Just Oliveras→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Sagrada Família | L1 Rambla Just Oliveras→La Sagrera ; change at La Sagrera (stairs) ; L5 La Sagrera→Sagrada Família |
-| 2 | short_walking_range | `collblanc_L9_L5#2.2` | Can Vidalet → Liceu | L5 Can Vidalet→Collblanc ; change at Collblanc (6.2,5,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Liceu | L5 Can Vidalet→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Liceu |
-| 3 | short_walking_range | `collblanc_L9_L5#2.2` | Fira → Sagrada Família | L9S Fira→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Sagrada Família | L9S Fira→Torrassa ; change at Torrassa (stairs) ; L1 Torrassa→La Sagrera ; change at La Sagrera (stairs) ; L5 La Sagrera→Sagrada Família |
-| 4 | short_walking_range | `collblanc_L9_L5#2.2` | Rambla Just Oliveras → Can Vidalet | L1 Rambla Just Oliveras→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Can Vidalet | L1 Rambla Just Oliveras→La Sagrera ; change at La Sagrera (stairs) ; L5 La Sagrera→Can Vidalet |
-| 5 | no_limitation | `espanya_L1_L3#6.1` | Bellvitge → Plaça del Centre | L1 Bellvitge→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Plaça del Centre | L1 Bellvitge→Espanya ; change at Espanya (1,2.1,3,4,5,7.1,8) ; L3 Espanya→Plaça del Centre |
-| 6 | no_limitation | `espanya_L1_L3#6.1` | Hostafrancs → Montbau | L1 Hostafrancs→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Montbau | L1 Hostafrancs→Catalunya ; change at Catalunya (stairs) ; L3 Catalunya→Montbau |
-| 7 | no_limitation | `espanya_L1_L3#6.1` | Torrassa → Lesseps | L1 Torrassa→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Lesseps | L1 Torrassa→Catalunya ; change at Catalunya (stairs) ; L3 Catalunya→Lesseps |
-| 8 | crutches_or_cast | `zona_universitaria_L3_L9#6.1` | Mercabarna → Badal | L9S Mercabarna→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.3,3.2,2,1.4) ; L3 Zona Universitària→Sants Estació ; change at Sants Estació (1,2.1,4,5) ; L5 Sants Estació→Badal | NO ROUTE |
-| 9 | crutches_or_cast | `zona_universitaria_L3_L9#6.1` | Penitents → Collblanc | L3 Penitents→Zona Universitària ; change at Zona Universitària (1.4,2,3.2,4.3,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Penitents→Sants Estació ; change at Sants Estació (1,2.1,4,5) ; L5 Sants Estació→Collblanc |
-| 10 | no_limitation | `zona_universitaria_L3_L9#6.1` | Palau Reial → Parc Logístic | L3 Palau Reial→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Parc Logístic | L3 Palau Reial→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc ; change at Collblanc (6.2,3,2.2,1) ; L9S Collblanc→Parc Logístic |
+| 1 | no_limitation | `collblanc_L9_L5#2.2` | Can Serra → Can Boixeres | L1 Can Serra→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Can Boixeres | L1 Can Serra→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Can Boixeres |
+| 2 | no_limitation | `collblanc_L9_L5#2.2` | Les Moreres → Sant Ildefons | L9S Les Moreres→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Sant Ildefons | L9S Les Moreres→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Sant Ildefons |
+| 3 | short_walking_range | `collblanc_L9_L5#2.2` | Marina → El Coll \| La Teixonera | L1 Marina→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→El Coll \| La Teixonera | L1 Marina→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L5 Vall d'Hebron→El Coll \| La Teixonera |
+| 4 | no_limitation | `espanya_L1_L3#6.1` | Av. Carrilet → Tarragona | L1 Av. Carrilet→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Tarragona | L1 Av. Carrilet→Espanya ; change at Espanya (1,2.1,3,4,5,7.1,8) ; L3 Espanya→Tarragona |
+| 5 | crutches_or_cast | `sants_estacio_L3_L5#2.1` | El Carmel → Maria Cristina | L5 El Carmel→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Maria Cristina | NO ROUTE |
+| 6 | no_limitation | `zona_universitaria_L3_L9#6.1` | Europa \| Fira → Montbau | L9S Europa \| Fira→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Montbau | L9S Europa \| Fira→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Diagonal ; change at Diagonal (stairs) ; L3 Diagonal→Montbau |
+| 7 | short_walking_range | `zona_universitaria_L3_L9#6.1` | Bellvitge → Mundet | L1 Bellvitge→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Mundet | L1 Bellvitge→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Mundet |
+| 8 | short_walking_range | `zona_universitaria_L3_L9#6.1` | Lesseps → Santa Rosa | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Torrassa ; change at Torrassa (stairs) ; L1 Torrassa→Fondo ; change at Fondo (stairs) ; L9N Fondo→Santa Rosa | NO ROUTE |
+| 9 | short_walking_range | `zona_universitaria_L3_L9#6.1` | Sant Andreu → Mundet | L1 Sant Andreu→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Mundet | L1 Sant Andreu→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Mundet |
+| 10 | short_walking_range | `zona_universitaria_L3_L9#6.1` | Universitat → Roquetes | L1 Universitat→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Roquetes | L1 Universitat→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Roquetes |
 
 ### Lift outages (b): each lift out with p = 0.21 (ASSUMPTION; no live feed)
 
@@ -109,7 +108,7 @@ Seed 20261130 · mode platform · 24 seeded origins × every destination · worl
 |---|---|---|
 | no_limitation | 6.1 % | 100.0 % |
 | crutches_or_cast | 10.7 % | 0.8 % |
-| short_walking_range | 7.4 % | 100.0 % |
+| short_walking_range | 12.8 % | 76.5 % |
 
 ## Policy `tmb_trust`
 
@@ -119,56 +118,56 @@ Seed 20261130 · mode platform · 24 seeded origins × every destination · worl
 |---|---|---|---|---|---|
 | no_limitation | 100.0 % | 94.4 % | 49.8 % | 100.0 % | – |
 | crutches_or_cast | 78.4 % | 76.9 % | 59.2 % | 63.6 % | 0.0 % |
-| short_walking_range | 100.0 % | 92.7 % | 51.8 % | 100.0 % | – |
+| short_walking_range | 100.0 % | 94.9 % | 57.8 % | 100.0 % | – |
 
 ### Value of information (top 5; full ranking in `measure_next.md`)
 
 | rank | transfer | share of (pair, profile) whose route or feasibility changes |
 |---|---|---|
-| 1 | Catalunya L3 326 → L1 126 | 1.7 % |
-| 2 | La Sagrera L9N 930 → L5 526 | 1.2 % |
-| 3 | Catalunya L1 126 → L3 326 | 1.2 % |
-| 4 | La Sagrera L1 133 → L5 526 | 1.2 % |
-| 5 | Vall d'Hebron L3 333 → L5 534 | 1.1 % |
+| 1 | La Sagrera L9N 930 → L5 526 | 1.8 % |
+| 2 | Catalunya L3 326 → L1 126 | 1.2 % |
+| 3 | La Sagrera L5 526 → L9N 930 | 1.2 % |
+| 4 | La Sagrera L1 133 → L5 526 | 1.0 % |
+| 5 | Vall d'Hebron L3 333 → L5 534 | 1.0 % |
 
 ### Measurement tolerance (R2: ±1 step, ±10 % metres) on measured and derived transfers
 
 | scenario | changed routes / feasibility (per profile) |
 |---|---|
-| all flights +1 step | no_limitation: route 21, short_walking_range: route 8 (of 26790) |
-| all flights -1 step | no_limitation: route 12, short_walking_range: route 1 (of 26790) |
-| all metres +10 % | no_limitation: route 180, crutches_or_cast: route 72, short_walking_range: route 671 (of 26790) |
-| all metres -10 % | no_limitation: route 90, crutches_or_cast: route 63, short_walking_range: route 602 (of 26790) |
-| random #1 (each flight ±1, each walk ±10 %) | no_limitation: route 49, crutches_or_cast: route 18, short_walking_range: route 14 (of 26790) |
-| random #2 (each flight ±1, each walk ±10 %) | no_limitation: route 60, crutches_or_cast: route 18, short_walking_range: route 14 (of 26790) |
-| random #3 (each flight ±1, each walk ±10 %) | no_limitation: route 63, crutches_or_cast: route 36 (of 26790) |
-| random #4 (each flight ±1, each walk ±10 %) | no_limitation: route 13, crutches_or_cast: route 26, short_walking_range: route 648 (of 26790) |
-| random #5 (each flight ±1, each walk ±10 %) | no_limitation: route 181, crutches_or_cast: route 3, short_walking_range: route 656 (of 26790) |
-| random #6 (each flight ±1, each walk ±10 %) | no_limitation: route 22, crutches_or_cast: route 9, short_walking_range: route 649 (of 26790) |
-| random #7 (each flight ±1, each walk ±10 %) | no_limitation: route 59, crutches_or_cast: route 31, short_walking_range: route 669 (of 26790) |
-| random #8 (each flight ±1, each walk ±10 %) | no_limitation: route 33, crutches_or_cast: route 24, short_walking_range: route 13 (of 26790) |
-| random #9 (each flight ±1, each walk ±10 %) | no_limitation: route 25, crutches_or_cast: route 7, short_walking_range: route 7 (of 26790) |
-| random #10 (each flight ±1, each walk ±10 %) | no_limitation: route 10, crutches_or_cast: route 14, short_walking_range: route 655 (of 26790) |
+| all flights +1 step | no_limitation: route 25, short_walking_range: route 8 (of 26790) |
+| all flights -1 step | no_limitation: route 13 (of 26790) |
+| all metres +10 % | no_limitation: route 181, crutches_or_cast: route 70, short_walking_range: route 23 (of 26790) |
+| all metres -10 % | no_limitation: route 102, crutches_or_cast: route 65, short_walking_range: route 1 (of 26790) |
+| random #1 (each flight ±1, each walk ±10 %) | no_limitation: route 45, crutches_or_cast: route 23, short_walking_range: route 8 (of 26790) |
+| random #2 (each flight ±1, each walk ±10 %) | no_limitation: route 55, crutches_or_cast: route 29, short_walking_range: route 1 (of 26790) |
+| random #3 (each flight ±1, each walk ±10 %) | no_limitation: route 63, crutches_or_cast: route 37 (of 26790) |
+| random #4 (each flight ±1, each walk ±10 %) | no_limitation: route 12, crutches_or_cast: route 8 (of 26790) |
+| random #5 (each flight ±1, each walk ±10 %) | no_limitation: route 180, short_walking_range: route 1 (of 26790) |
+| random #6 (each flight ±1, each walk ±10 %) | no_limitation: route 40, crutches_or_cast: route 3 (of 26790) |
+| random #7 (each flight ±1, each walk ±10 %) | no_limitation: route 65, crutches_or_cast: route 30, short_walking_range: route 21 (of 26790) |
+| random #8 (each flight ±1, each walk ±10 %) | no_limitation: route 28, crutches_or_cast: route 7, short_walking_range: route 1 (of 26790) |
+| random #9 (each flight ±1, each walk ±10 %) | no_limitation: route 22, crutches_or_cast: route 7 (of 26790) |
+| random #10 (each flight ±1, each walk ±10 %) | no_limitation: route 10, crutches_or_cast: route 20, short_walking_range: route 1 (of 26790) |
 
-1626 (profile, pair) combinations flip in at least one scenario.
+449 (profile, pair) combinations flip in at least one scenario.
 
 | profile | from → to | nominal | perturbed | scenarios |
 |---|---|---|---|---|
-| short_walking_range | Lesseps → Can Boixeres | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Can Boixeres | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Can Boixeres | 9 |
-| short_walking_range | Lesseps → Can Vidalet | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Can Vidalet | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Can Vidalet | 9 |
-| short_walking_range | Lesseps → Cornellà Centre | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Cornellà Centre | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Cornellà Centre | 9 |
-| short_walking_range | Lesseps → Ernest Lluch | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Ernest Lluch | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Ernest Lluch | 9 |
-| short_walking_range | Lesseps → Gavarra | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Gavarra | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Gavarra | 9 |
-| short_walking_range | Lesseps → Pubilla Cases | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Pubilla Cases | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Pubilla Cases | 9 |
-| short_walking_range | Lesseps → Sant Ildefons | L3 Lesseps→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Sant Ildefons | L3 Lesseps→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Sant Ildefons | 9 |
-| no_limitation | Can Peixauet → Poble Sec | L9N Can Peixauet→Fondo ; change at Fondo (lift) ; L1 Fondo→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Poble Sec | L9N Can Peixauet→La Sagrera ; change at La Sagrera (stairs) ; L5 La Sagrera→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Poble Sec | 8 |
-| crutches_or_cast | Drassanes → Camp de l'Arpa | L3 Drassanes→Diagonal ; change at Diagonal (lift) ; L5 Diagonal→Camp de l'Arpa | L3 Drassanes→Sants Estació ; change at Sants Estació (1,2.1,4,5) ; L5 Sants Estació→Camp de l'Arpa | 7 |
-| crutches_or_cast | Drassanes → Sagrada Família | L3 Drassanes→Diagonal ; change at Diagonal (lift) ; L5 Diagonal→Sagrada Família | L3 Drassanes→Sants Estació ; change at Sants Estació (1,2.1,4,5) ; L5 Sants Estació→Sagrada Família | 7 |
-| crutches_or_cast | Drassanes → Sant Pau \| Dos de Maig | L3 Drassanes→Diagonal ; change at Diagonal (lift) ; L5 Diagonal→Sant Pau \| Dos de Maig | L3 Drassanes→Sants Estació ; change at Sants Estació (1,2.1,4,5) ; L5 Sants Estació→Sant Pau \| Dos de Maig | 7 |
-| crutches_or_cast | Hospital Clínic → Av. Carrilet | L5 Hospital Clínic→La Sagrera ; change at La Sagrera (lift) ; L1 La Sagrera→Av. Carrilet | L5 Hospital Clínic→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Zona Universitària ; change at Zona Universitària (1.4,2,3.2,4.3,5,6.1,7) ; L9S Zona Universitària→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Av. Carrilet | 7 |
-| crutches_or_cast | Hospital Clínic → Bellvitge | L5 Hospital Clínic→La Sagrera ; change at La Sagrera (lift) ; L1 La Sagrera→Bellvitge | L5 Hospital Clínic→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Zona Universitària ; change at Zona Universitària (1.4,2,3.2,4.3,5,6.1,7) ; L9S Zona Universitària→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Bellvitge | 7 |
-| crutches_or_cast | Hospital Clínic → Can Serra | L5 Hospital Clínic→La Sagrera ; change at La Sagrera (lift) ; L1 La Sagrera→Can Serra | L5 Hospital Clínic→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Zona Universitària ; change at Zona Universitària (1.4,2,3.2,4.3,5,6.1,7) ; L9S Zona Universitària→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Can Serra | 7 |
-| crutches_or_cast | Hospital Clínic → Florida | L5 Hospital Clínic→La Sagrera ; change at La Sagrera (lift) ; L1 La Sagrera→Florida | L5 Hospital Clínic→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Zona Universitària ; change at Zona Universitària (1.4,2,3.2,4.3,5,6.1,7) ; L9S Zona Universitària→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Florida | 7 |
+| no_limitation | Drassanes → Collblanc | L3 Drassanes→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Drassanes→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Liceu → Collblanc | L3 Liceu→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Liceu→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Paral·lel → Collblanc | L3 Paral·lel→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Paral·lel→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Poble Sec → Collblanc | L3 Poble Sec→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Poble Sec→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| no_limitation | Santa Eulàlia → Entença | L1 Santa Eulàlia→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Entença | L1 Santa Eulàlia→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Entença | 8 |
+| no_limitation | Santa Eulàlia → Hospital Clínic | L1 Santa Eulàlia→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Hospital Clínic | L1 Santa Eulàlia→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Hospital Clínic | 8 |
+| no_limitation | Santa Eulàlia → Verdaguer | L1 Santa Eulàlia→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Verdaguer | L1 Santa Eulàlia→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Verdaguer | 8 |
+| no_limitation | Tarragona → Collblanc | L3 Tarragona→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Collblanc | L3 Tarragona→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Collblanc | 8 |
+| short_walking_range | La Sagrera → Maria Cristina | L5 La Sagrera→Collblanc ; change at Collblanc (6.2,3,2.2,1) ; L9S Collblanc→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Maria Cristina | L5 La Sagrera→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L3 Vall d'Hebron→Maria Cristina | 8 |
+| no_limitation | Arc de Triomf → Badal | L1 Arc de Triomf→Plaça de Sants ; change at Plaça de Sants (11.1,10,9.1,8.2,7,6.1,5,4,3.2,2.1,1) ; L5 Plaça de Sants→Badal | L1 Arc de Triomf→Espanya ; change at Espanya (1,2.1,3,4,6.1,8) ; L3 Espanya→Sants Estació ; change at Sants Estació (1,3.2,4,5) ; L5 Sants Estació→Badal | 7 |
+| no_limitation | Badal → Catalunya | L5 Badal→Diagonal ; change at Diagonal (stairs) ; L3 Diagonal→Catalunya | L5 Badal→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Catalunya | 7 |
+| no_limitation | Camp de l'Arpa → Av. Carrilet | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Av. Carrilet | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Av. Carrilet | 7 |
+| no_limitation | Camp de l'Arpa → Bellvitge | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Bellvitge | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Bellvitge | 7 |
+| no_limitation | Camp de l'Arpa → Can Serra | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Can Serra | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Can Serra | 7 |
+| no_limitation | Camp de l'Arpa → Florida | L5 Camp de l'Arpa→Plaça de Sants ; change at Plaça de Sants (1,2.2,3.2,4,5,6.1,7,8.1,9.1,10,11.1) ; L1 Plaça de Sants→Florida | L5 Camp de l'Arpa→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Florida | 7 |
 
 ### Lift outages (a): remove each lift on a returned route and replan (R3)
 
@@ -183,45 +182,44 @@ Seed 20261130 · mode platform · 24 seeded origins × every destination · worl
 | crutches_or_cast | `imputed_L3_328_L5_521#lift` | 61 | 61 | 0 | -200.1 m |
 | crutches_or_cast | `imputed_L3_333_L5_534#lift` | 359 | 359 | 0 | 271.1 m |
 | crutches_or_cast | `imputed_L5_521_L3_328#lift` | 61 | 61 | 0 | -193.9 m |
-| crutches_or_cast | `imputed_L5_526_L1_133#lift` | 442 | 442 | 0 | 163.8 m |
+| crutches_or_cast | `imputed_L5_526_L1_133#lift` | 436 | 436 | 0 | 162.3 m |
 | crutches_or_cast | `imputed_L5_526_L9N_930#lift` | 324 | 324 | 0 | 123.4 m |
 | crutches_or_cast | `imputed_L5_534_L3_333#lift` | 376 | 376 | 0 | 263.8 m |
 | crutches_or_cast | `imputed_L9N_930_L1_133#lift` | 31 | 31 | 0 | -397.5 m |
 | crutches_or_cast | `imputed_L9N_930_L5_526#lift` | 320 | 320 | 0 | 126.3 m |
 | crutches_or_cast | `imputed_L9N_942_L1_140#lift` | 246 | 246 | 0 | 362.9 m |
-| crutches_or_cast | `imputed_L9S_915_L1_117#lift` | 599 | 599 | 0 | 188.5 m |
-| crutches_or_cast | `sants_estacio_L3_L5#2.1` | 953 | 953 | 0 | 43.0 m |
-| crutches_or_cast | `zona_universitaria_L3_L9#6.1` | 1252 | 1252 | 0 | 191.1 m |
+| crutches_or_cast | `imputed_L9S_915_L1_117#lift` | 605 | 605 | 0 | 183.9 m |
+| crutches_or_cast | `sants_estacio_L3_L5#2.1` | 959 | 959 | 0 | 41.0 m |
+| crutches_or_cast | `zona_universitaria_L3_L9#6.1` | 1258 | 1258 | 0 | 188.9 m |
 | no_limitation | `collblanc_L9_L5#2.2` | 1104 | 1104 | 0 | 150.0 m |
-| no_limitation | `espanya_L1_L3#6.1` | 389 | 389 | 0 | -9.9 m |
+| no_limitation | `espanya_L1_L3#6.1` | 388 | 388 | 0 | -10.1 m |
 | no_limitation | `imputed_L1_140_L9N_942#lift` | 164 | 164 | 0 | -29.1 m |
-| no_limitation | `imputed_L3_333_L5_534#lift` | 284 | 284 | 0 | -27.5 m |
-| no_limitation | `imputed_L5_534_L3_333#lift` | 289 | 289 | 0 | -24.6 m |
-| no_limitation | `imputed_L9N_942_L1_140#lift` | 181 | 181 | 0 | -20.9 m |
-| no_limitation | `sants_estacio_L3_L5#2.1` | 181 | 181 | 0 | -17.3 m |
+| no_limitation | `imputed_L3_333_L5_534#lift` | 283 | 283 | 0 | -27.5 m |
+| no_limitation | `imputed_L5_534_L3_333#lift` | 288 | 288 | 0 | -24.6 m |
+| no_limitation | `imputed_L9N_942_L1_140#lift` | 180 | 180 | 0 | -21.5 m |
+| no_limitation | `sants_estacio_L3_L5#2.1` | 182 | 182 | 0 | -17.7 m |
 | no_limitation | `zona_universitaria_L3_L9#6.1` | 521 | 521 | 0 | 249.9 m |
-| short_walking_range | `collblanc_L9_L5#2.2` | 1506 | 1506 | 0 | 56.5 m |
-| short_walking_range | `espanya_L1_L3#6.1` | 411 | 411 | 0 | -10.5 m |
-| short_walking_range | `imputed_L1_140_L9N_942#lift` | 240 | 240 | 0 | -31.0 m |
-| short_walking_range | `imputed_L3_333_L5_534#lift` | 452 | 452 | 0 | -33.4 m |
-| short_walking_range | `imputed_L5_534_L3_333#lift` | 471 | 471 | 0 | -32.3 m |
-| short_walking_range | `imputed_L9N_942_L1_140#lift` | 240 | 240 | 0 | -30.7 m |
-| short_walking_range | `zona_universitaria_L3_L9#6.1` | 781 | 781 | 0 | 200.0 m |
+| short_walking_range | `collblanc_L9_L5#2.2` | 2566 | 2272 | 294 | 46.3 m |
+| short_walking_range | `imputed_L1_140_L9N_942#lift` | 602 | 602 | 0 | -30.5 m |
+| short_walking_range | `imputed_L3_333_L5_534#lift` | 344 | 344 | 0 | -32.6 m |
+| short_walking_range | `imputed_L5_534_L3_333#lift` | 361 | 361 | 0 | -32.2 m |
+| short_walking_range | `imputed_L9N_942_L1_140#lift` | 602 | 602 | 0 | -30.5 m |
+| short_walking_range | `zona_universitaria_L3_L9#6.1` | 2098 | 1818 | 280 | 68.7 m |
 
 10 seeded outage cases for the R3 hand check:
 
 | # | profile | lift out | from → to | planned | replanned |
 |---|---|---|---|---|---|
-| 1 | crutches_or_cast | `imputed_L1_126_L3_326#lift` | Marina → Roquetes | L1 Marina→Catalunya ; change at Catalunya (lift) ; L3 Catalunya→Roquetes | L1 Marina→La Sagrera ; change at La Sagrera (lift) ; L5 La Sagrera→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L3 Vall d'Hebron→Roquetes |
-| 2 | crutches_or_cast | `imputed_L3_333_L5_534#lift` | Mundet → Can Zam | L3 Mundet→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→La Sagrera ; change at La Sagrera (lift) ; L9N La Sagrera→Can Zam | L3 Mundet→Diagonal ; change at Diagonal (lift) ; L5 Diagonal→La Sagrera ; change at La Sagrera (lift) ; L9N La Sagrera→Can Zam |
-| 3 | short_walking_range | `imputed_L3_333_L5_534#lift` | Montbau → Sant Andreu | L3 Montbau→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Sant Andreu | L3 Montbau→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L5 Vall d'Hebron→La Sagrera ; change at La Sagrera (stairs) ; L1 La Sagrera→Sant Andreu |
-| 4 | no_limitation | `imputed_L5_534_L3_333#lift` | Vilapicina → Roquetes | L5 Vilapicina→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L3 Vall d'Hebron→Roquetes | L5 Vilapicina→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L3 Vall d'Hebron→Roquetes |
-| 5 | short_walking_range | `imputed_L9N_942_L1_140#lift` | Onze de Setembre → Urgell | L9N Onze de Setembre→Fondo ; change at Fondo (lift) ; L1 Fondo→Urgell | L9N Onze de Setembre→Fondo ; change at Fondo (stairs) ; L1 Fondo→Urgell |
-| 6 | crutches_or_cast | `imputed_L9S_915_L1_117#lift` | Gavarra → Can Serra | L5 Gavarra→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Zona Universitària ; change at Zona Universitària (1.4,2,3.2,4.3,5,6.1,7) ; L9S Zona Universitària→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Can Serra | L5 Gavarra→La Sagrera ; change at La Sagrera (lift) ; L1 La Sagrera→Can Serra |
-| 7 | no_limitation | `sants_estacio_L3_L5#2.1` | Sagrada Família → Poble Sec | L5 Sagrada Família→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Poble Sec | L5 Sagrada Família→Sants Estació ; change at Sants Estació (5,4,3.1,1) ; L3 Sants Estació→Poble Sec |
-| 8 | crutches_or_cast | `zona_universitaria_L3_L9#6.1` | Aeroport T2 → Cornellà Centre | L9S Aeroport T2→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.3,3.2,2,1.4) ; L3 Zona Universitària→Sants Estació ; change at Sants Estació (1,2.1,4,5) ; L5 Sants Estació→Cornellà Centre | L9S Aeroport T2→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→La Sagrera ; change at La Sagrera (lift) ; L5 La Sagrera→Cornellà Centre |
-| 9 | crutches_or_cast | `zona_universitaria_L3_L9#6.1` | Can Tries \| Gornal → El Coll \| La Teixonera | L9S Can Tries \| Gornal→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.3,3.2,2,1.4) ; L3 Zona Universitària→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→El Coll \| La Teixonera | L9S Can Tries \| Gornal→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→La Sagrera ; change at La Sagrera (lift) ; L5 La Sagrera→El Coll \| La Teixonera |
-| 10 | no_limitation | `zona_universitaria_L3_L9#6.1` | Fontana → Mercabarna | L3 Fontana→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Mercabarna | L3 Fontana→Diagonal ; change at Diagonal (stairs) ; L5 Diagonal→Collblanc ; change at Collblanc (6.2,3,2.2,1) ; L9S Collblanc→Mercabarna |
+| 1 | no_limitation | `collblanc_L9_L5#2.2` | Mercabarna → Diagonal | L9S Mercabarna→Collblanc ; change at Collblanc (1,2.2,5,6.1) ; L5 Collblanc→Diagonal | L9S Mercabarna→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.1,3.1,2,1.4) ; L3 Zona Universitària→Diagonal |
+| 2 | short_walking_range | `collblanc_L9_L5#2.2` | Vall d'Hebron → Mercabarna | L5 Vall d'Hebron→Collblanc ; change at Collblanc (6.2,3,2.2,1) ; L9S Collblanc→Mercabarna | L3 Vall d'Hebron→Zona Universitària ; change at Zona Universitària (1.4,2,3.1,4.1,5,6.1,7) ; L9S Zona Universitària→Mercabarna |
+| 3 | crutches_or_cast | `imputed_L1_140_L9N_942#lift` | Baró de Viver → Can Peixauet | L1 Baró de Viver→Fondo ; change at Fondo (lift) ; L9N Fondo→Can Peixauet | L1 Baró de Viver→La Sagrera ; change at La Sagrera (lift) ; L9N La Sagrera→Can Peixauet |
+| 4 | crutches_or_cast | `imputed_L1_140_L9N_942#lift` | Parc Logístic → Església Major | L9S Parc Logístic→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Fondo ; change at Fondo (lift) ; L9N Fondo→Església Major | L9S Parc Logístic→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→La Sagrera ; change at La Sagrera (lift) ; L9N La Sagrera→Església Major |
+| 5 | no_limitation | `imputed_L3_333_L5_534#lift` | Valldaura → Fondo | L3 Valldaura→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→La Sagrera ; change at La Sagrera (stairs) ; L9N La Sagrera→Fondo | L3 Valldaura→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L5 Vall d'Hebron→La Sagrera ; change at La Sagrera (stairs) ; L9N La Sagrera→Fondo |
+| 6 | short_walking_range | `imputed_L3_333_L5_534#lift` | Vallcarca → Badal | L3 Vallcarca→Vall d'Hebron ; change at Vall d'Hebron (lift) ; L5 Vall d'Hebron→Badal | L3 Vallcarca→Vall d'Hebron ; change at Vall d'Hebron (stairs) ; L5 Vall d'Hebron→Badal |
+| 7 | crutches_or_cast | `imputed_L9N_942_L1_140#lift` | Can Zam → Paral·lel | L9N Can Zam→Fondo ; change at Fondo (lift) ; L1 Fondo→Catalunya ; change at Catalunya (lift) ; L3 Catalunya→Paral·lel | L9N Can Zam→La Sagrera ; change at La Sagrera (lift) ; L5 La Sagrera→Sants Estació ; change at Sants Estació (5,4,2.1,1) ; L3 Sants Estació→Paral·lel |
+| 8 | short_walking_range | `imputed_L9N_942_L1_140#lift` | Can Zam → Can Boixeres | L9N Can Zam→Fondo ; change at Fondo (lift) ; L1 Fondo→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Can Boixeres | L9N Can Zam→Fondo ; change at Fondo (stairs) ; L1 Fondo→Torrassa ; change at Torrassa (stairs) ; L9S Torrassa→Collblanc ; change at Collblanc (1,2.2,3,6.1) ; L5 Collblanc→Can Boixeres |
+| 9 | short_walking_range | `imputed_L9N_942_L1_140#lift` | Santa Rosa → Torrassa | L9N Santa Rosa→Fondo ; change at Fondo (lift) ; L1 Fondo→Torrassa | L9N Santa Rosa→Fondo ; change at Fondo (stairs) ; L1 Fondo→Torrassa |
+| 10 | crutches_or_cast | `imputed_L9S_915_L1_117#lift` | Europa \| Fira → Av. Carrilet | L9S Europa \| Fira→Torrassa ; change at Torrassa (lift) ; L1 Torrassa→Av. Carrilet | L9S Europa \| Fira→Zona Universitària ; change at Zona Universitària (7,6.1,5,4.3,3.2,2,1.4) ; L3 Zona Universitària→Catalunya ; change at Catalunya (lift) ; L1 Catalunya→Av. Carrilet |
 
 ### Lift outages (b): each lift out with p = 0.21 (ASSUMPTION; no live feed)
 
@@ -229,5 +227,5 @@ Seed 20261130 · mode platform · 24 seeded origins × every destination · worl
 |---|---|---|
 | no_limitation | 8.4 % | 100.0 % |
 | crutches_or_cast | 18.8 % | 91.6 % |
-| short_walking_range | 10.4 % | 100.0 % |
+| short_walking_range | 16.5 % | 82.7 % |
 

@@ -3,10 +3,12 @@
 # ASSUMPTION  = a reasoned modelling choice; listed in every route output that relies on it.
 
 ride_speed_mps:
-  value: 7.5
-  tag: PLACEHOLDER
+  value: 7.4
+  tag: ASSUMPTION
   note: >-
     Average metro speed including dwell time, used as ride_seconds = haversine / speed.
+    26.5 km/h, the low end of TMB's commercial speeds for lines 1-5 (26.5-28.4 km/h,
+    noticies.tmb.cat). Haversine is shorter than the track, so ride times are slightly short.
     Ignored when data/raw/gtfs.zip exists (GTFS stop_times are used instead).
 
 trust_unconfirmed_directions:
@@ -35,7 +37,8 @@ unknown_flight_steps_cost:
 
 entry_exit_assumed_m:
   value: 50
-  tag: PLACEHOLDER
+  tag: ASSUMPTION
   note: >-
     Street mode only: walking metres between the street and a platform (lift path or stairs).
-    Not measured anywhere in our data.
+    Not measured anywhere in our data; a rough guess, declared as a limitation. Does not
+    affect the platform-to-platform R2 cases.

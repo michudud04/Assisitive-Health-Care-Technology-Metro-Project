@@ -26,7 +26,7 @@ def test_route_text(capsys):
                  "--profile", "crutches_or_cast"]) == 0
     out = capsys.readouterr().out
     assert "Change at Sants Estació" in out and "lifts 1 (status not checked)" in out
-    assert "Assumptions and placeholders" in out and "PLACEHOLDER network.ride_speed_mps" in out
+    assert "Assumptions and placeholders" in out and "ASSUMPTION  network.ride_speed_mps" in out
 
 
 def test_route_json_and_no_route(capsys):

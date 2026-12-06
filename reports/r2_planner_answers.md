@@ -33,8 +33,8 @@ reading this file.** Route = walk-through segment.option numbers in walking orde
 | Collblanc L5 platform towards Cornellà Centre | Collblanc L9S | short_walking_range | 6.2;3;2.2;1 | 0 | 0 | 58 |
 | Collblanc L9S | Collblanc L5 platform towards Vall d'Hebron | short_walking_range | 1;2.2;5;6.1 | 0 | 45 | 77 |
 | Collblanc L9S | Collblanc L5 platform towards Cornellà Centre | short_walking_range | 1;2.2;3;6.1 | 0 | 45 | 58 |
-| Espanya L1 | Espanya L3 | short_walking_range | 1;2.1;3;4;6.1;8 | 4 | 0 | 225 |
-| Espanya L3 | Espanya L1 | short_walking_range | 8;7.2;5;4;3;2.1;1 | 0 | 4 | 225 |
+| Espanya L1 | Espanya L3 | short_walking_range | NO ROUTE (no allowed path through the transfer) | | | |
+| Espanya L3 | Espanya L1 | short_walking_range | NO ROUTE (no allowed path through the transfer) | | | |
 | Plaça de Sants L1 | Plaça de Sants L5 | short_walking_range | NO ROUTE (no allowed path through the transfer) | | | |
 | Plaça de Sants L5 | Plaça de Sants L1 | short_walking_range | NO ROUTE (no allowed path through the transfer) | | | |
 | Sants Estació L3 | Sants Estació L5 | short_walking_range | NO ROUTE (no allowed path through the transfer) | | | |

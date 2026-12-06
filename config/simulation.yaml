@@ -15,7 +15,7 @@ p_lift_out:
   note: >-
     Probability that a lift is out of service. Taken from evidence E4 (Sants district data,
     2024: 79 % uptime of STREET lifts); no figure for metro lifts was found, so this is a
-    pessimistic stand-in. There is no live lift-status feed.
+    pessimistic stand-in. There is no live lift-status feed. Kept on 2026-12-06.
 
 single_flight_up_share:
   value: 0.5

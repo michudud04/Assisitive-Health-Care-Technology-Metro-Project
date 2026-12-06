@@ -4,7 +4,9 @@ seed: {value: 20261130, tag: ASSUMPTION, note: "fixed seed: the oracle sample an
 oracle_sample_pairs: {value: 500, tag: ASSUMPTION, note: "seeded sample of pairs that do not touch a measured station (task description)"}
 baseline_transfer_penalty_s:
   value: 300
-  tag: PLACEHOLDER
+  tag: ASSUMPTION
   note: >-
     Seconds the baseline "standard planner" adds per change of line. It minimises ride time
-    plus this penalty and ignores accessibility. Not taken from any real planner.
+    plus this penalty and ignores accessibility. 5 min: the average value of one interchange
+    in in-vehicle minutes found by a 2024 TU Delft study; published values run from about
+    4 to 20+ min (subway-subway about 8 min, Currie 2005), so this is on the low side.
