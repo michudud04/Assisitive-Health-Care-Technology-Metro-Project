@@ -50,6 +50,10 @@ python -m metro_router route --from "Catalunya" --to "Diagonal" --profile short_
 python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile crutches_or_cast --disable sants_estacio_L3_L5#2.1
 ```
 
+The second and fourth examples have no feasible route (the ~40 cm train–platform step at Plaça
+de Sants; the Sants Estació lift switched off). They show the "no route" explanation and exit
+with code 1.
+
 Station names are matched ignoring case and accents. An ambiguous name, such as `Sants`, lists
 the candidates.
 
@@ -72,7 +76,7 @@ python -m metro_router transfer --station Collblanc --from-line L9S --to-line L5
 python -m metro_router evaluate
 ```
 
-This takes about 10 minutes and writes `reports/`:
+This takes about 5 minutes and writes `reports/`:
 
 | file | contents |
 |---|---|
@@ -92,8 +96,8 @@ runs the simulation part only.
   `expected_route` using the walk-through's `segment.option` numbers in walking order (for example
   `1;2.2;5;6.1`, or `NO ROUTE`), plus `steps_up`, `steps_down`, `metres` and `chooser`. Do this
   without looking at the planner. Then run `evaluate`.
-- **Profiles.** Every threshold and weight in `config/profiles.yaml` is a PLACEHOLDER. Set them,
-  then rerun `evaluate`.
+- **Profiles.** Every threshold and weight in `config/profiles.yaml` was set on 2026-12-06,
+  with its reason in the `note` next to it. If you change one, rerun `evaluate`.
 - **Walker directions.** Each level change has an entry in `data/level_change_annotations.yaml`
   with its basis. Correct an entry after checking it on site.
 - **Before walking a new transfer,** run
@@ -112,11 +116,11 @@ runs the simulation part only.
 | file | contents |
 |---|---|
 | `config/interpretations.yaml` | one toggle per open question in the walk-through (defaults = what the JSON says), distance-range rule, extra steps, unrecorded distances |
-| `config/profiles.yaml` | the 3 test profiles: thresholds and cost weights (all PLACEHOLDER) |
-| `config/network.yaml` | ride speed (PLACEHOLDER), gap rule for unmeasured stations, `trust_unconfirmed_directions`, street-access metres (PLACEHOLDER) |
-| `config/imputation.yaml` | policy for unmeasured transfers: `conservative` or `tmb_trust` |
-| `config/simulation.yaml` | seeds, sample sizes, lift outage probability (ASSUMPTION) |
-| `config/evaluation.yaml` | seed, oracle sample size, baseline transfer penalty (PLACEHOLDER) |
+| `config/profiles.yaml` | the 3 test profiles: thresholds and cost weights (ASSUMPTION, each with its reason) |
+| `config/network.yaml` | ride speed (7.4 m/s, ASSUMPTION), gap rule for unmeasured stations, `trust_unconfirmed_directions`, street-access metres (50 m, ASSUMPTION) |
+| `config/imputation.yaml` | policy for unmeasured transfers: `conservative` (default) or `tmb_trust` |
+| `config/simulation.yaml` | seeds, sample sizes (PLACEHOLDER), lift outage probability (0.21, ASSUMPTION) |
+| `config/evaluation.yaml` | seed, oracle sample size, baseline transfer penalty (300 s, ASSUMPTION) |
 
 Every assumed number is tagged `PLACEHOLDER` (a value picked only so the code runs) or
 `ASSUMPTION` (a reasoned choice). Every route lists the ones it relied on.
@@ -130,6 +134,6 @@ Every assumed number is tagged `PLACEHOLDER` (a value picked only so the code ru
 | the other 16 directed transfers | `imputed_default` / `imputed_tmb` | stairs of unknown size and direction; with `tmb_trust`, also a lift where TMB flags both lines accessible; metres = straight line × the largest measured detour ratio |
 | walker up/down at each staircase | team decision | the platform rule (platforms are the lower side of attached steps), recorded lift levels, or cues in the notes; every route warns when it relies on one |
 | train–platform step | `measured` at Espanya (~40 cm, L1 platform only) and Plaça de Sants (~40 cm, both lines' platforms) | elsewhere `imputed_tmb`: TMB "Accessible" = fine, "No accessible" = a step of unknown height |
-| ride times | PLACEHOLDER | straight-line distance ÷ 7.5 m/s unless the GTFS feed is present |
-| street access (street mode) | `imputed_tmb` | TMB flags; 50 m PLACEHOLDER |
+| ride times | ASSUMPTION | straight-line distance ÷ 7.4 m/s (TMB commercial speed) unless the GTFS feed is present |
+| street access (street mode) | `imputed_tmb` | TMB flags; 50 m (ASSUMPTION, not measured) |
 | lifts | — | always flagged "status not checked"; there is no live lift feed |

@@ -2,8 +2,8 @@
 
 This document describes the accessible route planner in `metro_router/`. It covers the graph,
 the search, how uncertainty is handled, the simulation and the evaluation. Each section stands on
-its own so it can be lifted into the technical report. Numbers that depend on placeholder
-settings live in the generated reports (`reports/`), not here.
+its own so it can be lifted into the technical report. Numbers that depend on the settings in
+`config/` live in the generated reports (`reports/`), not here.
 
 Scope: TMB metro lines L1, L3, L5, L9N and L9S (95 station groups, 107 station-lines, 13
 interchange line-pairs). Users: people who can walk but struggle with stairs or long distances.
@@ -32,15 +32,16 @@ The graph is directed.
   L1 only at Espanya, matching the TMB flags; both at Plaça de Sants). At every other
   station it is imputed from the TMB flag: "Accessible" = fine,
   "No accessible" = a step of unknown height (provenance `imputed_tmb`).
-* **RIDE** PLATFORM(s, d) → PLATFORM(next(s, d), d). Time = haversine ÷ 7.5 m/s (PLACEHOLDER), or
-  GTFS `stop_times` when `data/raw/gtfs.zip` exists.
+* **RIDE** PLATFORM(s, d) → PLATFORM(next(s, d), d). Time = haversine ÷ 7.4 m/s (ASSUMPTION: the
+  low end of TMB's commercial speeds for lines 1–5, 26.5–28.4 km/h), or GTFS `stop_times` when
+  `data/raw/gtfs.zip` exists.
 * **TRANSFER** PLATFORM(a, da) → internal nodes → PLATFORM(b, db), one subgraph per direction
   combination. Only Collblanc distinguishes directions: the Cornellà-direction L5 platform is
   18 m from the lift and the Vall d'Hebron-direction platform 40 m. Its Cornellà variant is built
   from segments 1–3 (+6) and warns "variant derived from notes".
 * **STREET(group)** with ENTRY/EXIT edges (street mode only). "Accessible" gives a lift path and
   "No accessible" gives stairs of unknown size; both are `entry_exit_assumed_m` long
-  (PLACEHOLDER). If `data/raw/accessos_*.json` exist, per-entrance accessibility and
+  (50 m, ASSUMPTION: not measured). If `data/raw/accessos_*.json` exist, per-entrance accessibility and
   `NUM_ASCENSORS` are used instead.
 
 ### Expanding a walked transfer
@@ -117,6 +118,18 @@ It also has cost weights. The cost is in metres-equivalent:
 
 `cost = w_metre·metres + w_step_up·steps up + w_step_down·steps down + w_escalator·escalators
 + w_lift·lifts + w_transfer·transfers + w_ride_second·ride seconds + w_unverified·unverified elements`
+
+**Values** (set 2026-12-06; every value has its reason in a `note` in `config/profiles.yaml`;
+none is a clinical value):
+* `crutches_or_cast`: no steps up or down, no escalators, no single high step, no push doors,
+  no inclines of unknown gradient; no walking limit.
+* `short_walking_range`: at most 100 m per transfer (UK DfT *Inclusive Mobility*: recommended
+  distance without a rest for people without a walking aid); no total limit, because the user
+  can rest on the train.
+* `no_limitation`: no limits.
+* All three: at most 3 transfers; weights 2 m per step up or down, 10 m per escalator, 30 m
+  per lift, 60 m per transfer, 0.5 m per second on a train, 25 m per unverified element.
+  Time-based weights are converted at 0.9 m/s, a slow walking speed for older pedestrians.
 
 **Element rules** (`profiles.py`, the single definition):
 * Stairs of unknown size, or in an unknown direction, never pass a step limit.
@@ -222,7 +235,8 @@ warning. Runs are seeded.
 * 5 walked transfers; everything about the other 16 directed transfers is a prior or a TMB
   flag.
 * Walker directions are a team decision (platform rule and cues), not on-site records.
-* Every profile threshold and weight is a placeholder until the team sets it.
+* Profile thresholds and weights are team assumptions, not clinical values. The 100 m walking
+  limit is a population average; individuals differ a lot.
 * No live lift status; lifts are assumed to work and flagged.
 * Ride times are estimates unless the GTFS feed is downloaded. The GTFS parser has not been run
   against the real feed.
