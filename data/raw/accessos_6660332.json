@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14127544,
+          41.41750332
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 61,
+        "CODI_ACCES": 33201,
+        "NOM_ACCES": "Avinguda Vallcarca",
+        "CODI_GRUP_ESTACIO": 6660332,
+        "ID_ESTACIO": 332,
+        "NOM_ESTACIO": "Penitents",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14095463,
+          41.4173874
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 62,
+        "CODI_ACCES": 33202,
+        "NOM_ACCES": "Anna Piferrer",
+        "CODI_GRUP_ESTACIO": 6660332,
+        "ID_ESTACIO": 332,
+        "NOM_ESTACIO": "Penitents",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:54.571Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

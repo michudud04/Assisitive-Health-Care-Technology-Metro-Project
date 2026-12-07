@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2595",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09383122,
+          41.32184761
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2595,
+        "CODI_ACCES": 90602,
+        "NOM_ACCES": "C. Lleida",
+        "CODI_GRUP_ESTACIO": 6660906,
+        "ID_ESTACIO": 906,
+        "NOM_ESTACIO": "Cèntric",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2594",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09311997,
+          41.32254235
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2594,
+        "CODI_ACCES": 90601,
+        "NOM_ACCES": "Plaça Catalunya",
+        "CODI_GRUP_ESTACIO": 6660906,
+        "ID_ESTACIO": 906,
+        "NOM_ESTACIO": "Cèntric",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:16.991Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

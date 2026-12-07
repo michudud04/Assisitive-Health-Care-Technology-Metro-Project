@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.329",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11141905,
+          41.3844746
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 329,
+        "CODI_ACCES": 31404,
+        "NOM_ACCES": "Parc Cervantes",
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 314,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.330",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1118478,
+          41.384221
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 330,
+        "CODI_ACCES": 31403,
+        "NOM_ACCES": "Dr. Marañón / Diagonal",
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 314,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11151976,
+          41.38414167
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 14,
+        "CODI_ACCES": 31401,
+        "NOM_ACCES": "Avinguda Diagonal",
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 314,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11165561,
+          41.3845352
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 15,
+        "CODI_ACCES": 31402,
+        "NOM_ACCES": "Facultat d'Estudis Empresarials",
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 314,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2563",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11195627,
+          41.38403329
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2563,
+        "CODI_ACCES": 91801,
+        "NOM_ACCES": "Dr. Marañón",
+        "CODI_GRUP_ESTACIO": 6660314,
+        "ID_ESTACIO": 314,
+        "NOM_ESTACIO": "Zona Universitària",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-07T23:35:45.002Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

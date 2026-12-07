@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.288",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19101758,
+          41.43745369
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 288,
+        "CODI_ACCES": 13511,
+        "NOM_ACCES": "Joan Torras",
+        "CODI_GRUP_ESTACIO": 6660135,
+        "ID_ESTACIO": 135,
+        "NOM_ESTACIO": "Sant Andreu",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.287",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19087377,
+          41.43588673
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 287,
+        "CODI_ACCES": 13501,
+        "NOM_ACCES": "Plaça d'Orfila",
+        "CODI_GRUP_ESTACIO": 6660135,
+        "ID_ESTACIO": 135,
+        "NOM_ESTACIO": "Sant Andreu",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:38.858Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

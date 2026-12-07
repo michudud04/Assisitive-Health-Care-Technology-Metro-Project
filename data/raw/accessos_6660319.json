@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13992298,
+          41.37972017
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 151,
+        "CODI_ACCES": 51802,
+        "NOM_ACCES": "Estació RENFE / Pl. Països Catalans",
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13957325,
+          41.37951046
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 150,
+        "CODI_ACCES": 51801,
+        "NOM_ACCES": "Estació RENFE / Pl. Joan Peiró",
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.186",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1401532,
+          41.38239181
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 186,
+        "CODI_ACCES": 31911,
+        "NOM_ACCES": "Numància",
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.187",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13996378,
+          41.38207238
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 187,
+        "CODI_ACCES": 31912,
+        "NOM_ACCES": "Dolors Batlle i Sunyer",
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14198011,
+          41.38108239
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 28,
+        "CODI_ACCES": 31902,
+        "NOM_ACCES": "Av. Josep Tarradellas",
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14166374,
+          41.38094554
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 27,
+        "CODI_ACCES": 31901,
+        "NOM_ACCES": "Pl. Països Catalans / Numància / Ambulatori",
+        "CODI_GRUP_ESTACIO": 6660319,
+        "ID_ESTACIO": 319,
+        "NOM_ESTACIO": "Sants Estació",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 6,
+  "numberMatched": 6,
+  "numberReturned": 6,
+  "timeStamp": "2026-12-07T23:35:48.362Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

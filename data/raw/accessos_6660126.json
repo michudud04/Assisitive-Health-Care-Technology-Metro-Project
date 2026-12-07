@@ -1,0 +1,207 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17012004,
+          41.38540093
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 41,
+        "CODI_ACCES": 32601,
+        "NOM_ACCES": "La Rambla",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16964181,
+          41.38575596
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 46,
+        "CODI_ACCES": 32604,
+        "NOM_ACCES": "Bergara",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2241",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1695066,
+          41.38751486
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2241,
+        "CODI_ACCES": 12613,
+        "NOM_ACCES": "Centre Plaça",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.260",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16831827,
+          41.38760768
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 260,
+        "CODI_ACCES": 12601,
+        "NOM_ACCES": "Rambla Catalunya",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.262",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.169645,
+          41.38805713
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 262,
+        "CODI_ACCES": 12611,
+        "NOM_ACCES": "Passeig de Gràcia",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.263",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17056874,
+          41.38779107
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 263,
+        "CODI_ACCES": 12612,
+        "NOM_ACCES": "Ronda Sant Pere",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.261",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16843245,
+          41.38716599
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 261,
+        "CODI_ACCES": 12602,
+        "NOM_ACCES": "Ronda Universitat",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1695309,
+          41.38546406
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 47,
+        "CODI_ACCES": 32603,
+        "NOM_ACCES": "Pelai",
+        "CODI_GRUP_ESTACIO": 6660126,
+        "ID_ESTACIO": 126,
+        "NOM_ESTACIO": "Catalunya",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 8,
+  "numberMatched": 8,
+  "numberReturned": 8,
+  "timeStamp": "2026-12-07T23:35:32.590Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

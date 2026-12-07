@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09990266,
+          41.37196795
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 107,
+        "CODI_ACCES": 51311,
+        "NOM_ACCES": "Maladeta",
+        "CODI_GRUP_ESTACIO": 6660513,
+        "ID_ESTACIO": 513,
+        "NOM_ESTACIO": "Can Vidalet",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09938294,
+          41.37146258
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 138,
+        "CODI_ACCES": 51301,
+        "NOM_ACCES": "Hortènsia",
+        "CODI_GRUP_ESTACIO": 6660513,
+        "ID_ESTACIO": 513,
+        "NOM_ESTACIO": "Can Vidalet",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:04.074Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

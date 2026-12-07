@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.252",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1543953,
+          41.37858331
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 252,
+        "CODI_ACCES": 12302,
+        "NOM_ACCES": "Rocafort / Sepúlveda",
+        "CODI_GRUP_ESTACIO": 6660123,
+        "ID_ESTACIO": 123,
+        "NOM_ESTACIO": "Rocafort",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.253",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15481047,
+          41.37965915
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 253,
+        "CODI_ACCES": 12311,
+        "NOM_ACCES": "Calàbria / Diputació",
+        "CODI_GRUP_ESTACIO": 6660123,
+        "ID_ESTACIO": 123,
+        "NOM_ESTACIO": "Rocafort",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.254",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1553702,
+          41.37931175
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 254,
+        "CODI_ACCES": 12312,
+        "NOM_ACCES": "Calàbria / Sepúlveda",
+        "CODI_GRUP_ESTACIO": 6660123,
+        "ID_ESTACIO": 123,
+        "NOM_ESTACIO": "Rocafort",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.251",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15382903,
+          41.37899332
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 251,
+        "CODI_ACCES": 12301,
+        "NOM_ACCES": "Rocafort / Diputació",
+        "CODI_GRUP_ESTACIO": 6660123,
+        "ID_ESTACIO": 123,
+        "NOM_ESTACIO": "Rocafort",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:30.370Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

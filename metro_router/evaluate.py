@@ -201,13 +201,20 @@ def coverage(cfg: Config, profiles: ProfileSet) -> dict:
                 k = len(feasible_pairs(net, p, mode))
                 rows.append({"profile": name, "policy": policy, "mode": mode, "feasible": k,
                              "pairs": n, "share": k / n})
-    # Sanity check comparison: the same profile with the Espanya 40 cm step on both platforms.
-    explain = []
+    # Sanity check as defined in the task: street mode with the per-station-line TMB flags
+    # (not the per-entrance files), and the same with the Espanya step on both platforms.
+    sanity, explain = [], []
     for policy in ("conservative", "tmb_trust"):
-        net = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "both"}), policy=policy)
+        net = build_network(cfg.with_overrides({}), policy=policy, street_access="tmb_flags")
+        k = len(feasible_pairs(net, SANITY, "street"))
+        sanity.append({"policy": policy, "feasible": k, "share": k / n})
+        net = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "both"}), policy=policy,
+                            street_access="tmb_flags")
         k = len(feasible_pairs(net, SANITY, "street"))
         explain.append({"policy": policy, "feasible": k, "share": k / n})
-    return {"rows": rows, "sanity_espanya_gap_both": explain, "pairs": n}
+    source = build_network(cfg.with_overrides({})).access_source
+    return {"rows": rows, "sanity_tmb_flags": sanity, "sanity_espanya_gap_both": explain, "pairs": n,
+            "street_access_source": source}
 
 
 # ------------------------------------------------------------------ 2. oracle
@@ -723,15 +730,18 @@ def write_evaluation(res: dict, net: Network, profiles: ProfileSet, cfg: Config)
         table[(r["profile"], r["policy"])][r["mode"]] = f"{r['feasible']} ({_pct(r['share'])})"
     for (prof, pol), m in table.items():
         out.append(f"| {prof} | {pol} | {m['platform']} | {m['street']} |")
-    s = {r["policy"]: r for r in cov["rows"] if r["profile"] == SANITY.name and r["mode"] == "street"}
+    s = {r["policy"]: r for r in cov["sanity_tmb_flags"]}
     e = {r["policy"]: r for r in cov["sanity_espanya_gap_both"]}
     out += ["", "**Sanity check** (street mode, TMB flags, no stairs / no escalators / no high steps): "
             f"{_pct(s['conservative']['share'])} under `conservative` (expected ≈47 %) and "
             f"{_pct(s['tmb_trust']['share'])} under `tmb_trust` (expected ≈90 %), with the Espanya 40 cm step on "
             "the L1 platform only (`espanya.gap_platform: L1`, team decision). Putting it on both Espanya "
             f"platforms lowers this to {_pct(e['conservative']['share'])} and {_pct(e['tmb_trust']['share'])}. "
-            "Platform and street mode coincide for this profile because a TMB \"No accessible\" "
-            "station-line is excluded in both (unknown gap / stairs entrance).", ""]
+            "With TMB flags only, street mode equals platform mode for this profile, because a TMB "
+            "\"No accessible\" station-line is excluded in both (unknown gap / stairs entrance). "
+            + ("The street-mode column in the table above uses the per-entrance TMB data "
+               "(`data/raw/accessos_*.json`) instead, so it differs."
+               if cov.get("street_access_source") == "accessos" else ""), ""]
 
     o = res["oracle"]
     out += ["## 2. Oracle (brute force)", "",

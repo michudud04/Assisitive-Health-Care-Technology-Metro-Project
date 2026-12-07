@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2584",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13081844,
+          41.35207918
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2584,
+        "CODI_ACCES": 91201,
+        "NOM_ACCES": "Botànica + Accés NORD | EST",
+        "CODI_GRUP_ESTACIO": 6660912,
+        "ID_ESTACIO": 912,
+        "NOM_ESTACIO": "Fira",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2882",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13016135,
+          41.35241066
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2882,
+        "CODI_ACCES": 91202,
+        "NOM_ACCES": "Accés SUD",
+        "CODI_GRUP_ESTACIO": 6660912,
+        "ID_ESTACIO": 912,
+        "NOM_ESTACIO": "Fira",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:20.248Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

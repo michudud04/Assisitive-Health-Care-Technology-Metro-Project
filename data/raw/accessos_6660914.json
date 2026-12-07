@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2581",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11822371,
+          41.36063591
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2581,
+        "CODI_ACCES": 91401,
+        "NOM_ACCES": "Can Tries - Narcís de Monturiol",
+        "CODI_GRUP_ESTACIO": 6660914,
+        "ID_ESTACIO": 914,
+        "NOM_ESTACIO": "Can Tries | Gornal",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:21.547Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

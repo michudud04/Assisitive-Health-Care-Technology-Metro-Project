@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.20969577,
+          41.44477958
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 91,
+        "CODI_ACCES": 94001,
+        "NOM_ACCES": "Avinguda Santa Coloma",
+        "CODI_GRUP_ESTACIO": 6660940,
+        "ID_ESTACIO": 940,
+        "NOM_ESTACIO": "Can Peixauet",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.341",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21002566,
+          41.4442194
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 341,
+        "CODI_ACCES": 94002,
+        "NOM_ACCES": "Avinguda Banús Baixa",
+        "CODI_GRUP_ESTACIO": 6660940,
+        "ID_ESTACIO": 940,
+        "NOM_ESTACIO": "Can Peixauet",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:23.970Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

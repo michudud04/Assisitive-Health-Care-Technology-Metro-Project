@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2600",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.07121031,
+          41.28819232
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2600,
+        "CODI_ACCES": 90101,
+        "NOM_ACCES": "Aeroport T1",
+        "CODI_GRUP_ESTACIO": 6660901,
+        "ID_ESTACIO": 901,
+        "NOM_ESTACIO": "Aeroport T1",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:14.349Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

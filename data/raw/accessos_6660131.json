@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.277",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18742271,
+          41.41088314
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 277,
+        "CODI_ACCES": 13111,
+        "NOM_ACCES": "València",
+        "CODI_GRUP_ESTACIO": 6660131,
+        "ID_ESTACIO": 131,
+        "NOM_ESTACIO": "Clot",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18720815,
+          41.40934812
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 275,
+        "CODI_ACCES": 13101,
+        "NOM_ACCES": "Aragó / Meridiana",
+        "CODI_GRUP_ESTACIO": 6660131,
+        "ID_ESTACIO": 131,
+        "NOM_ESTACIO": "Clot",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18616904,
+          41.41026804
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 8,
+        "CODI_ACCES": 21801,
+        "NOM_ACCES": "Sibelius",
+        "CODI_GRUP_ESTACIO": 6660131,
+        "ID_ESTACIO": 131,
+        "NOM_ESTACIO": "Clot",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:36.176Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15891056,
+          41.3751489
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 35,
+        "CODI_ACCES": 32201,
+        "NOM_ACCES": "Manso",
+        "CODI_GRUP_ESTACIO": 6660322,
+        "ID_ESTACIO": 322,
+        "NOM_ESTACIO": "Poble Sec",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15895304,
+          41.3748744
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 36,
+        "CODI_ACCES": 32202,
+        "NOM_ACCES": "Teodor Bonaplata",
+        "CODI_GRUP_ESTACIO": 6660322,
+        "ID_ESTACIO": 322,
+        "NOM_ESTACIO": "Poble Sec",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16135371,
+          41.37511683
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 37,
+        "CODI_ACCES": 32211,
+        "NOM_ACCES": "Parlament",
+        "CODI_GRUP_ESTACIO": 6660322,
+        "ID_ESTACIO": 322,
+        "NOM_ESTACIO": "Poble Sec",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:49.634Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

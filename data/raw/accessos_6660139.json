@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.297",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.20783742,
+          41.45114715
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 297,
+        "CODI_ACCES": 13902,
+        "NOM_ACCES": "Llorenç Serra",
+        "CODI_GRUP_ESTACIO": 6660139,
+        "ID_ESTACIO": 139,
+        "NOM_ESTACIO": "Santa Coloma",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.298",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.20785538,
+          41.45096453
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 298,
+        "CODI_ACCES": 13903,
+        "NOM_ACCES": "Avinguda Santa Coloma",
+        "CODI_GRUP_ESTACIO": 6660139,
+        "ID_ESTACIO": 139,
+        "NOM_ESTACIO": "Santa Coloma",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.296",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.20846063,
+          41.45122241
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 296,
+        "CODI_ACCES": 13901,
+        "NOM_ACCES": "Plaça de la Vila",
+        "CODI_GRUP_ESTACIO": 6660139,
+        "ID_ESTACIO": 139,
+        "NOM_ESTACIO": "Santa Coloma",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:41.518Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

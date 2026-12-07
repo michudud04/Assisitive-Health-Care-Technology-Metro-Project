@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17355929,
+          41.38092541
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 40,
+        "CODI_ACCES": 32521,
+        "NOM_ACCES": "La Rambla / Teatre Liceu",
+        "CODI_GRUP_ESTACIO": 6660325,
+        "ID_ESTACIO": 325,
+        "NOM_ESTACIO": "Liceu",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.185",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17344486,
+          41.38086452
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 185,
+        "CODI_ACCES": 32531,
+        "NOM_ACCES": "La Rambla / Teatre Liceu",
+        "CODI_GRUP_ESTACIO": 6660325,
+        "ID_ESTACIO": 325,
+        "NOM_ESTACIO": "Liceu",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.184",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1726209,
+          41.38201541
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 184,
+        "CODI_ACCES": 32511,
+        "NOM_ACCES": "La Rambla / Mercat de la Boqueria",
+        "CODI_GRUP_ESTACIO": 6660325,
+        "ID_ESTACIO": 325,
+        "NOM_ESTACIO": "Liceu",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17246892,
+          41.38201978
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 39,
+        "CODI_ACCES": 32501,
+        "NOM_ACCES": "La Rambla / Mercat de la Boqueria",
+        "CODI_GRUP_ESTACIO": 6660325,
+        "ID_ESTACIO": 325,
+        "NOM_ESTACIO": "Liceu",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:50.936Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

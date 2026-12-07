@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.345",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14325092,
+          41.37539837
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 345,
+        "CODI_ACCES": 12131,
+        "NOM_ACCES": "Consell de Cent",
+        "CODI_GRUP_ESTACIO": 6660121,
+        "ID_ESTACIO": 121,
+        "NOM_ESTACIO": "Hostafrancs",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.245",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14425185,
+          41.37508172
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 245,
+        "CODI_ACCES": 12111,
+        "NOM_ACCES": "Hostafrancs",
+        "CODI_GRUP_ESTACIO": 6660121,
+        "ID_ESTACIO": 121,
+        "NOM_ESTACIO": "Hostafrancs",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.246",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14227519,
+          41.37519657
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 246,
+        "CODI_ACCES": 12121,
+        "NOM_ACCES": "Moianès",
+        "CODI_GRUP_ESTACIO": 6660121,
+        "ID_ESTACIO": 121,
+        "NOM_ESTACIO": "Hostafrancs",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.244",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14370902,
+          41.3755115
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 244,
+        "CODI_ACCES": 12101,
+        "NOM_ACCES": "Consell de Cent / Mercat",
+        "CODI_GRUP_ESTACIO": 6660121,
+        "ID_ESTACIO": 121,
+        "NOM_ESTACIO": "Hostafrancs",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:28.896Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

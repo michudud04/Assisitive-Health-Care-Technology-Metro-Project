@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16095003,
+          41.43011108
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 181,
+        "CODI_ACCES": 53101,
+        "NOM_ACCES": "Plaça Eivissa",
+        "CODI_GRUP_ESTACIO": 6660531,
+        "ID_ESTACIO": 531,
+        "NOM_ESTACIO": "Horta",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.182",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16096814,
+          41.42967948
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 182,
+        "CODI_ACCES": 53102,
+        "NOM_ACCES": "Tajo",
+        "CODI_GRUP_ESTACIO": 6660531,
+        "ID_ESTACIO": 531,
+        "NOM_ESTACIO": "Horta",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.183",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15881492,
+          41.42969343
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 183,
+        "CODI_ACCES": 53111,
+        "NOM_ACCES": "Lisboa",
+        "CODI_GRUP_ESTACIO": 6660531,
+        "ID_ESTACIO": 531,
+        "NOM_ESTACIO": "Horta",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:36:11.572Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

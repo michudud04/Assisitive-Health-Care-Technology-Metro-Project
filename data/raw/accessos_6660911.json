@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2586",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12816663,
+          41.34169668
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2586,
+        "CODI_ACCES": 91102,
+        "NOM_ACCES": "Av. Parc Logístic / C. Número Vint-i-cinc",
+        "CODI_GRUP_ESTACIO": 6660911,
+        "ID_ESTACIO": 911,
+        "NOM_ESTACIO": "Parc Logístic",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2585",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12713391,
+          41.34135303
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2585,
+        "CODI_ACCES": 91101,
+        "NOM_ACCES": "Av. Parc Logístic / C. Número Un",
+        "CODI_GRUP_ESTACIO": 6660911,
+        "ID_ESTACIO": 911,
+        "NOM_ESTACIO": "Parc Logístic",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:19.604Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

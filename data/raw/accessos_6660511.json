@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.08409655,
+          41.36309027
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 136,
+        "CODI_ACCES": 51102,
+        "NOM_ACCES": "Mercat Sant Ildefons",
+        "CODI_GRUP_ESTACIO": 6660511,
+        "ID_ESTACIO": 511,
+        "NOM_ESTACIO": "Sant Ildefons",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.08392789,
+          41.36339027
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 135,
+        "CODI_ACCES": 51101,
+        "NOM_ACCES": "Avinguda República Argentina",
+        "CODI_GRUP_ESTACIO": 6660511,
+        "ID_ESTACIO": 511,
+        "NOM_ESTACIO": "Sant Ildefons",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:02.645Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

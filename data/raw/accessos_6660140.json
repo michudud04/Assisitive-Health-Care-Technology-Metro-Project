@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2173919,
+          41.45149603
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 299,
+        "CODI_ACCES": 14001,
+        "NOM_ACCES": "Sicília",
+        "CODI_GRUP_ESTACIO": 6660140,
+        "ID_ESTACIO": 140,
+        "NOM_ESTACIO": "Fondo",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.300",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21853355,
+          41.45149941
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 300,
+        "CODI_ACCES": 14002,
+        "NOM_ACCES": "Mossèn Cinto Verdaguer",
+        "CODI_GRUP_ESTACIO": 6660140,
+        "ID_ESTACIO": 140,
+        "NOM_ESTACIO": "Fondo",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:42.173Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

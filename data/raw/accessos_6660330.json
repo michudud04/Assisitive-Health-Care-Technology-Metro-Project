@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14961071,
+          41.40620648
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 58,
+        "CODI_ACCES": 33001,
+        "NOM_ACCES": "Septimània",
+        "CODI_GRUP_ESTACIO": 6660330,
+        "ID_ESTACIO": 330,
+        "NOM_ESTACIO": "Lesseps",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.331",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15022055,
+          41.40667385
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 331,
+        "CODI_ACCES": 33011,
+        "NOM_ACCES": "Plaça Lesseps",
+        "CODI_GRUP_ESTACIO": 6660330,
+        "ID_ESTACIO": 330,
+        "NOM_ESTACIO": "Lesseps",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:53.349Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

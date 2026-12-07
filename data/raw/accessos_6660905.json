@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2597",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0889113,
+          41.31641131
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2597,
+        "CODI_ACCES": 90511,
+        "NOM_ACCES": "Riu Llobregat / Riu Ebre",
+        "CODI_GRUP_ESTACIO": 6660905,
+        "ID_ESTACIO": 905,
+        "NOM_ESTACIO": "Parc Nou",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2596",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.08737411,
+          41.31688741
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2596,
+        "CODI_ACCES": 90501,
+        "NOM_ACCES": "Riu Llobregat / Riu Xúquer",
+        "CODI_GRUP_ESTACIO": 6660905,
+        "ID_ESTACIO": 905,
+        "NOM_ESTACIO": "Parc Nou",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:16.347Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

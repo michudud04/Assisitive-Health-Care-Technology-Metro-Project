@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15267811,
+          41.40258457
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 57,
+        "CODI_ACCES": 32901,
+        "NOM_ACCES": "Gran de Gràcia / Astúries",
+        "CODI_GRUP_ESTACIO": 6660329,
+        "ID_ESTACIO": 329,
+        "NOM_ESTACIO": "Fontana",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:35:52.615Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

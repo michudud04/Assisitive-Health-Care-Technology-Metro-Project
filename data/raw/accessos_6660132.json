@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.279",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18713295,
+          41.41687707
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 279,
+        "CODI_ACCES": 13211,
+        "NOM_ACCES": "Biscaia",
+        "CODI_GRUP_ESTACIO": 6660132,
+        "ID_ESTACIO": 132,
+        "NOM_ESTACIO": "Navas",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.278",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18714179,
+          41.41551161
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 278,
+        "CODI_ACCES": 13201,
+        "NOM_ACCES": "Navas de Tolosa",
+        "CODI_GRUP_ESTACIO": 6660132,
+        "ID_ESTACIO": 132,
+        "NOM_ESTACIO": "Navas",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:36.801Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

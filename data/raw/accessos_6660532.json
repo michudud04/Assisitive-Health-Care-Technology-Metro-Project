@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15437058,
+          41.42328573
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 105,
+        "CODI_ACCES": 53211,
+        "NOM_ACCES": "Llobregós",
+        "CODI_GRUP_ESTACIO": 6660532,
+        "ID_ESTACIO": 532,
+        "NOM_ESTACIO": "El Carmel",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15501532,
+          41.42364531
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 106,
+        "CODI_ACCES": 53212,
+        "NOM_ACCES": "Mercat",
+        "CODI_GRUP_ESTACIO": 6660532,
+        "ID_ESTACIO": 532,
+        "NOM_ESTACIO": "El Carmel",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15603499,
+          41.42553898
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 104,
+        "CODI_ACCES": 53201,
+        "NOM_ACCES": "Plaça Pastrana",
+        "CODI_GRUP_ESTACIO": 6660532,
+        "ID_ESTACIO": 532,
+        "NOM_ESTACIO": "El Carmel",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:36:12.201Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

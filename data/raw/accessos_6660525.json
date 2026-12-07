@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18095519,
+          41.41475539
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 166,
+        "CODI_ACCES": 52501,
+        "NOM_ACCES": "Passeig Maragall",
+        "CODI_GRUP_ESTACIO": 6660525,
+        "ID_ESTACIO": 525,
+        "NOM_ESTACIO": "Camp de l'Arpa",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18170035,
+          41.4152819
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 167,
+        "CODI_ACCES": 52511,
+        "NOM_ACCES": "Indústria",
+        "CODI_GRUP_ESTACIO": 6660525,
+        "ID_ESTACIO": 525,
+        "NOM_ESTACIO": "Camp de l'Arpa",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:08.790Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

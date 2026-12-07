@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16763073,
+          41.38976686
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 113,
+        "CODI_ACCES": 42501,
+        "NOM_ACCES": "Passeig de Gràcia / Gran Via",
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 213,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16500923,
+          41.39183604
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 49,
+        "CODI_ACCES": 32702,
+        "NOM_ACCES": "Aragó / Rambla Catalunya",
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 213,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16549258,
+          41.39152885
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 52,
+        "CODI_ACCES": 32711,
+        "NOM_ACCES": "Consell de Cent",
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 213,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.309",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16878744,
+          41.38967781
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 309,
+        "CODI_ACCES": 21311,
+        "NOM_ACCES": "Pau Claris",
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 213,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.308",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16761397,
+          41.38892359
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 308,
+        "CODI_ACCES": 21301,
+        "NOM_ACCES": "Rbla. Catalunya",
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 213,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16542447,
+          41.39199999
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 48,
+        "CODI_ACCES": 32701,
+        "NOM_ACCES": "Aragó / Pau Claris",
+        "CODI_GRUP_ESTACIO": 6660213,
+        "ID_ESTACIO": 213,
+        "NOM_ESTACIO": "Passeig de Gràcia",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 6,
+  "numberMatched": 6,
+  "numberReturned": 6,
+  "timeStamp": "2026-12-07T23:35:43.583Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

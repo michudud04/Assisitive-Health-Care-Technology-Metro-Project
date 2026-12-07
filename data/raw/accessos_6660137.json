@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.293",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19391732,
+          41.44869033
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 293,
+        "CODI_ACCES": 13701,
+        "NOM_ACCES": "Via Bàrcino",
+        "CODI_GRUP_ESTACIO": 6660137,
+        "ID_ESTACIO": 137,
+        "NOM_ESTACIO": "Trinitat Vella",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.294",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19406265,
+          41.4489336
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 294,
+        "CODI_ACCES": 13702,
+        "NOM_ACCES": "Parc de la Trinitat",
+        "CODI_GRUP_ESTACIO": 6660137,
+        "ID_ESTACIO": 137,
+        "NOM_ESTACIO": "Trinitat Vella",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:40.188Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

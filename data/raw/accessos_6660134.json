@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.282",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18351335,
+          41.43047842
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 282,
+        "CODI_ACCES": 13401,
+        "NOM_ACCES": "Passeig Fabra i Puig",
+        "CODI_GRUP_ESTACIO": 6660134,
+        "ID_ESTACIO": 134,
+        "NOM_ESTACIO": "Fabra i Puig",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.283",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18365543,
+          41.42998464
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 283,
+        "CODI_ACCES": 13403,
+        "NOM_ACCES": "Avinguda Meridiana",
+        "CODI_GRUP_ESTACIO": 6660134,
+        "ID_ESTACIO": 134,
+        "NOM_ESTACIO": "Fabra i Puig",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.284",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18327487,
+          41.4314891
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 284,
+        "CODI_ACCES": 13402,
+        "NOM_ACCES": "Sòcrates",
+        "CODI_GRUP_ESTACIO": 6660134,
+        "ID_ESTACIO": 134,
+        "NOM_ESTACIO": "Fabra i Puig",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18333987,
+          41.43082157
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 285,
+        "CODI_ACCES": 13404,
+        "NOM_ACCES": "Renfe",
+        "CODI_GRUP_ESTACIO": 6660134,
+        "ID_ESTACIO": 134,
+        "NOM_ESTACIO": "Fabra i Puig",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1842013,
+          41.42896463
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 286,
+        "CODI_ACCES": 13411,
+        "NOM_ACCES": "Concepción Arenal",
+        "CODI_GRUP_ESTACIO": 6660134,
+        "ID_ESTACIO": 134,
+        "NOM_ESTACIO": "Fabra i Puig",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-07T23:35:38.168Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

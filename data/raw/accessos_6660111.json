@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.219",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10666909,
+          41.3443567
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 219,
+        "CODI_ACCES": 11101,
+        "NOM_ACCES": "Residència sanitària",
+        "CODI_GRUP_ESTACIO": 6660111,
+        "ID_ESTACIO": 111,
+        "NOM_ESTACIO": "Hospital de Bellvitge",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:35:21.714Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

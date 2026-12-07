@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15061948,
+          41.38839535
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 156,
+        "CODI_ACCES": 52012,
+        "NOM_ACCES": "Rosselló",
+        "CODI_GRUP_ESTACIO": 6660520,
+        "ID_ESTACIO": 520,
+        "NOM_ESTACIO": "Hospital Clínic",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1516064,
+          41.3888673
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 154,
+        "CODI_ACCES": 52001,
+        "NOM_ACCES": "Villarroel",
+        "CODI_GRUP_ESTACIO": 6660520,
+        "ID_ESTACIO": 520,
+        "NOM_ESTACIO": "Hospital Clínic",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:07.417Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

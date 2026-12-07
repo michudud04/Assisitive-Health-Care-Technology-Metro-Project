@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17636538,
+          41.4111408
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 164,
+        "CODI_ACCES": 52401,
+        "NOM_ACCES": "Dos de Maig",
+        "CODI_GRUP_ESTACIO": 6660524,
+        "ID_ESTACIO": 524,
+        "NOM_ESTACIO": "Sant Pau | Dos de Maig",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17570627,
+          41.41004069
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 165,
+        "CODI_ACCES": 52411,
+        "NOM_ACCES": "Cartagena",
+        "CODI_GRUP_ESTACIO": 6660524,
+        "ID_ESTACIO": 524,
+        "NOM_ESTACIO": "Sant Pau | Dos de Maig",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:08.170Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

@@ -135,11 +135,22 @@ def gtfs_ride_seconds(stations: list, path: Path = GTFS_PATH) -> dict:
     """(code_a, code_b) -> median scheduled seconds between consecutive stations, from GTFS.
 
     Returns {} if the file is absent. Stops are matched to station-lines by line name and
-    nearest coordinate (<= 300 m). Untested against the real TMB feed: check the match
-    counts printed by `python -m metro_router transfers` once gtfs.zip is downloaded.
+    nearest coordinate (<= 300 m). Checked on the TMB feed downloaded on 2026-12-07: all 204
+    directed ride edges matched. Times run from departure to arrival, so dwell time at
+    stations is not included. Parsed once per file and cached.
     """
     if not path.exists():
         return {}
+    key = (str(path), path.stat().st_mtime_ns, tuple(sorted((x.line, x.station_code) for x in stations)))
+    if key not in _GTFS_CACHE:
+        _GTFS_CACHE[key] = _parse_gtfs(stations, path)
+    return dict(_GTFS_CACHE[key])
+
+
+_GTFS_CACHE = {}
+
+
+def _parse_gtfs(stations: list, path: Path) -> dict:
     by_line = line_sequences(stations)
 
     def rows(z, name):
@@ -270,7 +281,10 @@ def measured_variant(t: dict, codes: tuple, from_dir: str, to_dir: str, cfg: Con
 
 
 def build_network(cfg: Optional[Config] = None, policy: Optional[str] = None,
-                  annotations: Optional[dict] = None, write_reports: bool = False) -> Network:
+                  annotations: Optional[dict] = None, write_reports: bool = False,
+                  street_access: str = "auto") -> Network:
+    """street_access: "auto" uses data/raw/accessos_*.json when present, "tmb_flags" uses only
+    the per-station-line TMB flags."""
     cfg = cfg if cfg is not None else Config.load()
     policy = policy or cfg.get("imputation.policy", "conservative")
     annotations = annotations if annotations is not None else load_annotations()
@@ -332,7 +346,7 @@ def build_network(cfg: Optional[Config] = None, policy: Optional[str] = None,
                 transfers[key] = dt
 
     streets = {g: StreetNode(g, members[0].name) for g, members in groups.items()}
-    access, access_source = build_access(stations, cfg)
+    access, access_source = build_access(stations, cfg, use_files=street_access == "auto")
     unknown_steps = cfg.get("network.unknown_flight_steps_cost", "measured_max")
     if unknown_steps == "measured_max":
         flights = [e.attrs.steps for _t, _c, g in measured.values() for e in g.edges
@@ -370,13 +384,14 @@ def _accessos(group_code: int) -> Optional[list]:
     return out
 
 
-def build_access(stations: list, cfg: Config) -> tuple:
+def build_access(stations: list, cfg: Config, use_files: bool = True) -> tuple:
     """station_code -> street<->platform options (used for entry and exit in street mode).
 
     TMB flags: "Accessible" -> a lift path; "No accessible" -> stairs of unknown size and
     direction. With data/raw/accessos_{group}.json: a lift path needs an entrance flagged
-    accessible with NUM_ASCENSORS >= 1 (and the station-line flagged accessible); stairs are
-    added when some entrance is not accessible. Provenance imputed_tmb; metres =
+    accessible with NUM_ASCENSORS >= 1 (and the station-line flagged accessible); an entrance
+    flagged accessible with no lift gives a step-free (level or ramp) path; stairs are added
+    when some entrance is not accessible. Provenance imputed_tmb; metres =
     entry_exit_assumed_m (ASSUMPTION, config/network.yaml).
     """
     metres = float(cfg.get("network.entry_exit_assumed_m"))
@@ -393,7 +408,7 @@ def build_access(stations: list, cfg: Config) -> tuple:
             provenance="imputed_tmb", source_ref=f"access_{s.line}_{s.station_code}#stairs",
             warnings=("street access not walked; stairs of unknown size and direction assumed",),
             assumptions=ass + ("network.unknown_flight_steps_cost",))
-        entrances = _accessos(s.group_code)
+        entrances = _accessos(s.group_code) if use_files else None
         if entrances is None:
             out[s.station_code] = (lift,) if s.tmb_accessible else (stairs,)
             continue
@@ -401,6 +416,14 @@ def build_access(stations: list, cfg: Config) -> tuple:
         opts = []
         if s.tmb_accessible and any(e["accessible"] and e["lifts"] >= 1 for e in entrances):
             opts.append(lift)
+        level = [e["name"] for e in entrances if e["accessible"] and e["lifts"] == 0]
+        if s.tmb_accessible and level:
+            opts.append(EdgeAttrs(
+                metres=metres, steps=0, walker_vertical="unknown", mode="ramp",
+                provenance="imputed_tmb", source_ref=f"access_{s.line}_{s.station_code}#level",
+                warnings=("street access not walked; TMB flags entrance " + " / ".join(level)
+                          + " accessible but lists no lift: level or ramp access assumed",),
+                assumptions=ass))
         if not entrances or any(not e["accessible"] for e in entrances) or not opts:
             opts.append(stairs)
         out[s.station_code] = tuple(opts)

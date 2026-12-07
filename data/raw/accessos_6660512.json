@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09069649,
+          41.36610631
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 137,
+        "CODI_ACCES": 51201,
+        "NOM_ACCES": "Estronci",
+        "CODI_GRUP_ESTACIO": 6660512,
+        "ID_ESTACIO": 512,
+        "NOM_ESTACIO": "Can Boixeres",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:03.354Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

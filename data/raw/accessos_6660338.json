@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17487752,
+          41.44684914
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 84,
+        "CODI_ACCES": 33811,
+        "NOM_ACCES": "Jaume Pinent",
+        "CODI_GRUP_ESTACIO": 6660338,
+        "ID_ESTACIO": 338,
+        "NOM_ESTACIO": "Roquetes",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17706626,
+          41.44809124
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 86,
+        "CODI_ACCES": 33801,
+        "NOM_ACCES": "Vidal i Guasch",
+        "CODI_GRUP_ESTACIO": 6660338,
+        "ID_ESTACIO": 338,
+        "NOM_ESTACIO": "Roquetes",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17608086,
+          41.44692797
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 85,
+        "CODI_ACCES": 33812,
+        "NOM_ACCES": "Carrer de les Torres",
+        "CODI_GRUP_ESTACIO": 6660338,
+        "ID_ESTACIO": 338,
+        "NOM_ESTACIO": "Roquetes",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:58.763Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

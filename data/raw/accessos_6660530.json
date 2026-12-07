@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.180",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16847656,
+          41.43032618
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 180,
+        "CODI_ACCES": 53011,
+        "NOM_ACCES": "Passeig de les Palmeres",
+        "CODI_GRUP_ESTACIO": 6660530,
+        "ID_ESTACIO": 530,
+        "NOM_ESTACIO": "Vilapicina",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16731595,
+          41.4305708
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 178,
+        "CODI_ACCES": 53001,
+        "NOM_ACCES": "Canfranc",
+        "CODI_GRUP_ESTACIO": 6660530,
+        "ID_ESTACIO": 530,
+        "NOM_ESTACIO": "Vilapicina",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.179",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16671562,
+          41.43035069
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 179,
+        "CODI_ACCES": 53002,
+        "NOM_ACCES": "Cartellà",
+        "CODI_GRUP_ESTACIO": 6660530,
+        "ID_ESTACIO": 530,
+        "NOM_ESTACIO": "Vilapicina",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.338",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16848504,
+          41.43055215
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 338,
+        "CODI_ACCES": 53012,
+        "NOM_ACCES": "Teide",
+        "CODI_GRUP_ESTACIO": 6660530,
+        "ID_ESTACIO": 530,
+        "NOM_ESTACIO": "Vilapicina",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:36:10.779Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

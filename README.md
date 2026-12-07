@@ -104,12 +104,11 @@ runs the simulation part only.
   `python -m metro_router predict --station "La Sagrera" --from-line L1 --to-line L5` and commit
   the file it writes to `predictions/`. After the walk-through, run
   `python -m metro_router score --prediction <file> --walkthrough <json>`.
-- **New TMB data (optional; needs `TMB_APP_ID` and `TMB_APP_KEY`).**
-  - `python data/fetch_tmb_metro.py --accessos` fetches per-entrance accessibility, which street
-    mode uses.
-  - `python data/fetch_tmb_metro.py --gtfs` fetches timetables, which replace the ride-time
-    estimate.
-  - Without these files everything still works.
+- **TMB data.** `data/raw/` holds the per-entrance accessibility (`accessos_*.json`, 95 station
+  groups) and the GTFS timetables (`gtfs.zip`), both downloaded on 2026-12-07. To refresh them
+  (needs `TMB_APP_ID` and `TMB_APP_KEY`): `python data/fetch_tmb_metro.py --accessos` and
+  `python data/fetch_tmb_metro.py --gtfs`. Without these files everything still works, with
+  TMB line flags for street access and estimated ride times.
 
 ### Config files
 
@@ -134,6 +133,6 @@ Every assumed number is tagged `PLACEHOLDER` (a value picked only so the code ru
 | the other 16 directed transfers | `imputed_default` / `imputed_tmb` | stairs of unknown size and direction; with `tmb_trust`, also a lift where TMB flags both lines accessible; metres = straight line × the largest measured detour ratio |
 | walker up/down at each staircase | team decision | the platform rule (platforms are the lower side of attached steps), recorded lift levels, or cues in the notes; every route warns when it relies on one |
 | train–platform step | `measured` at Espanya (~40 cm, L1 platform only) and Plaça de Sants (~40 cm, both lines' platforms) | elsewhere `imputed_tmb`: TMB "Accessible" = fine, "No accessible" = a step of unknown height |
-| ride times | ASSUMPTION | straight-line distance ÷ 7.4 m/s (TMB commercial speed) unless the GTFS feed is present |
-| street access (street mode) | `imputed_tmb` | TMB flags; 50 m (ASSUMPTION, not measured) |
+| ride times | TMB GTFS timetable | median scheduled time between consecutive stations (departure to arrival, so stops are not included); straight-line ÷ 7.4 m/s only if `gtfs.zip` is missing |
+| street access (street mode) | `imputed_tmb` | TMB per-entrance data: a lift path where an entrance is accessible with a lift, a level/ramp path where it is accessible without one, stairs of unknown size otherwise; 50 m (ASSUMPTION, not measured) |
 | lifts | — | always flagged "status not checked"; there is no live lift feed |

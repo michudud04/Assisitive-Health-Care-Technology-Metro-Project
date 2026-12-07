@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12626739,
+          41.38823251
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 21,
+        "CODI_ACCES": 31602,
+        "NOM_ACCES": "Av. Diagonal / Doctor Ferran",
+        "CODI_GRUP_ESTACIO": 6660316,
+        "ID_ESTACIO": 316,
+        "NOM_ESTACIO": "Maria Cristina",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12650747,
+          41.38829388
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 22,
+        "CODI_ACCES": 31604,
+        "NOM_ACCES": "Capità Arenas",
+        "CODI_GRUP_ESTACIO": 6660316,
+        "ID_ESTACIO": 316,
+        "NOM_ESTACIO": "Maria Cristina",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12679626,
+          41.3877868
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 20,
+        "CODI_ACCES": 31603,
+        "NOM_ACCES": "Gran Via Carles III",
+        "CODI_GRUP_ESTACIO": 6660316,
+        "ID_ESTACIO": 316,
+        "NOM_ESTACIO": "Maria Cristina",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:46.342Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

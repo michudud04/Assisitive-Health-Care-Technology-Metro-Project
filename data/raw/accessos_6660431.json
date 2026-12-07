@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17716445,
+          41.42447274
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 172,
+        "CODI_ACCES": 52801,
+        "NOM_ACCES": "Ramon Albó",
+        "CODI_GRUP_ESTACIO": 6660431,
+        "ID_ESTACIO": 431,
+        "NOM_ESTACIO": "Maragall",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17741978,
+          41.42253186
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 124,
+        "CODI_ACCES": 43101,
+        "NOM_ACCES": "Ronda Guinardó - costat Mar",
+        "CODI_GRUP_ESTACIO": 6660431,
+        "ID_ESTACIO": 431,
+        "NOM_ESTACIO": "Maragall",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17606346,
+          41.42570009
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 173,
+        "CODI_ACCES": 52811,
+        "NOM_ACCES": "Avinguda dels Quinze",
+        "CODI_GRUP_ESTACIO": 6660431,
+        "ID_ESTACIO": 431,
+        "NOM_ESTACIO": "Maragall",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.337",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17646109,
+          41.42550835
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 337,
+        "CODI_ACCES": 52812,
+        "NOM_ACCES": "Prat d'en Roquer",
+        "CODI_GRUP_ESTACIO": 6660431,
+        "ID_ESTACIO": 431,
+        "NOM_ESTACIO": "Maragall",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.4162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1771729,
+          41.42255043
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 4162,
+        "CODI_ACCES": 43102,
+        "NOM_ACCES": "Ronda Guinardó - costat Muntanya",
+        "CODI_GRUP_ESTACIO": 6660431,
+        "ID_ESTACIO": 431,
+        "NOM_ESTACIO": "Maragall",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-07T23:36:00.642Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

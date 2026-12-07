@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18211435,
+          41.42342322
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 170,
+        "CODI_ACCES": 52701,
+        "NOM_ACCES": "Matanzas",
+        "CODI_GRUP_ESTACIO": 6660527,
+        "ID_ESTACIO": 527,
+        "NOM_ESTACIO": "Congrés",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18078271,
+          41.42355746
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 171,
+        "CODI_ACCES": 52711,
+        "NOM_ACCES": "Francesc Tàrrega",
+        "CODI_GRUP_ESTACIO": 6660527,
+        "ID_ESTACIO": 527,
+        "NOM_ESTACIO": "Congrés",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:09.261Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

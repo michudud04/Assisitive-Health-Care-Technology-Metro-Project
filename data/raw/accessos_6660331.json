@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.332",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14526483,
+          41.4116962
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 332,
+        "CODI_ACCES": 33103,
+        "NOM_ACCES": "Avinguda Vallcarca + Parc Güell",
+        "CODI_GRUP_ESTACIO": 6660331,
+        "ID_ESTACIO": 331,
+        "NOM_ESTACIO": "Vallcarca",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14455305,
+          41.41178188
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 60,
+        "CODI_ACCES": 33102,
+        "NOM_ACCES": "Gomis",
+        "CODI_GRUP_ESTACIO": 6660331,
+        "ID_ESTACIO": 331,
+        "NOM_ESTACIO": "Vallcarca",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14504263,
+          41.4114102
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 59,
+        "CODI_ACCES": 33101,
+        "NOM_ACCES": "Avinguda República Argentina",
+        "CODI_GRUP_ESTACIO": 6660331,
+        "ID_ESTACIO": 331,
+        "NOM_ESTACIO": "Vallcarca",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:54.026Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

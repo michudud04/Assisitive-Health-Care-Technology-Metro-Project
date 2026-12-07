@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21144188,
+          41.45388559
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 89,
+        "CODI_ACCES": 94301,
+        "NOM_ACCES": "Mossèn Camil Rossell",
+        "CODI_GRUP_ESTACIO": 6660943,
+        "ID_ESTACIO": 943,
+        "NOM_ESTACIO": "Església Major",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 3,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:25.406Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.271",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18710383,
+          41.39521096
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 271,
+        "CODI_ACCES": 12902,
+        "NOM_ACCES": "Almogàvers",
+        "CODI_GRUP_ESTACIO": 6660129,
+        "ID_ESTACIO": 129,
+        "NOM_ESTACIO": "Marina",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.270",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18663832,
+          41.39561404
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 270,
+        "CODI_ACCES": 12901,
+        "NOM_ACCES": "L'Auditori",
+        "CODI_GRUP_ESTACIO": 6660129,
+        "ID_ESTACIO": 129,
+        "NOM_ESTACIO": "Marina",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:34.683Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

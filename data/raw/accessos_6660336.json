@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.195",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15642612,
+          41.43762092
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 195,
+        "CODI_ACCES": 33601,
+        "NOM_ACCES": "Passeig Valldaura",
+        "CODI_GRUP_ESTACIO": 6660336,
+        "ID_ESTACIO": 336,
+        "NOM_ESTACIO": "Valldaura",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:35:57.421Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17422178,
+          41.40449739
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 161,
+        "CODI_ACCES": 52301,
+        "NOM_ACCES": "Provença / Avinguda Gaudí",
+        "CODI_GRUP_ESTACIO": 6660216,
+        "ID_ESTACIO": 216,
+        "NOM_ESTACIO": "Sagrada Família",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17340807,
+          41.40342879
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 163,
+        "CODI_ACCES": 52312,
+        "NOM_ACCES": "Plaça de la Sagrada Família",
+        "CODI_GRUP_ESTACIO": 6660216,
+        "ID_ESTACIO": 216,
+        "NOM_ESTACIO": "Sagrada Família",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17306753,
+          41.40369029
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 162,
+        "CODI_ACCES": 52311,
+        "NOM_ACCES": "Sardenya",
+        "CODI_GRUP_ESTACIO": 6660216,
+        "ID_ESTACIO": 216,
+        "NOM_ESTACIO": "Sagrada Família",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17574452,
+          41.40387145
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 5,
+        "CODI_ACCES": 21601,
+        "NOM_ACCES": "Mallorca - Marina",
+        "CODI_GRUP_ESTACIO": 6660216,
+        "ID_ESTACIO": 216,
+        "NOM_ESTACIO": "Sagrada Família",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:44.347Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

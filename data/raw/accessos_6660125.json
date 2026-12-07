@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.258",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16525318,
+          41.38599248
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 258,
+        "CODI_ACCES": 12501,
+        "NOM_ACCES": "Ronda Universitat",
+        "CODI_GRUP_ESTACIO": 6660125,
+        "ID_ESTACIO": 125,
+        "NOM_ESTACIO": "Universitat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.259",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16465741,
+          41.38573539
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 259,
+        "CODI_ACCES": 12502,
+        "NOM_ACCES": "Pelai",
+        "CODI_GRUP_ESTACIO": 6660125,
+        "ID_ESTACIO": 125,
+        "NOM_ESTACIO": "Universitat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.307",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16379634,
+          41.38477461
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 307,
+        "CODI_ACCES": 21211,
+        "NOM_ACCES": "Ronda Sant Antoni",
+        "CODI_GRUP_ESTACIO": 6660125,
+        "ID_ESTACIO": 125,
+        "NOM_ESTACIO": "Universitat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.306",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16370269,
+          41.38540314
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 306,
+        "CODI_ACCES": 21201,
+        "NOM_ACCES": "Plaça Universitat",
+        "CODI_GRUP_ESTACIO": 6660125,
+        "ID_ESTACIO": 125,
+        "NOM_ESTACIO": "Universitat",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:31.835Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

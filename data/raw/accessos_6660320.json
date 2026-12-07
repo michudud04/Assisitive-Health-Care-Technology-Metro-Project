@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14475884,
+          41.37861477
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 29,
+        "CODI_ACCES": 32001,
+        "NOM_ACCES": "Elisi",
+        "CODI_GRUP_ESTACIO": 6660320,
+        "ID_ESTACIO": 320,
+        "NOM_ESTACIO": "Tarragona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14512492,
+          41.37889806
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 30,
+        "CODI_ACCES": 32002,
+        "NOM_ACCES": "València",
+        "CODI_GRUP_ESTACIO": 6660320,
+        "ID_ESTACIO": 320,
+        "NOM_ESTACIO": "Tarragona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14576216,
+          41.37785909
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 31,
+        "CODI_ACCES": 32003,
+        "NOM_ACCES": "Tarragona",
+        "CODI_GRUP_ESTACIO": 6660320,
+        "ID_ESTACIO": 320,
+        "NOM_ESTACIO": "Tarragona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1460841,
+          41.3782446
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 32,
+        "CODI_ACCES": 32004,
+        "NOM_ACCES": "Aragó",
+        "CODI_GRUP_ESTACIO": 6660320,
+        "ID_ESTACIO": 320,
+        "NOM_ESTACIO": "Tarragona",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:49.002Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

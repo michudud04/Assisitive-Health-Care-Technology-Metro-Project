@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14611064,
+          41.38496375
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 152,
+        "CODI_ACCES": 51901,
+        "NOM_ACCES": "Rocafort",
+        "CODI_GRUP_ESTACIO": 6660519,
+        "ID_ESTACIO": 519,
+        "NOM_ESTACIO": "Entença",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14504786,
+          41.38412205
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 153,
+        "CODI_ACCES": 51911,
+        "NOM_ACCES": "Entença",
+        "CODI_GRUP_ESTACIO": 6660519,
+        "ID_ESTACIO": 519,
+        "NOM_ESTACIO": "Entença",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:06.794Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

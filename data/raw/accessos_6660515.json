@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1204343,
+          41.37583994
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 142,
+        "CODI_ACCES": 51501,
+        "NOM_ACCES": "Travessera de les Corts",
+        "CODI_GRUP_ESTACIO": 6660515,
+        "ID_ESTACIO": 515,
+        "NOM_ESTACIO": "Collblanc",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12062506,
+          41.37565304
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 143,
+        "CODI_ACCES": 51502,
+        "NOM_ACCES": "Doctor Martí i Julià",
+        "CODI_GRUP_ESTACIO": 6660515,
+        "ID_ESTACIO": 515,
+        "NOM_ESTACIO": "Collblanc",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2578",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11844795,
+          41.37586945
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2578,
+        "CODI_ACCES": 91601,
+        "NOM_ACCES": "Av. Sant Ramon",
+        "CODI_GRUP_ESTACIO": 6660515,
+        "ID_ESTACIO": 515,
+        "NOM_ESTACIO": "Collblanc",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:36:05.421Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

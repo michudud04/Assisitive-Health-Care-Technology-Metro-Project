@@ -1,0 +1,183 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15887988,
+          41.39424606
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 158,
+        "CODI_ACCES": 52111,
+        "NOM_ACCES": "Rosselló / FGC",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16080685,
+          41.39563603
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 54,
+        "CODI_ACCES": 32802,
+        "NOM_ACCES": "Pg. de Gràcia / Pau Claris",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15986066,
+          41.39607158
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 55,
+        "CODI_ACCES": 32811,
+        "NOM_ACCES": "Diagonal / Rambla Catalunya",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16010355,
+          41.39621579
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 56,
+        "CODI_ACCES": 32812,
+        "NOM_ACCES": "Diagonal / Pau Claris",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2259",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16057136,
+          41.3953597
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2259,
+        "CODI_ACCES": 32803,
+        "NOM_ACCES": "Pg. de Gràcia (escala mecànica)",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16063785,
+          41.39543592
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 53,
+        "CODI_ACCES": 32801,
+        "NOM_ACCES": "Pg. de Gràcia / Rambla Catalunya",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15910101,
+          41.39440991
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 157,
+        "CODI_ACCES": 52101,
+        "NOM_ACCES": "Rambla Catalunya",
+        "CODI_GRUP_ESTACIO": 6660328,
+        "ID_ESTACIO": 328,
+        "NOM_ESTACIO": "Diagonal",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 7,
+  "numberMatched": 7,
+  "numberReturned": 7,
+  "timeStamp": "2026-12-07T23:35:51.603Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

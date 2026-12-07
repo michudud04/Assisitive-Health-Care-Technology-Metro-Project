@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.269",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18133001,
+          41.39247743
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 269,
+        "CODI_ACCES": 12812,
+        "NOM_ACCES": "Roger de Flor",
+        "CODI_GRUP_ESTACIO": 6660128,
+        "ID_ESTACIO": 128,
+        "NOM_ESTACIO": "Arc de Triomf",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.268",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18057066,
+          41.3918533
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 268,
+        "CODI_ACCES": 12801,
+        "NOM_ACCES": "Avda. Vilanova",
+        "CODI_GRUP_ESTACIO": 6660128,
+        "ID_ESTACIO": 128,
+        "NOM_ESTACIO": "Arc de Triomf",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.964",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18191509,
+          41.39296784
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 964,
+        "CODI_ACCES": 12811,
+        "NOM_ACCES": "Nàpols",
+        "CODI_GRUP_ESTACIO": 6660128,
+        "ID_ESTACIO": 128,
+        "NOM_ESTACIO": "Arc de Triomf",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:33.965Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

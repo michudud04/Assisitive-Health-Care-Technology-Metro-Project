@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14936254,
+          41.37424544
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 250,
+        "CODI_ACCES": 12212,
+        "NOM_ACCES": "Exposició / Gran Via",
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 122,
+        "NOM_ESTACIO": "Espanya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15004461,
+          41.37481332
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 34,
+        "CODI_ACCES": 32102,
+        "NOM_ACCES": "Exposició",
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 122,
+        "NOM_ESTACIO": "Espanya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.249",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14981674,
+          41.37442103
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 249,
+        "CODI_ACCES": 12211,
+        "NOM_ACCES": "Exposició / Paral·lel",
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 122,
+        "NOM_ESTACIO": "Espanya",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.247",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1482913,
+          41.3752676
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 247,
+        "CODI_ACCES": 12201,
+        "NOM_ACCES": "Creu Coberta",
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 122,
+        "NOM_ESTACIO": "Espanya",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.248",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1492099,
+          41.37571392
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 248,
+        "CODI_ACCES": 12202,
+        "NOM_ACCES": "Tarragona",
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 122,
+        "NOM_ESTACIO": "Espanya",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15016432,
+          41.37523919
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 33,
+        "CODI_ACCES": 32101,
+        "NOM_ACCES": "Avinguda Paral·lel",
+        "CODI_GRUP_ESTACIO": 6660122,
+        "ID_ESTACIO": 122,
+        "NOM_ESTACIO": "Espanya",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 6,
+  "numberMatched": 6,
+  "numberReturned": 6,
+  "timeStamp": "2026-12-07T23:35:29.656Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

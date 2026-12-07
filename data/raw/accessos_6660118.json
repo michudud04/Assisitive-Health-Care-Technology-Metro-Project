@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.236",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1302309,
+          41.36974254
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 236,
+        "CODI_ACCES": 11811,
+        "NOM_ACCES": "Riera Blanca",
+        "CODI_GRUP_ESTACIO": 6660118,
+        "ID_ESTACIO": 118,
+        "NOM_ESTACIO": "Santa Eulàlia",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.235",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12775693,
+          41.36843361
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 235,
+        "CODI_ACCES": 11801,
+        "NOM_ACCES": "Pont de la Torrassa",
+        "CODI_GRUP_ESTACIO": 6660118,
+        "ID_ESTACIO": 118,
+        "NOM_ESTACIO": "Santa Eulàlia",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:26.815Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

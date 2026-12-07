@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.272",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18714872,
+          41.40288074
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 272,
+        "CODI_ACCES": 13001,
+        "NOM_ACCES": "Plaça de les Glòries Catalanes",
+        "CODI_GRUP_ESTACIO": 6660130,
+        "ID_ESTACIO": 130,
+        "NOM_ESTACIO": "Glòries",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.273",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18838559,
+          41.40300734
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 273,
+        "CODI_ACCES": 13002,
+        "NOM_ACCES": "Badajoz",
+        "CODI_GRUP_ESTACIO": 6660130,
+        "ID_ESTACIO": 130,
+        "NOM_ESTACIO": "Glòries",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.274",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18712132,
+          41.40197999
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 274,
+        "CODI_ACCES": 13011,
+        "NOM_ACCES": "Avda. Meridiana",
+        "CODI_GRUP_ESTACIO": 6660130,
+        "ID_ESTACIO": 130,
+        "NOM_ESTACIO": "Glòries",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:35.334Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

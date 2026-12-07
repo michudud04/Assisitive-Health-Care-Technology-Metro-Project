@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12603172,
+          41.37567234
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 147,
+        "CODI_ACCES": 51611,
+        "NOM_ACCES": "Carrer de Sants / Arizala",
+        "CODI_GRUP_ESTACIO": 6660516,
+        "ID_ESTACIO": 516,
+        "NOM_ESTACIO": "Badal",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12863573,
+          41.37561804
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 145,
+        "CODI_ACCES": 51601,
+        "NOM_ACCES": "Carrer de Sants",
+        "CODI_GRUP_ESTACIO": 6660516,
+        "ID_ESTACIO": 516,
+        "NOM_ESTACIO": "Badal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12622081,
+          41.37543757
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 146,
+        "CODI_ACCES": 51602,
+        "NOM_ACCES": "Carreras i Candi",
+        "CODI_GRUP_ESTACIO": 6660516,
+        "ID_ESTACIO": 516,
+        "NOM_ESTACIO": "Badal",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:36:06.130Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

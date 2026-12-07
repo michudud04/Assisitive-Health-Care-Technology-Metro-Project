@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13063683,
+          41.3843912
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 24,
+        "CODI_ACCES": 31702,
+        "NOM_ACCES": "Joan Güell",
+        "CODI_GRUP_ESTACIO": 6660317,
+        "ID_ESTACIO": 317,
+        "NOM_ESTACIO": "Les Corts",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13061631,
+          41.38389819
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 23,
+        "CODI_ACCES": 31701,
+        "NOM_ACCES": "Travessera de les Corts",
+        "CODI_GRUP_ESTACIO": 6660317,
+        "ID_ESTACIO": 317,
+        "NOM_ESTACIO": "Les Corts",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:47.057Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

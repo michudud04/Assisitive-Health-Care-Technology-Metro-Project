@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.224",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1024229,
+          41.35940072
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 224,
+        "CODI_ACCES": 11301,
+        "NOM_ACCES": "Prat de la Riba",
+        "CODI_GRUP_ESTACIO": 6660113,
+        "ID_ESTACIO": 113,
+        "NOM_ESTACIO": "Av. Carrilet",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.225",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1026678,
+          41.35799997
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 225,
+        "CODI_ACCES": 11311,
+        "NOM_ACCES": "Avinguda Carrilet",
+        "CODI_GRUP_ESTACIO": 6660113,
+        "ID_ESTACIO": 113,
+        "NOM_ESTACIO": "Av. Carrilet",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:23.272Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

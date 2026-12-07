@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19828184,
+          41.45756848
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 87,
+        "CODI_ACCES": 94501,
+        "NOM_ACCES": "Francesc Macià",
+        "CODI_GRUP_ESTACIO": 6660945,
+        "ID_ESTACIO": 945,
+        "NOM_ESTACIO": "Can Zam",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:26.778Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

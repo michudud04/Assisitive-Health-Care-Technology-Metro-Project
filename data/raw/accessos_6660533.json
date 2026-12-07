@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.15030271,
+          41.42099893
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 108,
+        "CODI_ACCES": 53301,
+        "NOM_ACCES": "Passeig Mare de Déu del Coll",
+        "CODI_GRUP_ESTACIO": 6660533,
+        "ID_ESTACIO": 533,
+        "NOM_ESTACIO": "El Coll | La Teixonera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14943268,
+          41.41976173
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 109,
+        "CODI_ACCES": 53302,
+        "NOM_ACCES": "Beat Almató",
+        "CODI_GRUP_ESTACIO": 6660533,
+        "ID_ESTACIO": 533,
+        "NOM_ESTACIO": "El Coll | La Teixonera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14799615,
+          41.42328767
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 110,
+        "CODI_ACCES": 53311,
+        "NOM_ACCES": "Arenys",
+        "CODI_GRUP_ESTACIO": 6660533,
+        "ID_ESTACIO": 533,
+        "NOM_ESTACIO": "El Coll | La Teixonera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:36:13.060Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

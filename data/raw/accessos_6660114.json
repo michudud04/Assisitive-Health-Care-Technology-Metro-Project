@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.226",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09988424,
+          41.36442392
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 226,
+        "CODI_ACCES": 11401,
+        "NOM_ACCES": "Avinguda Can Serra",
+        "CODI_GRUP_ESTACIO": 6660114,
+        "ID_ESTACIO": 114,
+        "NOM_ESTACIO": "Rambla Just Oliveras",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.227",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10001813,
+          41.36352363
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 227,
+        "CODI_ACCES": 11402,
+        "NOM_ACCES": "Rambla Just Oliveras",
+        "CODI_GRUP_ESTACIO": 6660114,
+        "ID_ESTACIO": 114,
+        "NOM_ESTACIO": "Rambla Just Oliveras",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.228",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10015379,
+          41.36399385
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 228,
+        "CODI_ACCES": 11403,
+        "NOM_ACCES": "Renfe",
+        "CODI_GRUP_ESTACIO": 6660114,
+        "ID_ESTACIO": 114,
+        "NOM_ESTACIO": "Rambla Just Oliveras",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:24.055Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

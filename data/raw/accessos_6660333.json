@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1421567,
+          41.42537237
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 111,
+        "CODI_ACCES": 53401,
+        "NOM_ACCES": "Residència Sanitària",
+        "CODI_GRUP_ESTACIO": 6660333,
+        "ID_ESTACIO": 333,
+        "NOM_ESTACIO": "Vall d'Hebron",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.339",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14171366,
+          41.4246747
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 339,
+        "CODI_ACCES": 53402,
+        "NOM_ACCES": "Avinguda Jordà",
+        "CODI_GRUP_ESTACIO": 6660333,
+        "ID_ESTACIO": 333,
+        "NOM_ESTACIO": "Vall d'Hebron",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14296405,
+          41.42486768
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 63,
+        "CODI_ACCES": 33301,
+        "NOM_ACCES": "Mercat de Vall d'Hebron",
+        "CODI_GRUP_ESTACIO": 6660333,
+        "ID_ESTACIO": 333,
+        "NOM_ESTACIO": "Vall d'Hebron",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:55.222Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

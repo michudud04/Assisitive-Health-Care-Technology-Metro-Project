@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10687248,
+          41.37349035
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 140,
+        "CODI_ACCES": 51402,
+        "NOM_ACCES": "Esteve Grau",
+        "CODI_GRUP_ESTACIO": 6660514,
+        "ID_ESTACIO": 514,
+        "NOM_ESTACIO": "Pubilla Cases",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10792469,
+          41.37403183
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 141,
+        "CODI_ACCES": 51411,
+        "NOM_ACCES": "Doctor Ramon Solanich",
+        "CODI_GRUP_ESTACIO": 6660514,
+        "ID_ESTACIO": 514,
+        "NOM_ESTACIO": "Pubilla Cases",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1063205,
+          41.37350953
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 139,
+        "CODI_ACCES": 51401,
+        "NOM_ACCES": "Avinguda Josep Molins",
+        "CODI_GRUP_ESTACIO": 6660514,
+        "ID_ESTACIO": 514,
+        "NOM_ESTACIO": "Pubilla Cases",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:36:04.668Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

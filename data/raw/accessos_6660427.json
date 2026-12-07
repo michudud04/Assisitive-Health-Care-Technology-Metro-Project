@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16744351,
+          41.3990787
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 159,
+        "CODI_ACCES": 52201,
+        "NOM_ACCES": "Bailèn",
+        "CODI_GRUP_ESTACIO": 6660427,
+        "ID_ESTACIO": 427,
+        "NOM_ESTACIO": "Verdaguer",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16874313,
+          41.39989679
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 116,
+        "CODI_ACCES": 42701,
+        "NOM_ACCES": "Passeig Sant Joan",
+        "CODI_GRUP_ESTACIO": 6660427,
+        "ID_ESTACIO": 427,
+        "NOM_ESTACIO": "Verdaguer",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16619098,
+          41.39846105
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 160,
+        "CODI_ACCES": 52211,
+        "NOM_ACCES": "Avinguda Diagonal",
+        "CODI_GRUP_ESTACIO": 6660427,
+        "ID_ESTACIO": 427,
+        "NOM_ESTACIO": "Verdaguer",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16612684,
+          41.39868396
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 336,
+        "CODI_ACCES": 52212,
+        "NOM_ACCES": "Girona",
+        "CODI_GRUP_ESTACIO": 6660427,
+        "ID_ESTACIO": 427,
+        "NOM_ESTACIO": "Verdaguer",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:36:00.172Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

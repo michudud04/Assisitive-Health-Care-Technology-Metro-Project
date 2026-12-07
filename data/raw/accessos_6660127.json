@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17339862,
+          41.38935758
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 265,
+        "CODI_ACCES": 12701,
+        "NOM_ACCES": "Plaça Urquinaona",
+        "CODI_GRUP_ESTACIO": 6660127,
+        "ID_ESTACIO": 127,
+        "NOM_ESTACIO": "Urquinaona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.266",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17382874,
+          41.389091
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 266,
+        "CODI_ACCES": 12711,
+        "NOM_ACCES": "Trafalgar",
+        "CODI_GRUP_ESTACIO": 6660127,
+        "ID_ESTACIO": 127,
+        "NOM_ESTACIO": "Urquinaona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.267",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17499498,
+          41.38992792
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 267,
+        "CODI_ACCES": 12721,
+        "NOM_ACCES": "Bruc",
+        "CODI_GRUP_ESTACIO": 6660127,
+        "ID_ESTACIO": 127,
+        "NOM_ESTACIO": "Urquinaona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17276538,
+          41.3888118
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 81,
+        "CODI_ACCES": 42401,
+        "NOM_ACCES": "Plaça Urquinaona",
+        "CODI_GRUP_ESTACIO": 6660127,
+        "ID_ESTACIO": 127,
+        "NOM_ESTACIO": "Urquinaona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1742838,
+          41.38760515
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 82,
+        "CODI_ACCES": 42411,
+        "NOM_ACCES": "Jonqueres",
+        "CODI_GRUP_ESTACIO": 6660127,
+        "ID_ESTACIO": 127,
+        "NOM_ESTACIO": "Urquinaona",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-07T23:35:33.292Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

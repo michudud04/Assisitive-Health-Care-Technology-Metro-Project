@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17452884,
+          41.43046367
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 174,
+        "CODI_ACCES": 52901,
+        "NOM_ACCES": "Pi i Molist",
+        "CODI_GRUP_ESTACIO": 6660529,
+        "ID_ESTACIO": 529,
+        "NOM_ESTACIO": "Virrei Amat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17407823,
+          41.43023492
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 175,
+        "CODI_ACCES": 52902,
+        "NOM_ACCES": "Fabra i Puig",
+        "CODI_GRUP_ESTACIO": 6660529,
+        "ID_ESTACIO": 529,
+        "NOM_ESTACIO": "Virrei Amat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17479546,
+          41.42937172
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 177,
+        "CODI_ACCES": 52912,
+        "NOM_ACCES": "Virrei Amat (mar)",
+        "CODI_GRUP_ESTACIO": 6660529,
+        "ID_ESTACIO": 529,
+        "NOM_ESTACIO": "Virrei Amat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17555023,
+          41.42920401
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 176,
+        "CODI_ACCES": 52911,
+        "NOM_ACCES": "Felip II / Virrei Amat",
+        "CODI_GRUP_ESTACIO": 6660529,
+        "ID_ESTACIO": 529,
+        "NOM_ESTACIO": "Virrei Amat",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.1601",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17476334,
+          41.43023702
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 1601,
+        "CODI_ACCES": 52903,
+        "NOM_ACCES": "Virrei Amat (muntanya)",
+        "CODI_GRUP_ESTACIO": 6660529,
+        "ID_ESTACIO": 529,
+        "NOM_ESTACIO": "Virrei Amat",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-07T23:36:10.087Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

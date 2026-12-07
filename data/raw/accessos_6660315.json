@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11772051,
+          41.38606989
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 18,
+        "CODI_ACCES": 31503,
+        "NOM_ACCES": "Avda. Diagonal",
+        "CODI_GRUP_ESTACIO": 6660315,
+        "ID_ESTACIO": 315,
+        "NOM_ESTACIO": "Palau Reial",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11795748,
+          41.3861284
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 19,
+        "CODI_ACCES": 31504,
+        "NOM_ACCES": "Palau de Pedralbes",
+        "CODI_GRUP_ESTACIO": 6660315,
+        "ID_ESTACIO": 315,
+        "NOM_ESTACIO": "Palau Reial",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11808117,
+          41.38559335
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 16,
+        "CODI_ACCES": 31501,
+        "NOM_ACCES": "Facultat de Ciències",
+        "CODI_GRUP_ESTACIO": 6660315,
+        "ID_ESTACIO": 315,
+        "NOM_ESTACIO": "Palau Reial",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:45.705Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

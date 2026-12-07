@@ -16,6 +16,10 @@ def test_accessos_files_change_street_access(tmp_path, monkeypatch):
         {"properties": {"NOM_ACCES": "A", "NOM_TIPUS_ACCESSIBILITAT": "Accessible", "NUM_ASCENSORS": 2}},
         {"properties": {"NOM_ACCES": "B", "NOM_TIPUS_ACCESSIBILITAT": "No accessible", "NUM_ASCENSORS": 0}},
     ]}), encoding="utf-8")
+    fon = next(s for s in stations if s.name == "Fontana" and s.line == "L3")
+    (tmp_path / f"accessos_{fon.group_code}.json").write_text(json.dumps({"features": [
+        {"properties": {"NOM_ACCES": "D", "NOM_TIPUS_ACCESSIBILITAT": "Accessible", "NUM_ASCENSORS": 0}},
+    ]}), encoding="utf-8")
     (tmp_path / f"accessos_{esp.group_code}.json").write_text(json.dumps({"features": [
         {"properties": {"NOM_ACCES": "C", "NOM_TIPUS_ACCESSIBILITAT": "No accessible", "NUM_ASCENSORS": 0}},
     ]}), encoding="utf-8")
@@ -24,6 +28,7 @@ def test_accessos_files_change_street_access(tmp_path, monkeypatch):
     assert source == "accessos"
     assert sorted(a.mode for a in access[cat.station_code]) == ["elevator", "stairs"]
     assert [a.mode for a in access[esp.station_code]] == ["stairs"]     # no accessible entrance
+    assert [a.mode for a in access[fon.station_code]] == ["ramp"]       # accessible, no lift
     other = next(s for s in stations if s.name == "Fondo" and s.line == "L1")
     assert [a.mode for a in access[other.station_code]] == ["elevator"]  # no file: TMB flag
 

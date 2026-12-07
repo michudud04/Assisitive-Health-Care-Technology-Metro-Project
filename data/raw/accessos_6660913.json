@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2582",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12452702,
+          41.35731059
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2582,
+        "CODI_ACCES": 91311,
+        "NOM_ACCES": "Plaça Europa",
+        "CODI_GRUP_ESTACIO": 6660913,
+        "ID_ESTACIO": 913,
+        "NOM_ESTACIO": "Europa | Fira",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2583",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.12584072,
+          41.35671426
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2583,
+        "CODI_ACCES": 91301,
+        "NOM_ACCES": "Fira Gran Via",
+        "CODI_GRUP_ESTACIO": 6660913,
+        "ID_ESTACIO": 913,
+        "NOM_ESTACIO": "Europa | Fira",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:20.895Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

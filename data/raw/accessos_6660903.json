@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.2599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.07302015,
+          41.30392086
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 2599,
+        "CODI_ACCES": 90301,
+        "NOM_ACCES": "Aeroport T2",
+        "CODI_GRUP_ESTACIO": 6660903,
+        "ID_ESTACIO": 903,
+        "NOM_ESTACIO": "Aeroport T2",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:15.039Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.234",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11683274,
+          41.36809031
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 234,
+        "CODI_ACCES": 11712,
+        "NOM_ACCES": "Rosalía de Castro",
+        "CODI_GRUP_ESTACIO": 6660117,
+        "ID_ESTACIO": 117,
+        "NOM_ESTACIO": "Torrassa",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.233",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11620095,
+          41.36858674
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 233,
+        "CODI_ACCES": 11711,
+        "NOM_ACCES": "Av. Catalunya",
+        "CODI_GRUP_ESTACIO": 6660117,
+        "ID_ESTACIO": 117,
+        "NOM_ESTACIO": "Torrassa",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:26.036Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

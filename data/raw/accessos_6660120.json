@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13507119,
+          41.37564958
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 148,
+        "CODI_ACCES": 51701,
+        "NOM_ACCES": "Plaça de Sants",
+        "CODI_GRUP_ESTACIO": 6660120,
+        "ID_ESTACIO": 120,
+        "NOM_ESTACIO": "Plaça de Sants",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13854593,
+          41.37541423
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 326,
+        "CODI_ACCES": 12012,
+        "NOM_ACCES": "Riego",
+        "CODI_GRUP_ESTACIO": 6660120,
+        "ID_ESTACIO": 120,
+        "NOM_ESTACIO": "Plaça de Sants",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.240",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13707514,
+          41.37546843
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 240,
+        "CODI_ACCES": 12001,
+        "NOM_ACCES": "Alcolea (escala mecànica)",
+        "CODI_GRUP_ESTACIO": 6660120,
+        "ID_ESTACIO": 120,
+        "NOM_ESTACIO": "Plaça de Sants",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.241",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13747884,
+          41.37543421
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 241,
+        "CODI_ACCES": 12002,
+        "NOM_ACCES": "Alcolea",
+        "CODI_GRUP_ESTACIO": 6660120,
+        "ID_ESTACIO": 120,
+        "NOM_ESTACIO": "Plaça de Sants",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.242",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13719168,
+          41.37529484
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 242,
+        "CODI_ACCES": 12003,
+        "NOM_ACCES": "Olzinelles",
+        "CODI_GRUP_ESTACIO": 6660120,
+        "ID_ESTACIO": 120,
+        "NOM_ESTACIO": "Plaça de Sants",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.243",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13855304,
+          41.37527177
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 243,
+        "CODI_ACCES": 12011,
+        "NOM_ACCES": "Cros",
+        "CODI_GRUP_ESTACIO": 6660120,
+        "ID_ESTACIO": 120,
+        "NOM_ESTACIO": "Plaça de Sants",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 6,
+  "numberMatched": 6,
+  "numberReturned": 6,
+  "timeStamp": "2026-12-07T23:35:28.156Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

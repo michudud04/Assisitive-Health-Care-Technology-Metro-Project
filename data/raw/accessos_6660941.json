@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.340",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.21557047,
+          41.44677923
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 340,
+        "CODI_ACCES": 94101,
+        "NOM_ACCES": "Banús Baixa",
+        "CODI_GRUP_ESTACIO": 6660941,
+        "ID_ESTACIO": 941,
+        "NOM_ESTACIO": "Santa Rosa",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-07T23:36:24.634Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

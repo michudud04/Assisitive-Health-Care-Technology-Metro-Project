@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.197",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16518832,
+          41.44169463
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 197,
+        "CODI_ACCES": 33711,
+        "NOM_ACCES": "García Lorca",
+        "CODI_GRUP_ESTACIO": 6660337,
+        "ID_ESTACIO": 337,
+        "NOM_ESTACIO": "Canyelles",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16659331,
+          41.4419327
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 196,
+        "CODI_ACCES": 33701,
+        "NOM_ACCES": "Via Favència",
+        "CODI_GRUP_ESTACIO": 6660337,
+        "ID_ESTACIO": 337,
+        "NOM_ESTACIO": "Canyelles",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:58.105Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

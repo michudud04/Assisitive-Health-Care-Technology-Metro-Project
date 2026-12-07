@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.232",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11013182,
+          41.36817778
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 232,
+        "CODI_ACCES": 11602,
+        "NOM_ACCES": "Blocs Florida",
+        "CODI_GRUP_ESTACIO": 6660116,
+        "ID_ESTACIO": 116,
+        "NOM_ESTACIO": "Florida",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.231",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1101198,
+          41.36847188
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 231,
+        "CODI_ACCES": 11601,
+        "NOM_ACCES": "Avinguda Masnou",
+        "CODI_GRUP_ESTACIO": 6660116,
+        "ID_ESTACIO": 116,
+        "NOM_ESTACIO": "Florida",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:25.431Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

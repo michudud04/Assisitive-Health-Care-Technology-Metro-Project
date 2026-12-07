@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.192",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14808922,
+          41.4349528
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 192,
+        "CODI_ACCES": 33501,
+        "NOM_ACCES": "Can Marcet",
+        "CODI_GRUP_ESTACIO": 6660335,
+        "ID_ESTACIO": 335,
+        "NOM_ESTACIO": "Mundet",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.193",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.148425,
+          41.43534375
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 193,
+        "CODI_ACCES": 33502,
+        "NOM_ACCES": "Salesians",
+        "CODI_GRUP_ESTACIO": 6660335,
+        "ID_ESTACIO": 335,
+        "NOM_ESTACIO": "Mundet",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.14722791,
+          41.43553737
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 194,
+        "CODI_ACCES": 33503,
+        "NOM_ACCES": "Passeig Vall d'Hebron",
+        "CODI_GRUP_ESTACIO": 6660335,
+        "ID_ESTACIO": 335,
+        "NOM_ESTACIO": "Mundet",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:56.649Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

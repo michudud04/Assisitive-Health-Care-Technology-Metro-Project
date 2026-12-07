@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18657392,
+          41.42182683
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 168,
+        "CODI_ACCES": 13302,
+        "NOM_ACCES": "Garcilaso",
+        "CODI_GRUP_ESTACIO": 6660133,
+        "ID_ESTACIO": 133,
+        "NOM_ESTACIO": "La Sagrera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18656109,
+          41.42041075
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 169,
+        "CODI_ACCES": 52611,
+        "NOM_ACCES": "Felip II",
+        "CODI_GRUP_ESTACIO": 6660133,
+        "ID_ESTACIO": 133,
+        "NOM_ESTACIO": "La Sagrera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.280",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1874418,
+          41.42303327
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 280,
+        "CODI_ACCES": 13311,
+        "NOM_ACCES": "Jardins d'Elx",
+        "CODI_GRUP_ESTACIO": 6660133,
+        "ID_ESTACIO": 133,
+        "NOM_ESTACIO": "La Sagrera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18711785,
+          41.42176611
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 281,
+        "CODI_ACCES": 13301,
+        "NOM_ACCES": "Meridiana | Hondures",
+        "CODI_GRUP_ESTACIO": 6660133,
+        "ID_ESTACIO": 133,
+        "NOM_ESTACIO": "La Sagrera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.1282",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.18744653,
+          41.42174792
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 1282,
+        "CODI_ACCES": 13303,
+        "NOM_ACCES": "Hondures",
+        "CODI_GRUP_ESTACIO": 6660133,
+        "ID_ESTACIO": 133,
+        "NOM_ESTACIO": "La Sagrera",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-07T23:35:37.532Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

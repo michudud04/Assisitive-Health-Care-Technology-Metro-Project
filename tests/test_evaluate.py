@@ -19,10 +19,11 @@ def test_tmb_agreement(network):
 def test_coverage_sanity_check():
     cfg = Config.load()
     for policy, expected in (("conservative", 0.47), ("tmb_trust", 0.90)):
-        net = build_network(cfg, policy=policy)
+        net = build_network(cfg, policy=policy, street_access="tmb_flags")
         share = len(ev.feasible_pairs(net, ev.SANITY, "street")) / 8930
         assert abs(share - expected) < 0.015, (policy, share)
-        both = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "both"}), policy=policy)
+        both = build_network(cfg.with_overrides({"interp.espanya.gap_platform": "both"}), policy=policy,
+                             street_access="tmb_flags")
         assert len(ev.feasible_pairs(both, ev.SANITY, "street")) < share * 8930   # 'both' is stricter
 
 

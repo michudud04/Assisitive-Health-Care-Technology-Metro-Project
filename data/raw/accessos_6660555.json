@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.3843",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11134147,
+          41.37574887
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 3843,
+        "CODI_ACCES": 55502,
+        "NOM_ACCES": "Cementiri de Sants",
+        "CODI_GRUP_ESTACIO": 6660555,
+        "ID_ESTACIO": 555,
+        "NOM_ESTACIO": "Ernest Lluch",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.3842",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11060418,
+          41.37617407
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 3842,
+        "CODI_ACCES": 55501,
+        "NOM_ACCES": "Avinguda de Xile",
+        "CODI_GRUP_ESTACIO": 6660555,
+        "ID_ESTACIO": 555,
+        "NOM_ESTACIO": "Ernest Lluch",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:36:13.632Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

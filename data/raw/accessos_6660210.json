@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17039026,
+          41.37506375
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 42,
+        "CODI_ACCES": 21001,
+        "NOM_ACCES": "Nou de la Rambla",
+        "CODI_GRUP_ESTACIO": 6660210,
+        "ID_ESTACIO": 210,
+        "NOM_ESTACIO": "Paral·lel",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.301",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1678151,
+          41.37482729
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 301,
+        "CODI_ACCES": 21011,
+        "NOM_ACCES": "Fontrodona",
+        "CODI_GRUP_ESTACIO": 6660210,
+        "ID_ESTACIO": 210,
+        "NOM_ESTACIO": "Paral·lel",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.302",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.16813293,
+          41.37508847
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 302,
+        "CODI_ACCES": 21012,
+        "NOM_ACCES": "Ronda Sant Pau",
+        "CODI_GRUP_ESTACIO": 6660210,
+        "ID_ESTACIO": 210,
+        "NOM_ESTACIO": "Paral·lel",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17024762,
+          41.37481579
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 43,
+        "CODI_ACCES": 21002,
+        "NOM_ACCES": "Avinguda Paral·lel",
+        "CODI_GRUP_ESTACIO": 6660210,
+        "ID_ESTACIO": 210,
+        "NOM_ESTACIO": "Paral·lel",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:42.792Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

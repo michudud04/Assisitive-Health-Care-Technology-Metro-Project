@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.229",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10360349,
+          41.36806244
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 229,
+        "CODI_ACCES": 11501,
+        "NOM_ACCES": "Parc de les Planes",
+        "CODI_GRUP_ESTACIO": 6660115,
+        "ID_ESTACIO": 115,
+        "NOM_ESTACIO": "Can Serra",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.230",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.10339303,
+          41.36760905
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 230,
+        "CODI_ACCES": 11502,
+        "NOM_ACCES": "Avinguda Can Serra",
+        "CODI_GRUP_ESTACIO": 6660115,
+        "ID_ESTACIO": 115,
+        "NOM_ESTACIO": "Can Serra",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:24.712Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

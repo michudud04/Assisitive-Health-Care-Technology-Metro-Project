@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13562824,
+          41.38211182
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 26,
+        "CODI_ACCES": 31802,
+        "NOM_ACCES": "Plaça del Centre (muntanya)",
+        "CODI_GRUP_ESTACIO": 6660318,
+        "ID_ESTACIO": 318,
+        "NOM_ESTACIO": "Plaça del Centre",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.13592548,
+          41.38166985
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 25,
+        "CODI_ACCES": 31801,
+        "NOM_ACCES": "Plaça del Centre (mar)",
+        "CODI_GRUP_ESTACIO": 6660318,
+        "ID_ESTACIO": 318,
+        "NOM_ESTACIO": "Plaça del Centre",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-07T23:35:47.635Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

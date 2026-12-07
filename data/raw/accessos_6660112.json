@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.221",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1108418,
+          41.35075145
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 221,
+        "CODI_ACCES": 11202,
+        "NOM_ACCES": "Rambla de la Marina / Merca 2",
+        "CODI_GRUP_ESTACIO": 6660112,
+        "ID_ESTACIO": 112,
+        "NOM_ESTACIO": "Bellvitge",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.222",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11048312,
+          41.35123702
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 222,
+        "CODI_ACCES": 11212,
+        "NOM_ACCES": "Rambla de la Marina / Mercat Municipal",
+        "CODI_GRUP_ESTACIO": 6660112,
+        "ID_ESTACIO": 112,
+        "NOM_ESTACIO": "Bellvitge",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.223",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1109402,
+          41.35142032
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 223,
+        "CODI_ACCES": 11211,
+        "NOM_ACCES": "Rambla de la Marina / Trav. Industrial",
+        "CODI_GRUP_ESTACIO": 6660112,
+        "ID_ESTACIO": 112,
+        "NOM_ESTACIO": "Bellvitge",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.220",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11151545,
+          41.3508955
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 220,
+        "CODI_ACCES": 11201,
+        "NOM_ACCES": "Rambla de la Marina / Avda. Granvia",
+        "CODI_GRUP_ESTACIO": 6660112,
+        "ID_ESTACIO": 112,
+        "NOM_ESTACIO": "Bellvitge",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:22.408Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

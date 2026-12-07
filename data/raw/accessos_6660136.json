@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.289",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1906626,
+          41.44239374
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 289,
+        "CODI_ACCES": 13601,
+        "NOM_ACCES": "Palomar / costat muntanya",
+        "CODI_GRUP_ESTACIO": 6660136,
+        "ID_ESTACIO": 136,
+        "NOM_ESTACIO": "Torras i Bages",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.291",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19054688,
+          41.44408057
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 291,
+        "CODI_ACCES": 13611,
+        "NOM_ACCES": "Passeig Santa Coloma / costat muntanya",
+        "CODI_GRUP_ESTACIO": 6660136,
+        "ID_ESTACIO": 136,
+        "NOM_ESTACIO": "Torras i Bages",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.292",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.19081053,
+          41.4440888
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 292,
+        "CODI_ACCES": 13612,
+        "NOM_ACCES": "Passeig Santa Coloma / costat mar",
+        "CODI_GRUP_ESTACIO": 6660136,
+        "ID_ESTACIO": 136,
+        "NOM_ESTACIO": "Torras i Bages",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.290",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1909293,
+          41.44240723
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 290,
+        "CODI_ACCES": 13602,
+        "NOM_ACCES": "Palomar / costat mar",
+        "CODI_GRUP_ESTACIO": 6660136,
+        "ID_ESTACIO": 136,
+        "NOM_ESTACIO": "Torras i Bages",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 4,
+  "numberMatched": 4,
+  "numberReturned": 4,
+  "timeStamp": "2026-12-07T23:35:39.457Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

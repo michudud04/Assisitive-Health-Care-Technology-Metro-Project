@@ -32,17 +32,21 @@ The graph is directed.
   L1 only at Espanya, matching the TMB flags; both at Plaça de Sants). At every other
   station it is imputed from the TMB flag: "Accessible" = fine,
   "No accessible" = a step of unknown height (provenance `imputed_tmb`).
-* **RIDE** PLATFORM(s, d) → PLATFORM(next(s, d), d). Time = haversine ÷ 7.4 m/s (ASSUMPTION: the
-  low end of TMB's commercial speeds for lines 1–5, 26.5–28.4 km/h), or GTFS `stop_times` when
-  `data/raw/gtfs.zip` exists.
+* **RIDE** PLATFORM(s, d) → PLATFORM(next(s, d), d). Time = the median scheduled time between
+  the two stations in TMB's GTFS feed (`data/raw/gtfs.zip`, downloaded 2026-12-07; all 204 ride
+  edges matched; departure to arrival, so dwell time is not included). Without the feed:
+  haversine ÷ 7.4 m/s (ASSUMPTION: the low end of TMB's commercial speeds for lines 1–5).
 * **TRANSFER** PLATFORM(a, da) → internal nodes → PLATFORM(b, db), one subgraph per direction
   combination. Only Collblanc distinguishes directions: the Cornellà-direction L5 platform is
   18 m from the lift and the Vall d'Hebron-direction platform 40 m. Its Cornellà variant is built
   from segments 1–3 (+6) and warns "variant derived from notes".
 * **STREET(group)** with ENTRY/EXIT edges (street mode only). "Accessible" gives a lift path and
   "No accessible" gives stairs of unknown size; both are `entry_exit_assumed_m` long
-  (50 m, ASSUMPTION: not measured). If `data/raw/accessos_*.json` exist, per-entrance accessibility and
-  `NUM_ASCENSORS` are used instead.
+  (50 m, ASSUMPTION: not measured). With TMB's per-entrance data (`data/raw/accessos_*.json`,
+  downloaded 2026-12-07) a station-line gets a lift path if one of its entrances is accessible
+  with a lift, a level/ramp path if one is accessible without a lift, and stairs of unknown size
+  if some entrance is not accessible. The data are not fully consistent with the line flags:
+  Poble Sec L3 is flagged accessible but none of its entrances is.
 
 ### Expanding a walked transfer
 
@@ -238,7 +242,7 @@ warning. Runs are seeded.
 * Profile thresholds and weights are team assumptions, not clinical values. The 100 m walking
   limit is a population average; individuals differ a lot.
 * No live lift status; lifts are assumed to work and flagged.
-* Ride times are estimates unless the GTFS feed is downloaded. The GTFS parser has not been run
-  against the real feed.
+* Ride times come from the GTFS timetable and leave out the time stopped at stations.
+* Street access is the TMB per-entrance flag with an assumed 50 m walk; no entrance was walked.
 * Changing to the opposite direction of the same line at a station is not modelled; the team
   decided it is not needed.

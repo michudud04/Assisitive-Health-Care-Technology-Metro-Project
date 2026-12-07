@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17596094,
+          41.37708038
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 38,
+        "CODI_ACCES": 32403,
+        "NOM_ACCES": "Santa Madrona",
+        "CODI_GRUP_ESTACIO": 6660324,
+        "ID_ESTACIO": 324,
+        "NOM_ESTACIO": "Drassanes",
+        "ID_TIPUS_ACCESSIBILITAT": 3,
+        "NOM_TIPUS_ACCESSIBILITAT": "No accessible",
+        "NUM_ASCENSORS": 0,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17652186,
+          41.37694608
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 44,
+        "CODI_ACCES": 32401,
+        "NOM_ACCES": "La Rambla",
+        "CODI_GRUP_ESTACIO": 6660324,
+        "ID_ESTACIO": 324,
+        "NOM_ESTACIO": "Drassanes",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ACCESSOS.45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.17555863,
+          41.37658728
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "ID_ACCES": 45,
+        "CODI_ACCES": 32411,
+        "NOM_ACCES": "Drassanes",
+        "CODI_GRUP_ESTACIO": 6660324,
+        "ID_ESTACIO": 324,
+        "NOM_ESTACIO": "Drassanes",
+        "ID_TIPUS_ACCESSIBILITAT": 1,
+        "NOM_TIPUS_ACCESSIBILITAT": "Accessible",
+        "NUM_ASCENSORS": 1,
+        "DATA": "2026-12-06Z"
+      }
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-07T23:35:50.360Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}
