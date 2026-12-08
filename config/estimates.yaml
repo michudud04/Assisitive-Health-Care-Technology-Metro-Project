@@ -1,0 +1,19 @@
+# Station values ESTIMATED by the team (not walked): from walk-through notes and photos, TMB
+# station plans, public photos and videos. Every value is tagged ASSUMPTION; every route that
+# uses one shows a warning saying it was estimated. Fill in Person 3's sheet here (after
+# Person 4's check). Leave a value out if the two disagree: it then stays unknown.
+#
+# Walker directions are estimated in data/level_change_annotations.yaml instead: set
+#   walker_vertical: up | down,  basis: estimated,  inferred_from: <source>,  confirmed: true
+# Open-question answers go into config/interpretations.yaml (the existing toggles).
+#
+# distances: walking metres for a walk whose length was not recorded, by source_ref
+#   (transfer_id#segment.option, as in reports/transfer_summary.md). Replaces
+#   interp.parsing.unrecorded_distance_m for that edge only. Example:
+#   "zona_universitaria_L3_L9#1.4": {value: 25, tag: ASSUMPTION, note: "ramp length, from photos"}
+distances: {}
+
+# escalator_running: running direction (up | down | both) of an escalator whose direction was
+#   not recorded. Example:
+#   "collblanc_L9_L5#2.1": {value: up, tag: ASSUMPTION, note: "TMB station plan"}
+escalator_running: {}

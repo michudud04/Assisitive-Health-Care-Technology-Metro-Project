@@ -105,7 +105,7 @@ class Config:
         params = {}
         for fname, ns in (("network.yaml", "network"), ("imputation.yaml", "imputation"),
                           ("interpretations.yaml", "interp"), ("simulation.yaml", "sim"),
-                          ("evaluation.yaml", "eval")):
+                          ("evaluation.yaml", "eval"), ("estimates.yaml", "est")):
             path = config_dir / fname
             if path.exists():
                 params.update(flatten_params(_load_yaml(fname, config_dir), ns + "."))

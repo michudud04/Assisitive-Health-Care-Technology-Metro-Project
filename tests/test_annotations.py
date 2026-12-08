@@ -99,3 +99,31 @@ def test_unrecorded_distance_rule(cfg, measured):
         for e in g.edges:
             delta = e.attrs.metres - base[e.attrs.source_ref]
             assert delta == (5 if e.attrs.source_ref in flagged else 0)
+
+
+def test_estimated_values_are_labelled(cfg, measured):
+    from metro_router.load import Config
+    c = Config(dict(cfg.params))
+    c.set_runtime("est.distances.zona_universitaria_L3_L9#1.4", 25, "ASSUMPTION", "test")
+    c.set_runtime("est.distances.espanya_L1_L3#3", 40, "ASSUMPTION", "test")
+    c.set_runtime("est.escalator_running.collblanc_L9_L5#2.1", "up", "ASSUMPTION", "test")
+    m = load_measured(c)
+    for tid, (_t, _c, g) in m.items():
+        base = {e.attrs.source_ref: e.attrs for e in measured[tid][2].edges}
+        for e in g.edges:
+            a, b = e.attrs, base[e.attrs.source_ref]
+            ref = a.source_ref
+            if ref == "zona_universitaria_L3_L9#1.4":
+                assert a.metres == 25 and any("estimated" in w for w in a.warnings)
+                assert "est.distances.zona_universitaria_L3_L9#1.4" in a.assumptions
+            elif ref == "espanya_L1_L3#3":
+                assert a.metres == 40
+            elif ref == "collblanc_L9_L5#2.1":
+                assert a.escalator_running == "up" and a.escalator_usable   # walker goes up there
+            else:
+                assert a == b, ref
+
+
+def test_estimated_basis_is_allowed():
+    from metro_router.transfers import BASIS_LABEL, DIRECTION_BASES
+    assert "estimated" in DIRECTION_BASES and "estimated" in BASIS_LABEL
