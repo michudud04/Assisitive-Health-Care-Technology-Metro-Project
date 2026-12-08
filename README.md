@@ -32,6 +32,17 @@ python -m pytest
 
 No code path used by the tests or the evaluation makes network calls.
 
+### Simple interface
+
+```bash
+python -m metro_router ui
+```
+
+Opens a page in your browser (http://127.0.0.1:8765, this computer only, no internet needed).
+Choose the start station, the destination and the profile, and it shows only what the traveller
+needs: the steps of the route, steps up and down, metres walked, lifts and short warnings. If no
+route fits the profile, it says what blocks the usual routes. Stop it with Ctrl+C.
+
 ### Plan a route
 
 ```bash

@@ -1,5 +1,6 @@
 """Command line: python -m metro_router <command>.
 
+  ui            simple interface in the browser (choose stations and profile)
   route         best route for a profile:
                 route --from "Zona Universitària" --to "Collblanc" --profile crutches_or_cast
                       [--mode platform|street] [--policy conservative|tmb_trust] [--json]
@@ -235,6 +236,9 @@ def cmd_transfer(args) -> int:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m metro_router")
     sub = ap.add_subparsers(dest="cmd", required=True)
+    p_ui = sub.add_parser("ui", help="simple interface in the browser")
+    p_ui.add_argument("--port", type=int, default=8765)
+    p_ui.add_argument("--no-browser", action="store_true")
     p_route = sub.add_parser("route", help="best route for a profile")
     p_route.add_argument("--from", dest="origin", required=True)
     p_route.add_argument("--to", dest="dest", required=True)
@@ -276,6 +280,10 @@ def main(argv=None) -> int:
     p_ann.add_argument("--force", action="store_true")
     args = ap.parse_args(argv)
 
+    if args.cmd == "ui":
+        from .ui import serve
+        serve(args.port, open_browser=not args.no_browser)
+        return 0
     if args.cmd == "route":
         return cmd_route(args)
     if args.cmd == "transfer":
