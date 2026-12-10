@@ -11,10 +11,11 @@ def test_prior_matches_the_walked_transfers(network):
     pr = derive_prior(network)
     assert len(pr.steps_per_flight) == 13 and min(pr.steps_per_flight) == 4 and max(pr.steps_per_flight) == 45
     assert sorted(pr.n_flights) == [1, 1, 2, 3, 6]
-    assert pr.escalator_running == {"up": 6, "both": 1}
+    # 6 recorded + zona_universitaria_L3_L9#1.2 (config/estimates.yaml, Person 5)
+    assert pr.escalator_running == {"up": 7, "both": 1}
     assert pr.lift_counts == (2, 3)
-    assert abs(pr.ratio_shortest[0] - 1.0247) < 1e-3 and abs(pr.ratio_shortest[1] - 1.3209) < 1e-3
-    assert abs(pr.ratio_stepfree[0] - 1.2677) < 1e-3 and abs(pr.ratio_stepfree[1] - 2.2497) < 1e-3
+    assert abs(pr.ratio_shortest[0] - 1.0247) < 1e-3 and abs(pr.ratio_shortest[1] - 1.9797) < 1e-3
+    assert abs(pr.ratio_stepfree[0] - 1.2677) < 1e-3 and abs(pr.ratio_stepfree[1] - 3.1496) < 1e-3
 
 
 def test_samples_are_marked_and_follow_the_prior(network):

@@ -104,16 +104,16 @@
           "order": 4,
           "type": "level_change",
           "description": "Level change: stairs, or escalator going up (45–50 m away)",
-          "distance_m": null,
+          "distance_m": { "min": 45, "max": 50, "approx": false },
           "options": [
             { "mode": "stairs", "steps": 13 },
-            { "mode": "escalator", "direction": "up", "distance_m": { "min": 45, "max": 50, "approx": false }, "notes": "Escalator is 45–50 m away." },
+            { "mode": "escalator", "direction": "up", "notes": "Right next to the 13 steps (Person 5, 2026-12-10)." },
             { "mode": "ramp", "distance_m": { "min": 45, "max": 45, "approx": false } }
           ],
           "outdoor": false,
           "barriers": [],
           "alternative_to": null,
-          "notes": null,
+          "notes": "Correction (Person 5, team member, 2026-12-10): the 45–50 m is the walk from the 8 steps (segment 3) to the 13 steps / escalator, shared by every option, not a detour to the escalator, which is right next to the steps. Ramp: 45 m kept as its own length, after that walk (not re-checked).",
           "source": { "distance": "45–50 m to the escalator", "steps": "13", "step_free_option": "Escalator up, or ramp (45 m) instead of the 13 steps" }
         },
         {

@@ -41,10 +41,11 @@ def test_escalator_usability_trusted(cfg):
     m = load_measured(c)
     g = m["zona_universitaria_L3_L9"][2]
     esc = {e.attrs.source_ref: e.attrs for e in g.edges if e.attrs.mode == "escalator"}
-    assert esc["zona_universitaria_L3_L9#4.2"].escalator_usable           # walker up, runs up
-    assert not esc["zona_universitaria_L3_L9#1.2"].escalator_usable       # running not recorded
+    # Zona directions corrected 2026-12-10 (Person 5): seg 4 walker down; seg 1 escalators run up
+    assert not esc["zona_universitaria_L3_L9#4.2"].escalator_usable       # walker down, runs up
+    assert esc["zona_universitaria_L3_L9#1.2"].escalator_usable           # walker up, runs up (estimate)
     rev = {e.attrs.source_ref: e.attrs for e in g.reversed().edges if e.attrs.mode == "escalator"}
-    assert not rev["zona_universitaria_L3_L9#4.2"].escalator_usable       # reversed: walker down
+    assert rev["zona_universitaria_L3_L9#4.2"].escalator_usable           # reversed: walker up
     pds = m["placa_de_sants_L5_L1"][2]
     both = [e for e in pds.edges if e.attrs.escalator_running == "both"][0]
     assert both.attrs.escalator_usable

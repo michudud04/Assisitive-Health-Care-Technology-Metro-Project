@@ -8,7 +8,7 @@ from metro_router.transfers import (EXPECTED_CODES, expand_transfer, load_annota
 
 # Hand-calculated from the JSON (max distances, default interpretations).
 REGRESSION = {
-    "zona_universitaria_L3_L9": (56, 60, 125),
+    "zona_universitaria_L3_L9": (56, 110, 175),   # segment 4 walk of 50 m (correction 2026-12-10)
     "collblanc_L9_L5": (75, 77, None),
     "placa_de_sants_L5_L1": (253, 284.2, None),
     "espanya_L1_L3": (189, 225, 240),
@@ -66,8 +66,8 @@ def test_regression_values(network, measured, tid):
 def test_ratio_ranges(network):
     rs = [r["ratio_shortest"] for r in network.ratio_rows.values()]
     rf = [r["ratio_step_free"] for r in network.ratio_rows.values() if r["ratio_step_free"]]
-    assert 1.02 <= min(rs) and max(rs) <= 1.33
-    assert 1.26 <= min(rf) and max(rf) <= 2.26
+    assert 1.02 <= min(rs) and max(rs) <= 1.98
+    assert 1.26 <= min(rf) and max(rf) <= 3.15
 
 
 def test_transfer_counts(network):

@@ -95,14 +95,15 @@ at runtime and written to `reports/prior_params.json`.
 
 | walked transfer | straight line | shortest walk | step-free walk |
 |---|---|---|---|
-| Zona Universitària L3→L9S | 56 m | 60 m | 125 m |
+| Zona Universitària L3→L9S | 56 m | 110 m | 175 m |
 | Collblanc L9S→L5 | 75 m | 77 m | none |
 | Plaça de Sants L5→L1 | 253 m | 284.2 m | none |
 | Espanya L1→L3 | 189 m | 225 m | 240 m |
 | Sants Estació L3→L5 | 189 m | 250 m | 265 m |
 
-The shortest-walk ratios run from 1.02 to 1.32 and the step-free ratios (n = 3) from 1.27 to
-2.25.
+The shortest-walk ratios run from 1.02 to 1.98 and the step-free ratios (n = 3) from 1.27 to
+3.15. Zona Universitària segment 4 includes a 45–50 m walk shared by every option
+(correction 2026-12-10).
 
 ## 3. Search
 

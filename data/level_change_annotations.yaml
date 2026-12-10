@@ -20,16 +20,18 @@ annotations:
   order: 3
   description: Stairs, or ramp instead of the steps
   walker_vertical: up
-  basis: data_cue
-  inferred_from: between segment 1 (up) and segment 4 ('escalator going up'); the route rises to the top
-    of the level-3 lift
+  basis: estimated
+  inferred_from: 'Person 5 (team member, from memory of the station, 2026-12-10): going from L3 to
+    L9S the 8 steps and the ramp go up. Replaces the earlier data cue (between segment 1 and segment 4)'
   confirmed: true
 - transfer_id: zona_universitaria_L3_L9
   order: 4
   description: 'Level change: stairs, or escalator going up (45–50 m away)'
-  walker_vertical: up
-  basis: data_cue
-  inferred_from: '''escalator going up'' is offered as the step-free option'
+  walker_vertical: down
+  basis: estimated
+  inferred_from: 'Person 5 (team member, from memory of the station, 2026-12-10): going from L3 to
+    L9S the 13 steps go down; the up escalator is used in the L9S -> L3 direction. Replaces the
+    earlier data cue (''escalator going up'' read as the walker going up)'
   confirmed: true
 - transfer_id: zona_universitaria_L3_L9
   order: 6
