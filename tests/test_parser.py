@@ -6,7 +6,8 @@ from metro_router.network import build_network
 from metro_router.transfers import (EXPECTED_CODES, expand_transfer, load_annotations,
                                     shortest_path, step_free_edge)
 
-# Hand-calculated from the JSON (max distances, default interpretations).
+# Hand-calculated from the JSON (max distances, default interpretations), WITHOUT the team's
+# estimates in config/estimates.yaml (test_estimates_on_top checks what those add).
 REGRESSION = {
     "zona_universitaria_L3_L9": (56, 110, 175),   # segment 4 walk of 50 m (correction 2026-12-10)
     "collblanc_L9_L5": (75, 77, None),
@@ -49,12 +50,18 @@ def test_excluded_option_appears_when_toggled(cfg):
     assert {e.attrs.source_ref for e in g.edges} == expected_refs(t)
 
 
+def walkthrough_only(cfg):
+    """Config without the team's estimates (config/estimates.yaml)."""
+    return Config({k: v for k, v in cfg.params.items() if not k.startswith("est.")})
+
+
 @pytest.mark.parametrize("tid", sorted(REGRESSION))
-def test_regression_values(network, measured, tid):
+def test_regression_values(network, cfg, tid):
+    from metro_router.transfers import load_measured
     straight, shortest, stepfree = REGRESSION[tid]
     row = network.ratio_rows[tid]
     assert round(row["straight_line_m"]) == straight
-    g = measured[tid][2]
+    g = load_measured(walkthrough_only(cfg))[tid][2]
     assert shortest_path(g)[0] == pytest.approx(shortest)
     sf = shortest_path(g, step_free_edge)
     if stepfree is None:
@@ -63,11 +70,19 @@ def test_regression_values(network, measured, tid):
         assert sf[0] == pytest.approx(stepfree)
 
 
+def test_estimates_on_top(network, measured):
+    """With the team's estimates: Zona segment-1 lift 40 m (step-free 175 -> 215 m), Espanya
+    incline 20 m (225 -> 245 m, 240 -> 260 m)."""
+    rows = network.ratio_rows
+    assert (rows["zona_universitaria_L3_L9"]["shortest_m"], rows["zona_universitaria_L3_L9"]["step_free_m"]) == (110, 215)
+    assert (rows["espanya_L1_L3"]["shortest_m"], rows["espanya_L1_L3"]["step_free_m"]) == (245, 260)
+
+
 def test_ratio_ranges(network):
     rs = [r["ratio_shortest"] for r in network.ratio_rows.values()]
     rf = [r["ratio_step_free"] for r in network.ratio_rows.values() if r["ratio_step_free"]]
     assert 1.02 <= min(rs) and max(rs) <= 1.98
-    assert 1.26 <= min(rf) and max(rf) <= 3.15
+    assert 1.37 <= min(rf) and max(rf) <= 3.87
 
 
 def test_transfer_counts(network):

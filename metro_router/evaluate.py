@@ -328,10 +328,54 @@ def r2_answers(net: Network, profiles: ProfileSet) -> dict:
     return out
 
 
+def _hand_path(g, refs: list):
+    """Edges of g that follow the walk-through refs in order from SRC to SNK, or None."""
+    node, edges = g.source, []
+    for ref in refs:
+        nxt = [e for e in g.edges if e.u == node and e.attrs.source_ref.split("#")[1].upper() == ref.upper()]
+        if not nxt:
+            return None
+        edges.append(nxt[0])
+        node = nxt[0].v
+    return edges if node == g.sink else None
+
+
+def explain_disagreement(net: Network, profile: Profile, pair: dict, refs: list, ans: dict) -> tuple:
+    """(category, detail) for a hand route that differs from the planner's answer."""
+    a, b = pair["key"]
+    da, db = pair["combo"]
+    g = net.transfers[(a, b)].variants[(da, db)]
+    planner = Planner(net, profile)
+    if refs == ["NO ROUTE"]:
+        return ("hand: no route; planner: an allowed route",
+                f"planner's route {ans['route']} passes every limit of the profile")
+    path = _hand_path(g, refs)
+    if path is None:
+        return ("hand route is not a path in the data", "segments do not connect as written")
+    reasons = []
+    for key, what in (((a, da), "arrival platform"), ((b, db), "departure platform")):
+        pl = net.platforms[key]
+        reasons += [f"{what}: {r}" for r in gap_violations(pl.boarding_gap_cm, pl.gap_provenance, profile, "step")]
+    for e in path:
+        reasons += [f"{e.attrs.source_ref.split('#')[1]}: {r}" for r in edge_violations(e.attrs, profile)]
+    metres = sum(e.attrs.metres for e in path)
+    if profile.max_walk_per_transfer_m is not None and metres > profile.max_walk_per_transfer_m + EPS:
+        reasons.append(f"walk {metres:g} m > {profile.max_walk_per_transfer_m:g} m")
+    if reasons:
+        return ("hand route breaks the profile's limits", "; ".join(dict.fromkeys(reasons)))
+    if not ans["feasible"]:
+        return ("planner missed an allowed route (bug)", "")
+    cost = sum(edge_cost(e.attrs, profile, net.unknown_flight_steps) for e in path)
+    best = planner.l1(g)[0].cost
+    return ("both allowed; the planner's is cheaper under the cost weights",
+            f"cost {cost:.0f} (hand) vs {best:.0f} (planner)")
+
+
 def hand_route_agreement(net: Network, profiles: ProfileSet, path: Path = HAND_FILLED) -> dict:
     if not path.exists():
         return {"filled": False}
     answers = r2_answers(net, profiles)
+    pairs = {(p["from"], p["to"]): p for p in r2_pairs(net)}
     rows, agree_route, agree_numbers, n = [], 0, 0, 0
     with open(path, encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
@@ -348,7 +392,7 @@ def hand_route_agreement(net: Network, profiles: ProfileSet, path: Path = HAND_F
             same = [x.upper() for x in exp] == [x.upper() for x in got]
             agree_route += same
             ok_numbers = None
-            if ans["feasible"] and r.get("metres"):
+            if same and ans["feasible"] and r.get("metres"):
                 try:
                     ok_numbers = (abs(int(r["steps_up"] or 0) - ans["steps_up"]) <= 1
                                   and abs(int(r["steps_down"] or 0) - ans["steps_down"]) <= 1
@@ -356,8 +400,15 @@ def hand_route_agreement(net: Network, profiles: ProfileSet, path: Path = HAND_F
                 except ValueError:
                     ok_numbers = None
             agree_numbers += bool(ok_numbers)
-            rows.append({**r, "planner": ans["route"], "same_route": same, "numbers_within_R2_tolerance": ok_numbers})
-    return {"filled": True, "rows": rows, "n": n, "same_route": agree_route, "numbers_ok": agree_numbers}
+            why = ("", "")
+            if not same:
+                why = explain_disagreement(net, profiles[key[2]], pairs[key[:2]], exp, ans)
+            rows.append({**r, "planner": ans["route"], "same_route": same, "numbers_within_R2_tolerance": ok_numbers,
+                         "category": why[0], "detail": why[1]})
+    cats = Counter(r["category"] for r in rows if r.get("category"))
+    n_feasible = sum(1 for r in rows if r.get("numbers_within_R2_tolerance") is not None)
+    return {"filled": True, "rows": rows, "n": n, "same_route": agree_route, "numbers_ok": agree_numbers,
+            "numbers_compared": n_feasible, "categories": dict(cats.most_common())}
 
 
 # ------------------------------------------------------------------ 4. baseline
@@ -765,12 +816,19 @@ def write_evaluation(res: dict, net: Network, profiles: ProfileSet, cfg: Config)
                 "`chooser` without looking at the planner. The planner's answers are in "
                 "`reports/r2_planner_answers.md` (open it only afterwards).", ""]
     else:
-        out += [f"{h['n']} filled rows: same route in {h['same_route']}/{h['n']}; steps within ±1 and metres "
-                f"within ±10 % in {h['numbers_ok']}/{h['n']}.", "",
-                "| from | to | profile | hand | planner | same | numbers ok |", "|---|---|---|---|---|---|---|"]
+        out += [f"{h['n']} rows filled by teammates without looking at the planner. Same route in "
+                f"**{h['same_route']}/{h['n']}**. Where both chose the same route, the steps (±1) and metres (±10 %) "
+                f"the planner shows match the hand-calculated ones in {h['numbers_ok']}/{h['numbers_compared']}.", "",
+                "Why the others differ (checked automatically against the same data and profile rules; the hand "
+                "answers are not edited):", ""]
+        out += [f"- {k}: {v}" for k, v in h["categories"].items()] + [""]
+        out += ["| from | to | profile | hand | planner | why different |", "|---|---|---|---|---|---|"]
         for r in h["rows"]:
-            out.append(f"| {_md(r['from'])} | {_md(r['to'])} | {r['profile']} | {r.get('expected_route')} | {r.get('planner')} | "
-                       f"{r.get('same_route')} | {r.get('numbers_within_R2_tolerance')} |")
+            if r.get("same_route"):
+                continue
+            why = r.get("category", "") + (f" ({r['detail']})" if r.get("detail") else "")
+            out.append(f"| {_md(r['from'])} | {_md(r['to'])} | {r['profile']} | {r.get('expected_route')} | "
+                       f"{r.get('planner')} | {_md(why)} |")
         out.append("")
 
     b = res["baseline"]

@@ -95,5 +95,5 @@ def test_prediction_and_score(tmp_path, network):
     pred_e = ev.predict_transfer(network, 122, 321, seed=1, n_mc=300)
     pe = ev.write_prediction(pred_e, tmp_path)
     s = ev.score_prediction(pe, ev.DATA / "barcelona_metro_transfers.json", "espanya_L1_L3")
-    assert s["actual_shortest_m"] == 225 and s["actual_step_free"] is True
+    assert s["actual_shortest_m"] == 245 and s["actual_step_free"] is True   # incl. 20 m incline estimate
     assert s["predicted_p_step_free"] == 0.0 and s["brier"] == 1.0     # TMB flags Espanya L1 'No accessible'

@@ -82,7 +82,7 @@ def derive_prior(net: Network) -> Prior:
             steps.extend(a.steps for a in stairs)
             esc_flights += any(a.mode == "escalator" for a in attrs)
             first, last = pos.get(o, (False, False))
-            if not first and not last:
+            if not first and not last and stairs[0].walker_vertical in ("up", "down"):
                 mid_n += 1
                 mid_up += stairs[0].walker_vertical == "up"
         for attrs in by_seg.values():
@@ -536,7 +536,7 @@ def write_reports(results: dict) -> None:
            f"- steps per flight: resampled from {pr['steps_per_flight']} "
            f"({len(pr['steps_per_flight'])} flights, {min(pr['steps_per_flight'])}–{max(pr['steps_per_flight'])} steps)",
            f"- escalator beside a flight: {pr['escalator_flight_counts'][0]}/{pr['escalator_flight_counts'][1]} "
-           f"flights; recorded running directions {pr['escalator_running']}",
+           f"flights; running directions (recorded or team-estimated) {pr['escalator_running']}",
            f"- walker direction: first flight up, last down (platform rule); middle flights up "
            f"{pr['middle_counts'][0]}/{pr['middle_counts'][1]}; single flight up with p = {pr['single_flight_up_share']}",
            f"- lift option if TMB flags both station-lines accessible: p = "

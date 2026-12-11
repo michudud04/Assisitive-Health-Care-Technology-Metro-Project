@@ -3,10 +3,10 @@
   "measured_transfers": {
     "zona_universitaria_L3_L9": {
       "straight_line_m": 55.6,
-      "shortest_m": 60.0,
-      "step_free_m": 125.0,
-      "ratio_shortest": 1.0799,
-      "ratio_step_free": 2.2497,
+      "shortest_m": 110.0,
+      "step_free_m": 215.0,
+      "ratio_shortest": 1.9797,
+      "ratio_step_free": 3.8695,
       "tmb_both_accessible": true
     },
     "collblanc_L9_L5": {
@@ -27,10 +27,10 @@
     },
     "espanya_L1_L3": {
       "straight_line_m": 189.3,
-      "shortest_m": 225.0,
-      "step_free_m": 240.0,
-      "ratio_shortest": 1.1885,
-      "ratio_step_free": 1.2677,
+      "shortest_m": 245.0,
+      "step_free_m": 260.0,
+      "ratio_shortest": 1.2941,
+      "ratio_step_free": 1.3734,
       "tmb_both_accessible": false
     },
     "sants_estacio_L3_L5": {
@@ -43,12 +43,12 @@
     }
   },
   "detour": {
-    "detour_shortest": 1.3209,
-    "detour_stepfree": 2.2497,
+    "detour_shortest": 1.9797,
+    "detour_stepfree": 3.8695,
     "ratio_shortest_min": 1.0247,
-    "ratio_shortest_max": 1.3209,
-    "ratio_stepfree_min": 1.2677,
-    "ratio_stepfree_max": 2.2497,
+    "ratio_shortest_max": 1.9797,
+    "ratio_stepfree_min": 1.3734,
+    "ratio_stepfree_max": 3.8695,
     "n_shortest": 5,
     "n_stepfree": 3
   },
@@ -81,8 +81,8 @@
       13
     ],
     "escalator_running": {
-      "both": 1,
-      "up": 6
+      "both": 2,
+      "up": 7
     },
     "p_lift_given_tmb_accessible": 0.6666666666666666,
     "lift_counts": [
@@ -91,16 +91,16 @@
     ],
     "ratio_shortest": [
       1.0247,
-      1.3209
+      1.9797
     ],
     "ratio_stepfree": [
-      1.2677,
-      2.2497
+      1.3734,
+      3.8695
     ],
-    "middle_up_share": 0.6666666666666666,
+    "middle_up_share": 0.6,
     "middle_counts": [
-      4,
-      6
+      3,
+      5
     ],
     "single_flight_up_share": 0.5,
     "note": "Derived from n = 5 measured transfers (13 flights). p_lift_given_tmb_accessible rests on 3 transfers only: tiny n, treat as a rough guess."

@@ -93,17 +93,26 @@ and 16 imputed.
 `detour_shortest` and `detour_stepfree` are the maximum measured ratios (ASSUMPTION), computed
 at runtime and written to `reports/prior_params.json`.
 
-| walked transfer | straight line | shortest walk | step-free walk |
-|---|---|---|---|
-| Zona Universitària L3→L9S | 56 m | 110 m | 175 m |
-| Collblanc L9S→L5 | 75 m | 77 m | none |
-| Plaça de Sants L5→L1 | 253 m | 284.2 m | none |
-| Espanya L1→L3 | 189 m | 225 m | 240 m |
-| Sants Estació L3→L5 | 189 m | 250 m | 265 m |
+| walked transfer | straight line | shortest walk | step-free walk | with team estimates |
+|---|---|---|---|---|
+| Zona Universitària L3→L9S | 56 m | 110 m | 175 m | 110 m / 215 m (lift 40 m away) |
+| Collblanc L9S→L5 | 75 m | 77 m | none | 77 m / none |
+| Plaça de Sants L5→L1 | 253 m | 284.2 m | none | 284.2 m / none |
+| Espanya L1→L3 | 189 m | 225 m | 240 m | 245 m / 260 m (incline 20 m) |
+| Sants Estació L3→L5 | 189 m | 250 m | 265 m | 250 m / 265 m |
 
-The shortest-walk ratios run from 1.02 to 1.98 and the step-free ratios (n = 3) from 1.27 to
-3.15. Zona Universitària segment 4 includes a 45–50 m walk shared by every option
-(correction 2026-12-10).
+The first two columns use the walk-through only (the regression tests check them); the planner
+uses the last column, which adds the team's estimates from `config/estimates.yaml` (AI-assisted,
+low confidence). With the estimates, the shortest-walk ratios run from 1.02 to 1.98 and the
+step-free ratios (n = 3) from 1.37 to 3.87. Zona Universitària segment 4 includes a 45–50 m walk
+shared by every option (correction 2026-12-10).
+
+**Team estimates and conflicts (2026-12-11).** Person 3's estimates sheet
+(`Documentation/Metro_Station_Estimates.xlsx`) agrees with every walker direction in the code
+except Zona Universitària segment 4, where a team member's memory says the walker goes down and
+the sheet says up. Two team sources disagree, so that direction is **unknown**: the 13 steps fail
+every step limit and the escalator beside them is unusable in both directions. The Collblanc
+escalator chain runs both ways (Trenscat, high confidence), so it is usable as well as the lift.
 
 ## 3. Search
 

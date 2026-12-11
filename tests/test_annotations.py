@@ -26,7 +26,10 @@ def test_every_level_change_has_a_decided_direction():
             if s["type"] != "level_change":
                 continue
             e = ann[(t["id"], s["order"])]
-            assert e["walker_vertical"] in ("up", "down"), (t["id"], s["order"])
+            if e["walker_vertical"] == "unknown":      # only where team sources conflict
+                assert "CONFLICT" in e["inferred_from"], (t["id"], s["order"])
+            else:
+                assert e["walker_vertical"] in ("up", "down"), (t["id"], s["order"])
             assert e["basis"] in DIRECTION_BASES
             assert e["confirmed"] is True
 
@@ -52,7 +55,7 @@ def test_directions_reach_the_planner(measured):
     for _t, _c, g in measured.values():
         for e in g.edges:
             a = e.attrs
-            if a.mode in ("stairs", "escalator", "elevator", "ramp"):
+            if a.mode in ("stairs", "escalator", "elevator", "ramp") and a.annotated_vertical != "unknown":
                 assert a.walker_vertical in ("up", "down")
                 if a.vertical_basis != "recorded":
                     assert any(w.startswith(f"walker goes {a.walker_vertical} here") for w in a.warnings)
@@ -88,7 +91,10 @@ def test_toggle_defaults_match_the_data(cfg):
         assert cfg.get(k) == vs[0], k
 
 
-def test_unrecorded_distance_rule(cfg, measured):
+def test_unrecorded_distance_rule(cfg):
+    from metro_router.load import Config
+    measured = load_measured(Config({k: v for k, v in cfg.params.items() if not k.startswith("est.")}))
+    cfg = Config({k: v for k, v in cfg.params.items() if not k.startswith("est.")})
     flagged = {e.attrs.source_ref for _t, _c, g in measured.values() for e in g.edges
                if "interp.parsing.unrecorded_distance_m" in e.attrs.assumptions}
     assert flagged == {"zona_universitaria_L3_L9#1.2", "zona_universitaria_L3_L9#1.3",

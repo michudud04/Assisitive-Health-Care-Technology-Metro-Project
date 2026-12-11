@@ -41,11 +41,14 @@ def test_escalator_usability_trusted(cfg):
     m = load_measured(c)
     g = m["zona_universitaria_L3_L9"][2]
     esc = {e.attrs.source_ref: e.attrs for e in g.edges if e.attrs.mode == "escalator"}
-    # Zona directions corrected 2026-12-10 (Person 5): seg 4 walker down; seg 1 escalators run up
-    assert not esc["zona_universitaria_L3_L9#4.2"].escalator_usable       # walker down, runs up
+    # Zona seg 4: team sources conflict (2026-12-11) -> walker direction unknown -> unusable
+    assert not esc["zona_universitaria_L3_L9#4.2"].escalator_usable
     assert esc["zona_universitaria_L3_L9#1.2"].escalator_usable           # walker up, runs up (estimate)
     rev = {e.attrs.source_ref: e.attrs for e in g.reversed().edges if e.attrs.mode == "escalator"}
-    assert rev["zona_universitaria_L3_L9#4.2"].escalator_usable           # reversed: walker up
+    assert not rev["zona_universitaria_L3_L9#4.2"].escalator_usable       # unknown stays unknown
+    assert rev["zona_universitaria_L3_L9#1.2"].escalator_usable is False  # reversed: walker down, runs up
+    col = {e.attrs.source_ref: e.attrs for e in m["collblanc_L9_L5"][2].edges}
+    assert col["collblanc_L9_L5#2.1"].escalator_running == "both" and col["collblanc_L9_L5#2.1"].escalator_usable
     pds = m["placa_de_sants_L5_L1"][2]
     both = [e for e in pds.edges if e.attrs.escalator_running == "both"][0]
     assert both.attrs.escalator_usable

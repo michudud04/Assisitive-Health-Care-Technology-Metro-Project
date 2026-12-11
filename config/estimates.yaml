@@ -11,10 +11,20 @@
 #   (transfer_id#segment.option, as in reports/transfer_summary.md). Replaces
 #   interp.parsing.unrecorded_distance_m for that edge only. Example:
 #   "zona_universitaria_L3_L9#1.4": {value: 25, tag: ASSUMPTION, note: "ramp length, from photos"}
-distances: {}
+distances:
+  # Person 3 estimates sheet (Documentation/Metro_Station_Estimates.xlsx), entered 2026-12-11.
+  # All "AI estimate, low confidence": an AI assistant's guess, not observed. Used because 0 m
+  # (the previous rule) is physically impossible for a ramp that replaces 37 steps (a rise of
+  # about 6 m needs roughly 75 m or more of ramp at the usual maximum slopes).
+  "zona_universitaria_L3_L9#1.2": {value: 15, tag: ASSUMPTION, note: "walk to the escalators on the L3 platform; Person 3, AI estimate, low confidence"}
+  "zona_universitaria_L3_L9#1.3": {value: 40, tag: ASSUMPTION, note: "walk to the lift in the middle of the L3 platform; Person 3, AI estimate, low confidence"}
+  "zona_universitaria_L3_L9#1.4": {value: 90, tag: ASSUMPTION, note: "ramp length replacing the 37 steps; Person 3, AI estimate, low confidence"}
+  "espanya_L1_L3#2.3": {value: 25, tag: ASSUMPTION, note: "walk to the lift at segment 2 (only used when espanya.seg2_elevator_on_route is on); Person 3, AI estimate, low confidence"}
+  "espanya_L1_L3#3": {value: 20, tag: ASSUMPTION, note: "length of the incline; Person 3, AI estimate, low confidence"}
 
 # escalator_running: running direction (up | down | both) of an escalator whose direction was
 #   not recorded. Example:
 #   "collblanc_L9_L5#2.1": {value: up, tag: ASSUMPTION, note: "TMB station plan"}
 escalator_running:
+  "collblanc_L9_L5#2.1": {value: both, tag: ASSUMPTION, note: "chain of 6 escalators runs up and down; Trenscat Collblanc L9/L10 page, Person 3 estimates sheet, high confidence"}
   "zona_universitaria_L3_L9#1.2": {value: up, tag: ASSUMPTION, note: "Person 5 (team member, from memory of the station): both escalators at the front and back of the L3 platform run up"}
