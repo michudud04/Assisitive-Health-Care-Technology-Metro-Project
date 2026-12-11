@@ -16,4 +16,5 @@ distances: {}
 # escalator_running: running direction (up | down | both) of an escalator whose direction was
 #   not recorded. Example:
 #   "collblanc_L9_L5#2.1": {value: up, tag: ASSUMPTION, note: "TMB station plan"}
-escalator_running: {}
+escalator_running:
+  "zona_universitaria_L3_L9#1.2": {value: up, tag: ASSUMPTION, note: "Person 5 (team member, from memory of the station): both escalators at the front and back of the L3 platform run up"}

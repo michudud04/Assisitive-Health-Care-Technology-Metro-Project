@@ -55,7 +55,8 @@ def test_toggle_locality(cfg, measured, key, value):
 
 @pytest.mark.parametrize("key,value,expected", [
     ("interp.parsing.distance_choice", "min",
-     {"zona_universitaria_L3_L9#4.2", "collblanc_L9_L5#1", "collblanc_L9_L5#5"}),
+     {"zona_universitaria_L3_L9#4.1", "zona_universitaria_L3_L9#4.2", "zona_universitaria_L3_L9#4.3",
+      "collblanc_L9_L5#1", "collblanc_L9_L5#5"}),
     ("interp.parsing.extra_steps_as_steps", False,
      {"zona_universitaria_L3_L9#1.1", "collblanc_L9_L5#6.1", "placa_de_sants_L5_L1#2.1",
       "placa_de_sants_L5_L1#8.1"}),

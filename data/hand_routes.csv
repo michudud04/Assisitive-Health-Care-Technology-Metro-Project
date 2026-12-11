@@ -1,0 +1,37 @@
+from,to,profile,expected_route,steps_up,steps_down,metres,chooser
+Collblanc L5 platform towards Vall d'Hebron,Collblanc L9S,no_limitation,6.2;5;2.2;1,0,0,72,Lea
+Collblanc L5 platform towards Vall d'Hebron,Collblanc L9S,crutches_or_cast,NO ROUTE,,,,Lea
+Collblanc L5 platform towards Vall d'Hebron,Collblanc L9S,short_walking_range,6.2;5;2.2;1,0,0,72,Lea
+Collblanc L5 platform towards Cornellà Centre,Collblanc L9S,no_limitation,6.2;3;2.2;1,0,0,58,Lea
+Collblanc L5 platform towards Cornellà Centre,Collblanc L9S,crutches_or_cast,NO ROUTE,,,,Lea
+Collblanc L5 platform towards Cornellà Centre,Collblanc L9S,short_walking_range,6.2;3;2.2;1,0,0,58,Lea
+Collblanc L9S,Collblanc L5 platform towards Vall d'Hebron,no_limitation,1;2.2;5;6.1,0,45,72,Lea
+Collblanc L9S,Collblanc L5 platform towards Vall d'Hebron,crutches_or_cast,NO ROUTE,,,,Lea
+Collblanc L9S,Collblanc L5 platform towards Vall d'Hebron,short_walking_range,1;2.2;5;6.1,0,45,72,Lea
+Collblanc L9S,Collblanc L5 platform towards Cornellà Centre,no_limitation,1;2.2;3;6.1,0,45,58,Lea
+Collblanc L9S,Collblanc L5 platform towards Cornellà Centre,crutches_or_cast,NO ROUTE,,,,Lea
+Collblanc L9S,Collblanc L5 platform towards Cornellà Centre,short_walking_range,1;2.2;3;6.1,0,45,58,Lea
+Espanya L1,Espanya L3,no_limitation,1;2.1;3;4;5;7.2;8,4,0,225,Victor
+Espanya L1,Espanya L3,crutches_or_cast,NO ROUTE,,,,Victor
+Espanya L1,Espanya L3,short_walking_range,NO ROUTE,,,,Victor
+Espanya L3,Espanya L1,no_limitation,8;6.1;4;3;2.1;1,0,4,225,Victor
+Espanya L3,Espanya L1,crutches_or_cast,NO ROUTE,,,,Victor
+Espanya L3,Espanya L1,short_walking_range,NO ROUTE,,,,Victor
+Plaça de Sants L1,Plaça de Sants L5,no_limitation,11.1;10;9.1;8.2;7;6.1;5;4;3.2;2.1;1,49,66,284.2,Victor
+Plaça de Sants L1,Plaça de Sants L5,crutches_or_cast,NO ROUTE,,,,Victor
+Plaça de Sants L1,Plaça de Sants L5,short_walking_range,NO ROUTE,,,,Victor
+Plaça de Sants L5,Plaça de Sants L1,no_limitation,1;2.2;3.2;4;5;6.1;7;8.2;9.1;10;11.1,23,49,284.2,Victor
+Plaça de Sants L5,Plaça de Sants L1,crutches_or_cast,NO ROUTE,,,,Victor
+Plaça de Sants L5,Plaça de Sants L1,short_walking_range,NO ROUTE,,,,Victor
+Sants Estació L3,Sants Estació L5,no_limitation,1;3.2;4;5,0,0,250,Marina
+Sants Estació L3,Sants Estació L5,crutches_or_cast,1;2.1;4;5,0,0,265,Marina
+Sants Estació L3,Sants Estació L5,short_walking_range,NO ROUTE,,,,Marina
+Sants Estació L5,Sants Estació L3,no_limitation,5;4;3.1;1,0,34,250,Marina
+Sants Estació L5,Sants Estació L3,crutches_or_cast,5;4;2.1;1,0,0,265,Marina
+Sants Estació L5,Sants Estació L3,short_walking_range,NO ROUTE,,,,Marina
+Zona Universitària L3,Zona Universitària L9S,no_limitation,1.2;2;3.1;4.1;5;6.1;7,8,13,110,Marina
+Zona Universitària L3,Zona Universitària L9S,crutches_or_cast,1.3;2;3.1;4.1;5;6.1;7,8,13,110,Marina
+Zona Universitària L3,Zona Universitària L9S,short_walking_range,NO ROUTE,,,,Marina
+Zona Universitària L9S,Zona Universitària L3,no_limitation,7;6.1;5;4.2;3.1;2;1.1,0,46,110,Marina
+Zona Universitària L9S,Zona Universitària L3,crutches_or_cast,7;6.1;5;4.2;3.1;2;1.3,0,8,110,Marina
+Zona Universitària L9S,Zona Universitària L3,short_walking_range,NO ROUTE,,,,Marina
