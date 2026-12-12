@@ -46,19 +46,19 @@ route fits the profile, it says what blocks the usual routes. Stop it with Ctrl+
 ### Plan a route
 
 ```bash
-python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile crutches_or_cast
+python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile wheelchair
 ```
 
 ```bash
-python -m metro_router route --from "Placa de Sants" --to "Hospital Clinic" --profile crutches_or_cast --json
+python -m metro_router route --from "Placa de Sants" --to "Hospital Clinic" --profile wheelchair --json
 ```
 
 ```bash
-python -m metro_router route --from "Catalunya" --to "Diagonal" --profile short_walking_range --mode street --policy tmb_trust
+python -m metro_router route --from "Catalunya" --to "Diagonal" --profile crutches_or_cast --mode street --policy tmb_trust
 ```
 
 ```bash
-python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile crutches_or_cast --disable sants_estacio_L3_L5#2.1
+python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile wheelchair --disable sants_estacio_L3_L5#2.1
 ```
 
 The second and fourth examples have no feasible route (the ~40 cm train–platform step at Plaça

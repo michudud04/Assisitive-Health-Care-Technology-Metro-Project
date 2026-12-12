@@ -85,8 +85,8 @@ def test_targeted_outages_avoid_the_removed_lift(network):
     for c in out["cases"]:
         assert c["lift"].split("#")[1] in c["planned"]
     profiles = load_profiles()
-    row = next(r for r in out["per_lift"] if r["profile"] == "crutches_or_cast")
-    planner = Planner(network, profiles["crutches_or_cast"], disabled=frozenset([row["lift"]]))
+    row = next(r for r in out["per_lift"] if r["profile"] == "wheelchair")
+    planner = Planner(network, profiles["wheelchair"], disabled=frozenset([row["lift"]]))
     for o in network.groups[::10]:
         for r in planner.routes_from(o).values():
             if r is not None:

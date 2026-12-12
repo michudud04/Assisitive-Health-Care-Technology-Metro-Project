@@ -2,7 +2,7 @@
 
   ui            simple interface in the browser (choose stations and profile)
   route         best route for a profile:
-                route --from "Zona Universitària" --to "Collblanc" --profile crutches_or_cast
+                route --from "Zona Universitària" --to "Collblanc" --profile wheelchair
                       [--mode platform|street] [--policy conservative|tmb_trust] [--json]
   transfer      best path through one transfer (R2 check): transfer --station Collblanc
                       --from-line L9S --to-line L5 [--towards "Vall d'Hebron"] --profile ...

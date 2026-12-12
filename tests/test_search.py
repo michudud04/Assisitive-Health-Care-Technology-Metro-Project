@@ -270,7 +270,7 @@ def _group(net, name):
 
 def test_known_route_direct_ride():
     net = net_for("conservative")
-    r = Planner(net, PROFILES["crutches_or_cast"]).route(_group(net, "Zona Universitària"),
+    r = Planner(net, PROFILES["wheelchair"]).route(_group(net, "Zona Universitària"),
                                                           _group(net, "Collblanc"))
     assert r is not None and r.transfers == 0
     rides = [s[1] for s in r.steps if s[0] == "ride"]
@@ -279,7 +279,7 @@ def test_known_route_direct_ride():
 
 def test_no_route_diagnostics():
     net = net_for("conservative")
-    crutches, free = PROFILES["crutches_or_cast"], PROFILES["no_limitation"]
+    crutches, free = PROFILES["wheelchair"], PROFILES["no_limitation"]
     o, d = _group(net, "Plaça de Sants"), _group(net, "Hospital Clínic")
     assert Planner(net, crutches).route(o, d) is None        # 40 cm step on both Plaça de Sants lines
     alts = k_cheapest_routes(net, free, o, d, k=3)

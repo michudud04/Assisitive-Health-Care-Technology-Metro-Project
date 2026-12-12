@@ -52,7 +52,7 @@ def test_hand_template_and_agreement(tmp_path, network):
 def test_baseline_ignores_accessibility():
     res = ev.baseline_eval(Config.load(), load_profiles())
     assert res["conservative"]["no_limitation"]["infeasible"] == 0
-    assert res["conservative"]["crutches_or_cast"]["share"] > 0.3
+    assert res["conservative"]["wheelchair"]["share"] > 0.3
 
 
 def test_leave_one_out(network):
@@ -76,10 +76,10 @@ def test_sensitivity_reduced(monkeypatch):
     monkeypatch.setattr(ev, "TOGGLE_CHOICES", small)
     res = ev.sensitivity(Config.load(), load_profiles())
     assert res["n_combinations"] == 6
-    changes = [r for r in res["r2_changes"] if r["profile"] == "crutches_or_cast"
+    changes = [r for r in res["r2_changes"] if r["profile"] == "wheelchair"
                and r["from"] == "Collblanc L9S" and r["policy"] == "conservative"]
     assert changes and "NO ROUTE" in changes[0]["default"] and "seg6_on_route=False" in changes[0]["example_toggles"]
-    cov = [r for r in res["coverage"] if r["profile"] == "crutches_or_cast"]
+    cov = [r for r in res["coverage"] if r["profile"] == "wheelchair"]
     assert all(r["min_share"] <= r["default_share"] <= r["max_share"] for r in cov)
 
 

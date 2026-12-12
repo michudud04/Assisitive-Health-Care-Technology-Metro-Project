@@ -21,8 +21,8 @@ from .search import Planner
 
 PROFILE_LABELS = {
     "no_limitation": "No limitation",
-    "crutches_or_cast": "Crutches or cast (no steps, no escalators)",
-    "short_walking_range": "Short walking range",
+    "crutches_or_cast": "Crutches or cast (short walking range, at most 100 m per change)",
+    "wheelchair": "Wheelchair (no steps, no escalators)",
 }
 
 
@@ -293,7 +293,7 @@ fetch('/api/options').then(r=>r.json()).then(o=>{
   for(const id of ['from','to'])for(const s of o.stations){const opt=el('option',null,s.name+'  ('+s.lines.join(', ')+')');opt.value=s.id;$(id).appendChild(opt)}
   for(const p of o.profiles){const opt=el('option',null,p.label);opt.value=p.id;$('profile').appendChild(opt)}
   const pick=(id,name)=>{const s=o.stations.find(x=>x.name===name);if(s)$(id).value=s.id};
-  pick('from','Zona Universitària');pick('to','Hospital Clínic');$('profile').value='crutches_or_cast';
+  pick('from','Zona Universitària');pick('to','Hospital Clínic');$('profile').value='wheelchair';
 });
 $('swap').onclick=()=>{const a=$('from').value;$('from').value=$('to').value;$('to').value=a};
 $('f').onsubmit=e=>{e.preventDefault();
