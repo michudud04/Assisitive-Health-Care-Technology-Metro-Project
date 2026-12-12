@@ -4,6 +4,7 @@ from dataclasses import replace
 from hypothesis import given, strategies as st
 
 from metro_router.model import EdgeAttrs, WARN_REVERSE
+from metro_router.profiles import Profile, edge_cost
 from metro_router.transfers import load_measured
 
 
@@ -36,16 +37,27 @@ def test_derived_reverse_properties(network, cfg):
                 assert (e.u, e.v) == (f.v, f.u)
 
 
+def test_escalator_chain_costs_every_escalator(cfg):
+    """Escalators in a row are all ridden (Collblanc, 6); parallel ones count once."""
+    m = load_measured(cfg)
+    p = Profile("only_escalators", w_metre=0, w_step_up=0, w_step_down=0, w_escalator=10, w_unverified=0)
+    cost = {e.attrs.source_ref: edge_cost(e.attrs, p, 0)
+            for t in m.values() for h in (t[2], t[2].reversed())
+            for e in h.edges if e.attrs.mode == "escalator"}
+    assert cost.pop("collblanc_L9_L5#2.1") == 60
+    assert cost and set(cost.values()) == {10}
+
+
 def test_escalator_usability_trusted(cfg):
     c = cfg.with_overrides({"network.trust_unconfirmed_directions": True})
     m = load_measured(c)
     g = m["zona_universitaria_L3_L9"][2]
     esc = {e.attrs.source_ref: e.attrs for e in g.edges if e.attrs.mode == "escalator"}
-    # Zona seg 4: team sources conflict (2026-12-11) -> walker direction unknown -> unusable
+    # Zona seg 4: the walker goes down from L3 to L9S (Person 5, confirmed 2026-12-12); it runs up
     assert not esc["zona_universitaria_L3_L9#4.2"].escalator_usable
     assert esc["zona_universitaria_L3_L9#1.2"].escalator_usable           # walker up, runs up (estimate)
     rev = {e.attrs.source_ref: e.attrs for e in g.reversed().edges if e.attrs.mode == "escalator"}
-    assert not rev["zona_universitaria_L3_L9#4.2"].escalator_usable       # unknown stays unknown
+    assert rev["zona_universitaria_L3_L9#4.2"].escalator_usable           # reversed: walker up, runs up
     assert rev["zona_universitaria_L3_L9#1.2"].escalator_usable is False  # reversed: walker down, runs up
     col = {e.attrs.source_ref: e.attrs for e in m["collblanc_L9_L5"][2].edges}
     assert col["collblanc_L9_L5#2.1"].escalator_running == "both" and col["collblanc_L9_L5#2.1"].escalator_usable

@@ -1,0 +1,11 @@
+case,profile,lift_out,from,to,hand_choice_changes_at,planner_changes_at,same
+1,walker_or_rollator,collblanc_L9_L5#6.3,Can Tries | Gornal,Diagonal,another accessible route with lifts,Zona Universitària,yes
+2,walker_or_rollator,collblanc_L9_L5#6.3,El Prat Estació,Horta,another accessible route with lifts,Zona Universitària; Sants Estació,yes
+3,no_limitation,espanya_L1_L3#6.1,Fabra i Puig,Paral·lel,Espanya by the stairs,Espanya by the stairs,yes
+4,no_limitation,sants_estacio_L3_L5#2.1,Pubilla Cases,Passeig de Gràcia,Sants Estació by the stairs,Diagonal,no
+5,walker_or_rollator,sants_estacio_L3_L5#2.1,Paral·lel,La Sagrera,another accessible route with lifts,Zona Universitària; Collblanc,yes
+6,walker_or_rollator,sants_estacio_L3_L5#2.1,Trinitat Nova,Sant Ildefons,another accessible route with lifts,Zona Universitària; Collblanc,yes
+7,walker_or_rollator,zona_universitaria_L3_L9#1.3,Les Corts,Mas Blau,another accessible route with lifts,Sants Estació; Collblanc,yes
+8,no_limitation,zona_universitaria_L3_L9#6.1,Can Tries | Gornal,Plaça del Centre,Collblanc; Sants Estació,Collblanc; Sants Estació,yes
+9,no_limitation,zona_universitaria_L3_L9#6.1,Montbau,Mercabarna,Diagonal; Collblanc,Vall d'Hebron; Collblanc,no
+10,walker_or_rollator,zona_universitaria_L3_L9#6.1,Fontana,Aeroport T1,another accessible route with lifts,Sants Estació; Collblanc,yes

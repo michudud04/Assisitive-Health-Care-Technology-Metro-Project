@@ -27,12 +27,11 @@ annotations:
 - transfer_id: zona_universitaria_L3_L9
   order: 4
   description: 'Level change: stairs, or escalator going up (45–50 m away)'
-  walker_vertical: unknown
+  walker_vertical: down
   basis: estimated
-  inferred_from: 'CONFLICT, decided 2026-12-11: Person 3''s estimates sheet says up (high confidence,
-    walk-through p. 1); Person 5 (from memory, 2026-12-10) says down. Two team sources disagree, so the
-    direction is unknown: the 13 steps fail every step limit and the up escalator counts as unusable
-    in both directions, so no route depends on either reading.'
+  inferred_from: 'Person 5 (team member who knows the station, confirmed 2026-12-12): going from L3 to
+    L9S the 13 steps go down, so the up escalator serves L9S -> L3. Person 3''s estimates sheet said up;
+    the direction was unknown from 2026-12-11 until this confirmation.'
   confirmed: true
 - transfer_id: zona_universitaria_L3_L9
   order: 6

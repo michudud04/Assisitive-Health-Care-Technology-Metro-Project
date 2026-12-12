@@ -484,7 +484,7 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
                 w.append(unrec_warn)
                 assump.append("interp.parsing.unrecorded_distance_m")
             mode = o["mode"]
-            steps, running = 0, None
+            steps, running, chain = 0, None, 1
             prov = "measured"
             ref = f"{tid}#{order}.{i}"
             if mode == "stairs":
@@ -505,6 +505,7 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
                 elif running is None:
                     w.append("escalator running direction not recorded (unusable)")
                 if o.get("count", 1) > 1 and "chain" in s["description"].lower():
+                    chain = int(o["count"])
                     w.append(f"chain of {o['count']} escalators")
             elif mode == "elevator":
                 w.append(WARN_LIFT)
@@ -514,7 +515,7 @@ def expand_transfer(t: dict, cfg: Config, annotations: dict, variant: str = "def
                     w.append("hypothetical step-free option: not recorded (sensitivity only)")
             edges.append(TEdge(u, v, EdgeAttrs(
                 metres=shared + extra, steps=steps, walker_vertical=eff, mode=mode,
-                escalator_running=running, source_ref=ref, warnings=tuple(w),
+                escalator_running=running, escalator_count=chain, source_ref=ref, warnings=tuple(w),
                 assumptions=tuple(dict.fromkeys(assump)),
                 **{**common, "provenance": prov})))
 

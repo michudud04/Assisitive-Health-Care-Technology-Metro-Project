@@ -42,12 +42,12 @@
       "lines_verified": true,
       "leaves_station": false,
       "platform": {
-        "description": "On the L3 platform: 2 escalators (front and back), 2 ramps replacing the steps (front and back), 1 elevator in the middle.",
+        "description": "On the L3 platform: 2 escalators (front and back), 2 ramps between train and platform (front and back, not replacing the stairs), 1 elevator in the middle.",
         "line": "L3",
         "train_gap": null,
         "facilities": [
           { "type": "escalator", "count": 2, "location": "front and back" },
-          { "type": "ramp", "count": 2, "location": "front and back", "notes": "replacing the steps" },
+          { "type": "ramp", "count": 2, "location": "front and back", "notes": "between train and platform; does not replace the stairs (corrected 2026-12-12)" },
           { "type": "elevator", "count": 1, "location": "middle" }
         ]
       },
@@ -64,13 +64,12 @@
           "options": [
             { "mode": "stairs", "steps": 37, "extra_steps": 1 },
             { "mode": "escalator", "direction": null, "count": 2, "location": "front and back of the platform" },
-            { "mode": "elevator", "count": 1, "location": "middle of the platform" },
-            { "mode": "ramp", "count": 2, "location": "front and back of the platform" }
+            { "mode": "elevator", "count": 1, "location": "middle of the platform" }
           ],
           "outdoor": false,
           "barriers": [],
           "alternative_to": null,
-          "notes": null,
+          "notes": "Correction (Person 5, team member, 2026-12-12): the 2 ramps at the front and back of the L3 platform only link the train to the platform; they do not replace the 37 steps, so they were removed from the options. The source cells below are the original notes.",
           "source": { "distance": "–", "steps": "37 (+1 extra step)", "step_free_option": "Escalators (front/back), elevator (middle) or ramps instead of the steps" }
         },
         {
@@ -250,19 +249,20 @@
           "distance_m": null,
           "options": [
             { "mode": "stairs", "steps": 43, "extra_steps": 2 },
-            { "mode": "escalator", "direction": "up" }
+            { "mode": "escalator", "direction": "up" },
+            { "mode": "elevator", "count": 1, "notes": "One lift to each L5 platform." }
           ],
           "outdoor": false,
           "barriers": [],
           "alternative_to": null,
-          "notes": null,
+          "notes": "Correction (Person 5, team member, 2026-12-12): a lift goes down to each L5 platform, next to the stairs and the up escalator. It was missing from the walk-through notes. Source: Trenscat, Collblanc L5 page (https://www.trenscat.com/tmb/05collblanc_ct.html), and a team member who knows the station; not measured on site. The source cells below are the original notes.",
           "source": { "distance": "–", "steps": "43 (+2 extra steps)", "step_free_option": "Escalator up" }
         }
       ],
       "note": "Gap / step at the accessible boarding point: not recorded – possibly no accessible boarding point",
       "open_questions": [
         "Segment 5 ('Alternative route', 32 m) is assumed to replace segments 3–4 (elevator to the Vall d'Hebron-direction platform, 40 m in total). The notes don't say which segments it replaces.",
-        "Segment 6 (escalator up or 43 + 2 steps) is listed after reaching the Vall d'Hebron-direction platform. It is unclear where it falls in the route and whether the elevator in segment 2 avoids it. As recorded, its only alternative to the stairs is an up escalator, so no fully step-free route exists for this transfer.",
+        "Segment 6 (escalator up or 43 + 2 steps) is listed after reaching the Vall d'Hebron-direction platform. It is unclear where it falls in the route and whether the elevator in segment 2 avoids it. The notes list an up escalator as the only alternative to the stairs; a lift to each L5 platform was added on 2026-12-12 (see segment 6), so a fully step-free route exists.",
         "It is not recorded whether there is an accessible boarding point, or how big the train–platform gap is."
       ]
     },

@@ -13,10 +13,10 @@ def test_prior_matches_the_walked_transfers(network):
     assert sorted(pr.n_flights) == [1, 1, 2, 3, 6]
     # 6 recorded + zona#1.2 (up, Person 5) + collblanc#2.1 (both, Trenscat) from config/estimates.yaml
     assert pr.escalator_running == {"up": 7, "both": 2}
-    assert pr.middle_counts == (3, 5)        # Zona seg 4 direction unknown: left out
-    assert pr.lift_counts == (2, 3)
+    assert pr.middle_counts == (3, 6)        # Zona seg 4 goes down (confirmed 2026-12-12)
+    assert pr.lift_counts == (3, 3)          # Zona, Collblanc, Sants Estació
     assert abs(pr.ratio_shortest[0] - 1.0247) < 1e-3 and abs(pr.ratio_shortest[1] - 1.9797) < 1e-3
-    assert abs(pr.ratio_stepfree[0] - 1.3734) < 1e-3 and abs(pr.ratio_stepfree[1] - 3.8695) < 1e-3
+    assert abs(pr.ratio_stepfree[0] - 1.0247) < 1e-3 and abs(pr.ratio_stepfree[1] - 3.8695) < 1e-3
 
 
 def test_samples_are_marked_and_follow_the_prior(network):

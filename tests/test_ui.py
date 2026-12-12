@@ -22,7 +22,7 @@ def test_route_summary(app):
     d = app.plan(_id(app, "Zona Universitària"), _id(app, "Hospital Clínic"), "walker_or_rollator")
     assert d["feasible"] and d["totals"]["steps_up"] == 0 and d["totals"]["steps_down"] == 0
     change = [s for s in d["steps"] if s["kind"] == "change"][0]
-    assert "Sants Estació" in change["text"] and "take the lift" in change["detail"]
+    assert "Collblanc" in change["text"] and "take the lift" in change["detail"]
     assert any("Lift status is not checked" in n for n in d["notes"])
 
 

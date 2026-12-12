@@ -146,7 +146,7 @@ def describe_route(net: Network, route: Route, profiles: ProfileSet, policy: str
         "walk_m": round(route.walk, 1),
         **_steps_summary(elements_all),
         "lifts": sum(1 for a in elements_all if a.mode == "elevator"),
-        "escalators": sum(1 for a in elements_all if a.mode == "escalator"),
+        "escalators": sum(a.escalator_count for a in elements_all if a.mode == "escalator"),
         "transfers": route.transfers,
         "ride_minutes": round(sum(l["minutes"] for l in legs if l["type"] == "ride"), 1),
         "unverified_elements": route.unverified,

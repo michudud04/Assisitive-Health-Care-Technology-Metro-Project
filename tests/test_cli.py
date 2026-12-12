@@ -25,7 +25,7 @@ def test_route_text(capsys):
     assert main(["route", "--from", "Zona Universitària", "--to", "Hospital Clínic",
                  "--profile", "walker_or_rollator"]) == 0
     out = capsys.readouterr().out
-    assert "Change at Sants Estació" in out and "lifts 1 (status not checked)" in out
+    assert "Change at Collblanc" in out and "lifts 2 (status not checked)" in out
     assert "Assumptions and placeholders" in out
     from metro_router.network import GTFS_PATH
     if GTFS_PATH.exists():          # timetable ride times: no speed assumption, no "(estimated)"
@@ -56,11 +56,12 @@ def test_disable_lift_reroutes(capsys):
             "walker_or_rollator", "--json"]
     assert main(args) == 0
     before = json.loads(capsys.readouterr().out)
-    main(args + ["--disable", "sants_estacio_L3_L5#2.1"])
+    main(args + ["--disable", "collblanc_L9_L5#6.3"])
     after = json.loads(capsys.readouterr().out)
     used = lambda d: [e["ref"] for l in d.get("legs", []) if l["type"] == "transfer" for e in l["elements"]]
-    assert "sants_estacio_L3_L5#2.1" in used(before)
-    assert "sants_estacio_L3_L5#2.1" not in used(after)
+    assert "collblanc_L9_L5#6.3" in used(before)
+    assert after["feasible"] is True and "collblanc_L9_L5#6.3" not in used(after)
+    assert "sants_estacio_L3_L5#2.1" in used(after)      # rerouted through Sants Estació
 
 
 def test_explanation_lists_every_warning_and_assumption(network):

@@ -98,7 +98,7 @@ def test_unrecorded_distance_rule(cfg):
     flagged = {e.attrs.source_ref for _t, _c, g in measured.values() for e in g.edges
                if "interp.parsing.unrecorded_distance_m" in e.attrs.assumptions}
     assert flagged == {"zona_universitaria_L3_L9#1.2", "zona_universitaria_L3_L9#1.3",
-                       "zona_universitaria_L3_L9#1.4", "espanya_L1_L3#3"}
+                       "espanya_L1_L3#3"}
     m5 = load_measured(cfg.with_overrides({"interp.parsing.unrecorded_distance_m": 5}))
     for tid, (_t, _c, g) in m5.items():
         base = {e.attrs.source_ref: e.attrs.metres for e in measured[tid][2].edges}

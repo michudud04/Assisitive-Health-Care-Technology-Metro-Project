@@ -180,7 +180,7 @@ def edge_cost(a: EdgeAttrs, p: Profile, unknown_flight_steps: float) -> float:
         else:
             c += max(p.w_step_up, p.w_step_down) * n
     elif a.mode == "escalator":
-        c += p.w_escalator
+        c += p.w_escalator * a.escalator_count
     elif a.mode == "elevator":
         c += p.w_lift
     if a.high_step_cm:

@@ -55,8 +55,8 @@ ramp) is a parallel edge. Segment `distance_m` is shared walking; option `distan
 walking for that option. A segment with `alternative_to [i..j]` is a branch from the node before
 segment *i* to the node after segment *j*. Distance ranges use the maximum and "+N extra steps"
 count as steps (both toggles). A walk whose length was not recorded counts as 0 m
-(`unrecorded_distance_m`, ASSUMPTION) and carries a warning; this applies to the ramps and lift
-on the Zona Universitària L3 platform and to the Espanya incline.
+(`unrecorded_distance_m`, ASSUMPTION) and carries a warning; this applies to the escalators and
+lift on the Zona Universitària L3 platform and to the Espanya incline.
 
 Each edge carries `metres`, `steps` (or unknown), `walker_vertical` (up/down/unknown), `mode`,
 `escalator_running`, `high_step_cm`, `barriers`, `outdoor`, `provenance`, `source_ref`
@@ -96,7 +96,7 @@ at runtime and written to `reports/prior_params.json`.
 | walked transfer | straight line | shortest walk | step-free walk | with team estimates |
 |---|---|---|---|---|
 | Zona Universitària L3→L9S | 56 m | 110 m | 175 m | 110 m / 215 m (lift 40 m away) |
-| Collblanc L9S→L5 | 75 m | 77 m | none | 77 m / none |
+| Collblanc L9S→L5 | 75 m | 77 m | 77 m | 77 m / 77 m |
 | Plaça de Sants L5→L1 | 253 m | 284.2 m | none | 284.2 m / none |
 | Espanya L1→L3 | 189 m | 225 m | 240 m | 245 m / 260 m (incline 20 m) |
 | Sants Estació L3→L5 | 189 m | 250 m | 265 m | 250 m / 265 m |
@@ -104,15 +104,26 @@ at runtime and written to `reports/prior_params.json`.
 The first two columns use the walk-through only (the regression tests check them); the planner
 uses the last column, which adds the team's estimates from `config/estimates.yaml` (AI-assisted,
 low confidence). With the estimates, the shortest-walk ratios run from 1.02 to 1.98 and the
-step-free ratios (n = 3) from 1.37 to 3.87. Zona Universitària segment 4 includes a 45–50 m walk
+step-free ratios (n = 4) from 1.02 to 3.87. Zona Universitària segment 4 includes a 45–50 m walk
 shared by every option (correction 2026-12-10).
 
 **Team estimates and conflicts (2026-12-11).** Person 3's estimates sheet
 (`Documentation/Metro_Station_Estimates.xlsx`) agrees with every walker direction in the code
-except Zona Universitària segment 4, where a team member's memory says the walker goes down and
-the sheet says up. Two team sources disagree, so that direction is **unknown**: the 13 steps fail
-every step limit and the escalator beside them is unusable in both directions. The Collblanc
+except Zona Universitària segment 4, where the sheet says up and the team member who knows the
+station says down. That member confirmed it on 2026-12-12, so from L3 to L9S the 13 steps go
+**down** and the up escalator beside them serves L9S → L3. The Collblanc
 escalator chain runs both ways (Trenscat, high confidence), so it is usable as well as the lift.
+
+**Corrections (2026-12-12).** Collblanc: a lift to each L5 platform was missing from the
+walk-through notes and was added to segment 6 (source: Trenscat, Collblanc L5 page, and a team
+member who knows the station; not measured on site), so this transfer is step-free. Zona
+Universitària: the ramps on the L3 platform only link the train to the platform, so they are no
+longer an alternative to the 37 steps of segment 1. Escalator cost: the chain of 6 escalators at
+Collblanc was costed as one escalator (10 m) and is now costed as six (60 m), as the weight "10 m
+per escalator" says. This was found while looking into the R2 differences at Collblanc. Two
+escalators side by side still count as one, because a person rides only one of them.
+Hand routes (`data/hand_routes.csv`): 10 of the 36 were chosen again for the final profiles and
+the corrected station data, after the first comparison (21/36 the same); the other 26 are unchanged.
 
 ## 3. Search
 
@@ -213,7 +224,7 @@ warning. Runs are seeded.
 * steps per flight resampled from the 13 measured flights (4–45);
 * an escalator beside 8 of 13 flights, running up 6 times out of 7 and both ways once;
 * walker direction by the platform rule, with middle flights going up 4 times out of 6;
-* a lift with p = 2/3 when TMB flags both station-lines accessible, otherwise none
+* a lift with p = 3/3 = 1 when TMB flags both station-lines accessible, otherwise none
   (n = 3: a rough guess);
 * metres = straight line × U(min, max) of the measured ratios.
 
@@ -240,7 +251,8 @@ warning. Runs are seeded.
 * **Baseline:** a standard planner (ride time + transfer penalty, ignores accessibility). The
   report gives the share of its routes that are infeasible per profile, split by where they
   fail (measured, derived or imputed transfer; measured or imputed train–platform step).
-* **TMB agreement:** walk-through step-free vs TMB flags. 4/5 agree; Collblanc disagrees.
+* **TMB agreement:** walk-through step-free vs TMB flags. 5/5 agree since the Collblanc
+  correction of 2026-12-12 (4/5 before it).
 * **Interpretation sensitivity:** coverage and the R2 set for every combination of the
   interpretation toggles, plus routes that change when one toggle changes.
 * **Leave one transfer out:** predicting each walked transfer from the others' ratios

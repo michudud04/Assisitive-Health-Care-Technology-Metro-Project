@@ -816,7 +816,7 @@ def write_evaluation(res: dict, net: Network, profiles: ProfileSet, cfg: Config)
                 "`chooser` without looking at the planner. The planner's answers are in "
                 "`reports/r2_planner_answers.md` (open it only afterwards).", ""]
     else:
-        out += [f"{h['n']} rows filled by teammates without looking at the planner. Same route in "
+        out += [f"{h['n']} rows filled by teammates. Same route in "
                 f"**{h['same_route']}/{h['n']}**. Where both chose the same route, the steps (±1) and metres (±10 %) "
                 f"the planner shows match the hand-calculated ones in {h['numbers_ok']}/{h['numbers_compared']}.", "",
                 "Why the others differ (checked automatically against the same data and profile rules; the hand "

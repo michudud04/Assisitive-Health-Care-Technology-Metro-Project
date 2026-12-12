@@ -10,15 +10,14 @@
 # distances: walking metres for a walk whose length was not recorded, by source_ref
 #   (transfer_id#segment.option, as in reports/transfer_summary.md). Replaces
 #   interp.parsing.unrecorded_distance_m for that edge only. Example:
-#   "zona_universitaria_L3_L9#1.4": {value: 25, tag: ASSUMPTION, note: "ramp length, from photos"}
+#   "espanya_L1_L3#3": {value: 25, tag: ASSUMPTION, note: "incline length, from photos"}
 distances:
   # Person 3 estimates sheet (Documentation/Metro_Station_Estimates.xlsx), entered 2026-12-11.
   # All "AI estimate, low confidence": an AI assistant's guess, not observed. Used because 0 m
-  # (the previous rule) is physically impossible for a ramp that replaces 37 steps (a rise of
-  # about 6 m needs roughly 75 m or more of ramp at the usual maximum slopes).
+  # (the previous rule) is too short for these walks. The 90 m estimate for a ramp on the Zona
+  # Universitaria L3 platform was removed on 2026-12-12: that ramp does not replace the stairs.
   "zona_universitaria_L3_L9#1.2": {value: 15, tag: ASSUMPTION, note: "walk to the escalators on the L3 platform; Person 3, AI estimate, low confidence"}
   "zona_universitaria_L3_L9#1.3": {value: 40, tag: ASSUMPTION, note: "walk to the lift in the middle of the L3 platform; Person 3, AI estimate, low confidence"}
-  "zona_universitaria_L3_L9#1.4": {value: 90, tag: ASSUMPTION, note: "ramp length replacing the 37 steps; Person 3, AI estimate, low confidence"}
   "espanya_L1_L3#2.3": {value: 25, tag: ASSUMPTION, note: "walk to the lift at segment 2 (only used when espanya.seg2_elevator_on_route is on); Person 3, AI estimate, low confidence"}
   "espanya_L1_L3#3": {value: 20, tag: ASSUMPTION, note: "length of the incline; Person 3, AI estimate, low confidence"}
 

@@ -10,7 +10,7 @@ from metro_router.transfers import (EXPECTED_CODES, expand_transfer, load_annota
 # estimates in config/estimates.yaml (test_estimates_on_top checks what those add).
 REGRESSION = {
     "zona_universitaria_L3_L9": (56, 110, 175),   # segment 4 walk of 50 m (correction 2026-12-10)
-    "collblanc_L9_L5": (75, 77, None),
+    "collblanc_L9_L5": (75, 77, 77),              # lift to each L5 platform (correction 2026-12-12)
     "placa_de_sants_L5_L1": (253, 284.2, None),
     "espanya_L1_L3": (189, 225, 240),
     "sants_estacio_L3_L5": (189, 250, 265),
@@ -82,7 +82,7 @@ def test_ratio_ranges(network):
     rs = [r["ratio_shortest"] for r in network.ratio_rows.values()]
     rf = [r["ratio_step_free"] for r in network.ratio_rows.values() if r["ratio_step_free"]]
     assert 1.02 <= min(rs) and max(rs) <= 1.98
-    assert 1.37 <= min(rf) and max(rf) <= 3.87
+    assert 1.02 <= min(rf) and max(rf) <= 3.87
 
 
 def test_transfer_counts(network):

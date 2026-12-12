@@ -61,6 +61,7 @@ class EdgeAttrs:
     annotated_vertical: str = "unknown"   # direction as annotated, before trust rule
     vertical_confirmed: bool = False
     vertical_basis: str = "unknown"       # recorded | platform_rule | data_cue | ... (annotations)
+    escalator_count: int = 1              # escalators ridden one after the other (a chain); 1 for parallel ones
 
     def __post_init__(self):
         assert self.mode in MODES, self.mode

@@ -12,8 +12,9 @@ from metro_router.transfers import TOGGLE_CHOICES
 
 def test_tmb_agreement(network):
     rows = ev.tmb_agreement(network)
-    assert [r["transfer"] for r in rows if not r["agree"]] == ["collblanc_L9_L5"]
-    assert sum(r["agree"] for r in rows) == 4
+    # Collblanc agrees since the lifts to the L5 platforms were added (correction 2026-12-12)
+    assert [r["transfer"] for r in rows if not r["agree"]] == []
+    assert len(rows) == 5
 
 
 def test_coverage_sanity_check():
@@ -78,7 +79,7 @@ def test_sensitivity_reduced(monkeypatch):
     assert res["n_combinations"] == 6
     changes = [r for r in res["r2_changes"] if r["profile"] == "walker_or_rollator"
                and r["from"] == "Collblanc L9S" and r["policy"] == "conservative"]
-    assert changes and "NO ROUTE" in changes[0]["default"] and "seg6_on_route=False" in changes[0]["example_toggles"]
+    assert changes and "NO ROUTE" not in changes[0]["default"] and "seg6_on_route=False" in changes[0]["example_toggles"]
     cov = [r for r in res["coverage"] if r["profile"] == "walker_or_rollator"]
     assert all(r["min_share"] <= r["default_share"] <= r["max_share"] for r in cov)
 

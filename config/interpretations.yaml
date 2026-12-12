@@ -19,7 +19,7 @@ parsing:
     value: 0
     tag: ASSUMPTION
     note: >-
-      Walking distance used where a walk exists but its length was not recorded: the ramps,
+      Walking distance used where a walk exists but its length was not recorded: the
       escalators and lift on the Zona Universitaria L3 platform (segment 1), the Espanya
       incline (segment 3), and the Espanya segment 2 lift when that toggle is on. 0 m reproduces
       the team's hand-calculated values; such edges carry a warning.
