@@ -29,15 +29,15 @@ reading this file.** Route = walk-through segment.option numbers in walking orde
 | Sants Estació L5 | Sants Estació L3 | crutches_or_cast | NO ROUTE (no allowed path through the transfer) | | | |
 | Zona Universitària L3 | Zona Universitària L9S | crutches_or_cast | NO ROUTE (no allowed path through the transfer) | | | |
 | Zona Universitària L9S | Zona Universitària L3 | crutches_or_cast | NO ROUTE (no allowed path through the transfer) | | | |
-| Collblanc L5 platform towards Vall d'Hebron | Collblanc L9S | wheelchair | NO ROUTE (no allowed path through the transfer) | | | |
-| Collblanc L5 platform towards Cornellà Centre | Collblanc L9S | wheelchair | NO ROUTE (no allowed path through the transfer) | | | |
-| Collblanc L9S | Collblanc L5 platform towards Vall d'Hebron | wheelchair | NO ROUTE (no allowed path through the transfer) | | | |
-| Collblanc L9S | Collblanc L5 platform towards Cornellà Centre | wheelchair | NO ROUTE (no allowed path through the transfer) | | | |
-| Espanya L1 | Espanya L3 | wheelchair | NO ROUTE (train-platform step at the arrival platform; no allowed path through the transfer) | | | |
-| Espanya L3 | Espanya L1 | wheelchair | NO ROUTE (train-platform step at the departure platform; no allowed path through the transfer) | | | |
-| Plaça de Sants L1 | Plaça de Sants L5 | wheelchair | NO ROUTE (train-platform step at the arrival platform; train-platform step at the departure platform; no allowed path through the transfer) | | | |
-| Plaça de Sants L5 | Plaça de Sants L1 | wheelchair | NO ROUTE (train-platform step at the arrival platform; train-platform step at the departure platform; no allowed path through the transfer) | | | |
-| Sants Estació L3 | Sants Estació L5 | wheelchair | 1;2.1;4;5 | 0 | 0 | 265 |
-| Sants Estació L5 | Sants Estació L3 | wheelchair | 5;4;2.1;1 | 0 | 0 | 265 |
-| Zona Universitària L3 | Zona Universitària L9S | wheelchair | 1.3;2;3.2;4.3;5;6.1;7 | 0 | 0 | 215 |
-| Zona Universitària L9S | Zona Universitària L3 | wheelchair | 7;6.1;5;4.3;3.2;2;1.3 | 0 | 0 | 215 |
+| Collblanc L5 platform towards Vall d'Hebron | Collblanc L9S | walker_or_rollator | NO ROUTE (no allowed path through the transfer) | | | |
+| Collblanc L5 platform towards Cornellà Centre | Collblanc L9S | walker_or_rollator | NO ROUTE (no allowed path through the transfer) | | | |
+| Collblanc L9S | Collblanc L5 platform towards Vall d'Hebron | walker_or_rollator | NO ROUTE (no allowed path through the transfer) | | | |
+| Collblanc L9S | Collblanc L5 platform towards Cornellà Centre | walker_or_rollator | NO ROUTE (no allowed path through the transfer) | | | |
+| Espanya L1 | Espanya L3 | walker_or_rollator | NO ROUTE (train-platform step at the arrival platform; no allowed path through the transfer) | | | |
+| Espanya L3 | Espanya L1 | walker_or_rollator | NO ROUTE (train-platform step at the departure platform; no allowed path through the transfer) | | | |
+| Plaça de Sants L1 | Plaça de Sants L5 | walker_or_rollator | NO ROUTE (train-platform step at the arrival platform; train-platform step at the departure platform; no allowed path through the transfer) | | | |
+| Plaça de Sants L5 | Plaça de Sants L1 | walker_or_rollator | NO ROUTE (train-platform step at the arrival platform; train-platform step at the departure platform; no allowed path through the transfer) | | | |
+| Sants Estació L3 | Sants Estació L5 | walker_or_rollator | 1;2.1;4;5 | 0 | 0 | 265 |
+| Sants Estació L5 | Sants Estació L3 | walker_or_rollator | 5;4;2.1;1 | 0 | 0 | 265 |
+| Zona Universitària L3 | Zona Universitària L9S | walker_or_rollator | 1.3;2;3.2;4.3;5;6.1;7 | 0 | 0 | 215 |
+| Zona Universitària L9S | Zona Universitària L3 | walker_or_rollator | 7;6.1;5;4.3;3.2;2;1.3 | 0 | 0 | 215 |

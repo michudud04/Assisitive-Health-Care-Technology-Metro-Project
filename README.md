@@ -46,11 +46,11 @@ route fits the profile, it says what blocks the usual routes. Stop it with Ctrl+
 ### Plan a route
 
 ```bash
-python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile wheelchair
+python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile walker_or_rollator
 ```
 
 ```bash
-python -m metro_router route --from "Placa de Sants" --to "Hospital Clinic" --profile wheelchair --json
+python -m metro_router route --from "Placa de Sants" --to "Hospital Clinic" --profile walker_or_rollator --json
 ```
 
 ```bash
@@ -58,7 +58,7 @@ python -m metro_router route --from "Catalunya" --to "Diagonal" --profile crutch
 ```
 
 ```bash
-python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile wheelchair --disable sants_estacio_L3_L5#2.1
+python -m metro_router route --from "Zona Universitària" --to "Hospital Clínic" --profile walker_or_rollator --disable sants_estacio_L3_L5#2.1
 ```
 
 The second and fourth examples have no feasible route (the ~40 cm train–platform step at Plaça

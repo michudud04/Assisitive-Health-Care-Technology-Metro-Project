@@ -23,7 +23,7 @@ def test_station_matching(network):
 
 def test_route_text(capsys):
     assert main(["route", "--from", "Zona Universitària", "--to", "Hospital Clínic",
-                 "--profile", "wheelchair"]) == 0
+                 "--profile", "walker_or_rollator"]) == 0
     out = capsys.readouterr().out
     assert "Change at Sants Estació" in out and "lifts 1 (status not checked)" in out
     assert "Assumptions and placeholders" in out
@@ -36,7 +36,7 @@ def test_route_text(capsys):
 
 def test_route_json_and_no_route(capsys):
     assert main(["route", "--from", "Placa de Sants", "--to", "Hospital Clinic", "--profile",
-                 "wheelchair", "--json"]) == 1
+                 "walker_or_rollator", "--json"]) == 1
     d = json.loads(capsys.readouterr().out)
     assert d["feasible"] is False and len(d["cheapest_no_limitation_routes"]) == 3
     for alt in d["cheapest_no_limitation_routes"]:
@@ -53,7 +53,7 @@ def test_street_mode(capsys):
 
 def test_disable_lift_reroutes(capsys):
     args = ["route", "--from", "Zona Universitària", "--to", "Hospital Clínic", "--profile",
-            "wheelchair", "--json"]
+            "walker_or_rollator", "--json"]
     assert main(args) == 0
     before = json.loads(capsys.readouterr().out)
     main(args + ["--disable", "sants_estacio_L3_L5#2.1"])

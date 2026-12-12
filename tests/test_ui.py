@@ -19,7 +19,7 @@ def _id(app, name):
 
 
 def test_route_summary(app):
-    d = app.plan(_id(app, "Zona Universitària"), _id(app, "Hospital Clínic"), "wheelchair")
+    d = app.plan(_id(app, "Zona Universitària"), _id(app, "Hospital Clínic"), "walker_or_rollator")
     assert d["feasible"] and d["totals"]["steps_up"] == 0 and d["totals"]["steps_down"] == 0
     change = [s for s in d["steps"] if s["kind"] == "change"][0]
     assert "Sants Estació" in change["text"] and "take the lift" in change["detail"]
@@ -27,7 +27,7 @@ def test_route_summary(app):
 
 
 def test_no_route_reasons(app):
-    d = app.plan(_id(app, "Plaça de Sants"), _id(app, "Hospital Clínic"), "wheelchair")
+    d = app.plan(_id(app, "Plaça de Sants"), _id(app, "Hospital Clínic"), "walker_or_rollator")
     assert not d["feasible"]
     assert any("40 cm step between train and platform" in r for r in d["reasons"])
     assert not any("Sants Estació" in r for r in d["reasons"])   # a lift path exists there

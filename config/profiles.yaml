@@ -1,5 +1,5 @@
-# Mobility profiles: no_limitation, crutches_or_cast (short walking range) and wheelchair
-# (no steps). Renamed 2026-12-12 from the presentation's three profiles; values unchanged.
+# Mobility profiles: no_limitation, crutches_or_cast (short walking range) and walker_or_rollator
+# (no steps, no escalators). Renamed 2026-12-12 from the presentation's three profiles; values unchanged.
 #
 # Values set on 2026-12-05. None of them is a clinical value. Each is tagged ASSUMPTION
 # and its note says where it comes from:
@@ -69,16 +69,17 @@ profiles:
     max_transfers: {value: 3, tag: ASSUMPTION, note: "default from the task description"}
     allow_unverified: {value: true, tag: ASSUMPTION, note: "structural"}
 
-  wheelchair:
-    # Renamed 2026-12-12 (team decision): the former crutches_or_cast profile (no steps, no
-    # escalators, no high steps, no push doors).
+  walker_or_rollator:
+    # Renamed 2026-12-12 (team decision): the former no-steps profile, first called
+    # crutches_or_cast, then wheelchair. People who walk with a walker or rollator (a frame
+    # they push): they cannot take it on stairs or escalators or over a high step.
     <<: *weights
-    max_steps_up_per_flight: {value: 0, tag: ASSUMPTION, note: "structural: a wheelchair cannot use steps up"}
-    max_steps_down_per_flight: {value: 0, tag: ASSUMPTION, note: "structural: a wheelchair cannot use steps down"}
-    escalator_up_ok: {value: false, tag: ASSUMPTION, note: "structural: escalators cannot be used in a wheelchair (R4)"}
-    escalator_down_ok: {value: false, tag: ASSUMPTION, note: "structural: as escalator_up_ok (R4)"}
-    max_step_height_cm: {value: 0, tag: ASSUMPTION, note: "E2: a 5 cm train-platform gap lets about 90 % of wheelchair users board, 8-10 cm halves that; the only measured gaps are ~40 cm (Espanya, Plaça de Sants), so any known step is excluded"}
-    push_doors_ok: {value: false, tag: ASSUMPTION, note: "walk-through note: the push door is hard to open (noted for crutches; assumed at least as hard from a wheelchair)"}
+    max_steps_up_per_flight: {value: 0, tag: ASSUMPTION, note: "structural: a walker or rollator cannot be pushed up steps"}
+    max_steps_down_per_flight: {value: 0, tag: ASSUMPTION, note: "structural: a walker or rollator cannot be pushed down steps"}
+    escalator_up_ok: {value: false, tag: ASSUMPTION, note: "a walker or rollator cannot be taken safely on an escalator; users are generally advised to take the lift (R4)"}
+    escalator_down_ok: {value: false, tag: ASSUMPTION, note: "as escalator_up_ok (R4)"}
+    max_step_height_cm: {value: 0, tag: ASSUMPTION, note: "a single high step blocks the wheels of a rollator; the only measured gaps are ~40 cm (Espanya, Plaça de Sants), so any known step is excluded"}
+    push_doors_ok: {value: false, tag: ASSUMPTION, note: "walk-through note: the push door is hard to open (noted for crutches); with both hands on a walker it is at least as hard"}
     unknown_inclines_ok: {value: false, tag: ASSUMPTION, note: "structural: unknown gradient treated as unsafe (E2: steep ramps are a barrier)"}
     max_walk_per_transfer_m: {value: null, tag: ASSUMPTION, note: "structural: no limit"}
     max_walk_total_m: {value: null, tag: ASSUMPTION, note: "structural: no limit"}

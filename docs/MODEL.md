@@ -135,14 +135,15 @@ It also has cost weights. The cost is in metres-equivalent:
 
 **Values** (set 2026-12-06; every value has its reason in a `note` in `config/profiles.yaml`;
 none is a clinical value):
-* `wheelchair`: no steps up or down, no escalators, no single high step, no push doors,
+* `walker_or_rollator`: no steps up or down, no escalators, no single high step, no push doors,
   no inclines of unknown gradient; no walking limit.
 * `crutches_or_cast`: at most 100 m per transfer (UK DfT *Inclusive Mobility*: recommended
   distance without a rest for people without a walking aid); no total limit, because the user
   can rest on the train.
 * `no_limitation`: no limits.
 * Names changed on 2026-12-12 (values unchanged): the no-steps profile, first called
-  `crutches_or_cast`, is now `wheelchair`, and the 100 m profile, first called
+  `crutches_or_cast`, is now `walker_or_rollator` (a walking frame the person pushes, which
+  cannot go on stairs or escalators), and the 100 m profile, first called
   `short_walking_range`, is now `crutches_or_cast`, because a person on crutches or in a cast
   has a short walking range. The hand routes were relabelled the same way.
 * All three: at most 3 transfers; weights 2 m per step up or down, 10 m per escalator, 30 m
